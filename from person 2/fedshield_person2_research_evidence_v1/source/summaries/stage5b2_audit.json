@@ -1,0 +1,106 @@
+{
+  "integrity": {
+    "index_sha256": "83370ce145230e0f591114d672984eaed0f88ffac1b767b278b876cc5d317e48",
+    "independently_authenticated": false,
+    "verified": 247,
+    "june_skipped": 36,
+    "frozen_v1_verified": 18,
+    "extracted": 24,
+    "final_members": 0
+  },
+  "original_counterexamples": {
+    "pending_credit_counted_amount": 50.0,
+    "later_subsecond_batch_counted_amount": 50.0,
+    "later_subsecond_online_counted_amount": 0.0,
+    "later_whole_second_mutation_invariant": true,
+    "cold_inflow_10m": 0.0,
+    "cold_inflow_recency": 14.767940722256697
+  },
+  "rev2_cases": {
+    "posted_one_ns_before": 50.0,
+    "availability_one_ns_later": 0.0,
+    "availability_equal": 0.0,
+    "missing_availability_value": 0.0,
+    "external_non_depositor": 0.0,
+    "pending": 0.0,
+    "failed": 0.0,
+    "reversed": 0.0,
+    "later_reversal_rewrites_earlier_enabled_view": true,
+    "direct_batch_without_ownership_filter": 50.0,
+    "default_credit_fields": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      14.767940722256697
+    ],
+    "ledger_audit_statuses": [
+      "UNAVAILABLE_NO_LEDGER",
+      "UNAVAILABLE_MISSING_SETTLEMENT_SCHEMA",
+      "CONFIRMED_EMPTY"
+    ],
+    "strict_history_invariant_to_row_and_id_order": true,
+    "same_second_later_credit_excluded": true,
+    "pending_future_credit_excluded": true
+  },
+  "numerical_parity": {
+    "initial_bce": 0.6835232973098755,
+    "weighted_bce_pw50": 15.686956405639648,
+    "one_step_adamw_eval": 0.6744943857192993,
+    "bitwise_round_trip": true,
+    "parameter_count": 5185,
+    "tolerance": 1e-06,
+    "absolute_errors": {
+      "initial_bce": 0.0,
+      "weighted_bce_pw50": 0.0,
+      "one_step_adamw_eval": 8.64267349243164e-05
+    },
+    "passed": false
+  },
+  "development": {
+    "101": {
+      "aligned_reconstructed_rows": 168965,
+      "r1_rows": 58390,
+      "changed_base_feature_rows": 6,
+      "constant_columns": [
+        "sender_recent_inflow_count_10m",
+        "sender_recent_inflow_sum_10m",
+        "sender_recent_max_inflow_10m",
+        "outflow_to_last_inflow_ratio",
+        "log_seconds_since_last_inflow_to_sender"
+      ],
+      "constants": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        14.767940722256697
+      ],
+      "max_disabled_scaled_abs": 1.7763568394002505e-15,
+      "max_scaler_mean_abs": 0.0,
+      "max_scaler_scale_abs": 0.0
+    },
+    "102": {
+      "aligned_reconstructed_rows": 168606,
+      "r1_rows": 58254,
+      "changed_base_feature_rows": 2,
+      "constant_columns": [
+        "sender_recent_inflow_count_10m",
+        "sender_recent_inflow_sum_10m",
+        "sender_recent_max_inflow_10m",
+        "outflow_to_last_inflow_ratio",
+        "log_seconds_since_last_inflow_to_sender"
+      ],
+      "constants": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        14.767940722256697
+      ],
+      "max_disabled_scaled_abs": 3.552713678800501e-15,
+      "max_scaler_mean_abs": 0.0,
+      "max_scaler_scale_abs": 0.0
+    }
+  }
+}

@@ -1,0 +1,2557 @@
+{
+  "stage": "Stage 3 Phase 3.1",
+  "dataset_version": "dataset_v2",
+  "feature_contract_version": "1.0.0",
+  "n_features": 33,
+  "seed": 42,
+  "splits_used": [
+    "train",
+    "val"
+  ],
+  "test_split_touched": false,
+  "operating_point_policy": "select_threshold_for_max_fpr(val, max_fpr=0.02)",
+  "max_fpr_budget": 0.02,
+  "banks": [
+    "SBI",
+    "HDFC",
+    "ICICI",
+    "Axis",
+    "Kotak"
+  ],
+  "centralized": {
+    "scope": "centralized",
+    "privacy_status": "NON-PRIVATE POOLED REFERENCE",
+    "n_train": 64124,
+    "n_train_pos": 834,
+    "train_prevalence": 0.013006050776620297,
+    "n_val": 20683,
+    "n_val_pos": 257,
+    "val_prevalence": 0.012425663588454285,
+    "models": {
+      "logistic_regression": {
+        "model_name": "logistic_regression",
+        "display_name": "Logistic Regression",
+        "train_info": {
+          "model_name": "logistic_regression",
+          "display_name": "Logistic Regression",
+          "hyperparameters": {
+            "class_weight": "balanced",
+            "max_iter": 1000,
+            "random_state": 42
+          },
+          "n_train": 64124,
+          "n_train_pos": 834,
+          "n_train_neg": 63290,
+          "train_prevalence": 0.013006050776620297,
+          "fit_time_sec": 0.4123
+        },
+        "threshold_selection": {
+          "threshold": 0.7888667583465576,
+          "val_recall": 0.5214007782101168,
+          "val_fpr": 0.019484970136101048,
+          "val_precision": 0.2518796992481203,
+          "target_max_fpr": 0.02
+        },
+        "val_metrics": {
+          "n_samples": 20683,
+          "n_positives": 257,
+          "prevalence": 0.012425663588454285,
+          "average_precision": 0.3929621491245967,
+          "roc_auc": 0.9357669956769067,
+          "threshold": 0.7888667583465576,
+          "precision": 0.2518796992481203,
+          "recall": 0.5214007782101168,
+          "f1": 0.3396704689480355,
+          "fpr": 0.019484970136101048,
+          "tp": 134,
+          "fp": 398,
+          "fn": 123,
+          "tn": 20028,
+          "recall_at_fpr": {
+            "0.01": {
+              "recall": 0.5019455252918288,
+              "actual_fpr": 0.009203955742680897,
+              "threshold": 0.8486832976341248
+            },
+            "0.02": {
+              "recall": 0.5214007782101168,
+              "actual_fpr": 0.019484970136101048,
+              "threshold": 0.7888667583465576
+            },
+            "0.05": {
+              "recall": 0.603112840466926,
+              "actual_fpr": 0.04802702438069128,
+              "threshold": 0.718923032283783
+            }
+          }
+        },
+        "per_pattern_recall": {
+          "abnormal_spending": {
+            "count": 73,
+            "detected": 24,
+            "recall": 0.3287671232876712,
+            "mean_prob": 0.7002861060916561
+          },
+          "fan_in": {
+            "count": 14,
+            "detected": 12,
+            "recall": 0.8571428571428571,
+            "mean_prob": 0.9601634357656751
+          },
+          "fan_out": {
+            "count": 16,
+            "detected": 13,
+            "recall": 0.8125,
+            "mean_prob": 0.9233477637171745
+          },
+          "possible_account_takeover": {
+            "count": 75,
+            "detected": 29,
+            "recall": 0.38666666666666666,
+            "mean_prob": 0.7254879109064738
+          },
+          "possible_mule_network": {
+            "count": 12,
+            "detected": 0,
+            "recall": 0.0,
+            "mean_prob": 0.6258536279201508
+          },
+          "rapid_burst": {
+            "count": 67,
+            "detected": 56,
+            "recall": 0.835820895522388,
+            "mean_prob": 0.9212503535534019
+          }
+        },
+        "top_features": [
+          {
+            "feature": "is_new_beneficiary",
+            "importance": 5.870798587799072,
+            "signed_coef": 5.870798587799072
+          },
+          {
+            "feature": "sender_txn_count_1h",
+            "importance": 3.5050764083862305,
+            "signed_coef": -3.5050764083862305
+          },
+          {
+            "feature": "sender_distinct_receivers_1h",
+            "importance": 3.0742807388305664,
+            "signed_coef": 3.0742807388305664
+          },
+          {
+            "feature": "mcat_utilities_bills",
+            "importance": 0.9837660789489746,
+            "signed_coef": -0.9837660789489746
+          },
+          {
+            "feature": "tx_type_RTGS",
+            "importance": 0.8099504709243774,
+            "signed_coef": -0.8099504709243774
+          },
+          {
+            "feature": "tx_type_NEFT",
+            "importance": 0.8021612763404846,
+            "signed_coef": -0.8021612763404846
+          },
+          {
+            "feature": "log_seconds_since_prev_sender_txn",
+            "importance": 0.7752938866615295,
+            "signed_coef": -0.7752938866615295
+          },
+          {
+            "feature": "receiver_fan_in_count_1h",
+            "importance": 0.7457988858222961,
+            "signed_coef": 0.7457988858222961
+          }
+        ]
+      },
+      "random_forest": {
+        "model_name": "random_forest",
+        "display_name": "Random Forest",
+        "train_info": {
+          "model_name": "random_forest",
+          "display_name": "Random Forest",
+          "hyperparameters": {
+            "n_estimators": 200,
+            "max_depth": 12,
+            "class_weight": "balanced",
+            "n_jobs": -1,
+            "random_state": 42
+          },
+          "n_train": 64124,
+          "n_train_pos": 834,
+          "n_train_neg": 63290,
+          "train_prevalence": 0.013006050776620297,
+          "fit_time_sec": 3.2112
+        },
+        "threshold_selection": {
+          "threshold": 0.5240128980641322,
+          "val_recall": 0.5214007782101168,
+          "val_fpr": 0.019876627827278958,
+          "val_precision": 0.24814814814814815,
+          "target_max_fpr": 0.02
+        },
+        "val_metrics": {
+          "n_samples": 20683,
+          "n_positives": 257,
+          "prevalence": 0.012425663588454285,
+          "average_precision": 0.45219228354319935,
+          "roc_auc": 0.9391206599051105,
+          "threshold": 0.5240128980641322,
+          "precision": 0.24814814814814815,
+          "recall": 0.5214007782101168,
+          "f1": 0.33626097867001253,
+          "fpr": 0.019876627827278958,
+          "tp": 134,
+          "fp": 406,
+          "fn": 123,
+          "tn": 20020,
+          "recall_at_fpr": {
+            "0.01": {
+              "recall": 0.48638132295719844,
+              "actual_fpr": 0.0054832076764907475,
+              "threshold": 0.5752940127530792
+            },
+            "0.02": {
+              "recall": 0.5214007782101168,
+              "actual_fpr": 0.019876627827278958,
+              "threshold": 0.5240128980641322
+            },
+            "0.05": {
+              "recall": 0.5914396887159533,
+              "actual_fpr": 0.04504063448545971,
+              "threshold": 0.4813316469023854
+            }
+          }
+        },
+        "per_pattern_recall": {
+          "abnormal_spending": {
+            "count": 73,
+            "detected": 29,
+            "recall": 0.3972602739726027,
+            "mean_prob": 0.5526888551871293
+          },
+          "fan_in": {
+            "count": 14,
+            "detected": 8,
+            "recall": 0.5714285714285714,
+            "mean_prob": 0.6133615218474615
+          },
+          "fan_out": {
+            "count": 16,
+            "detected": 9,
+            "recall": 0.5625,
+            "mean_prob": 0.6375604903250074
+          },
+          "possible_account_takeover": {
+            "count": 75,
+            "detected": 33,
+            "recall": 0.44,
+            "mean_prob": 0.5703341436224446
+          },
+          "possible_mule_network": {
+            "count": 12,
+            "detected": 1,
+            "recall": 0.08333333333333333,
+            "mean_prob": 0.4359415259941431
+          },
+          "rapid_burst": {
+            "count": 67,
+            "detected": 54,
+            "recall": 0.8059701492537313,
+            "mean_prob": 0.8172000186087883
+          }
+        },
+        "top_features": [
+          {
+            "feature": "is_new_beneficiary",
+            "importance": 0.29690457181845753
+          },
+          {
+            "feature": "seconds_since_prev_sender_txn",
+            "importance": 0.10078850641466826
+          },
+          {
+            "feature": "log_seconds_since_prev_sender_txn",
+            "importance": 0.09977052832784658
+          },
+          {
+            "feature": "sender_distinct_receivers_1h",
+            "importance": 0.05602377742908288
+          },
+          {
+            "feature": "sender_txn_count_1h",
+            "importance": 0.05520679811327013
+          },
+          {
+            "feature": "sender_amount_sum_1h",
+            "importance": 0.051828442395328585
+          },
+          {
+            "feature": "receiver_amount_sum_1h",
+            "importance": 0.04186534144530287
+          },
+          {
+            "feature": "receiver_fan_in_count_1h",
+            "importance": 0.035752602965529866
+          }
+        ]
+      },
+      "xgboost": {
+        "model_name": "xgboost",
+        "display_name": "XGBoost",
+        "train_info": {
+          "model_name": "xgboost",
+          "display_name": "XGBoost",
+          "hyperparameters": {
+            "n_estimators": 200,
+            "max_depth": 5,
+            "learning_rate": 0.05,
+            "scale_pos_weight": 75.88729016786571,
+            "eval_metric": "aucpr",
+            "random_state": 42
+          },
+          "n_train": 64124,
+          "n_train_pos": 834,
+          "n_train_neg": 63290,
+          "train_prevalence": 0.013006050776620297,
+          "fit_time_sec": 0.7592
+        },
+        "threshold_selection": {
+          "threshold": 0.6532208323478699,
+          "val_recall": 0.5330739299610895,
+          "val_fpr": 0.019533927347498287,
+          "val_precision": 0.2555970149253731,
+          "target_max_fpr": 0.02
+        },
+        "val_metrics": {
+          "n_samples": 20683,
+          "n_positives": 257,
+          "prevalence": 0.012425663588454285,
+          "average_precision": 0.4663092451748969,
+          "roc_auc": 0.9417481572467531,
+          "threshold": 0.6532208323478699,
+          "precision": 0.2555970149253731,
+          "recall": 0.5330739299610895,
+          "f1": 0.3455233291298865,
+          "fpr": 0.019533927347498287,
+          "tp": 137,
+          "fp": 399,
+          "fn": 120,
+          "tn": 20027,
+          "recall_at_fpr": {
+            "0.01": {
+              "recall": 0.49416342412451364,
+              "actual_fpr": 0.009693527856653285,
+              "threshold": 0.6857956647872925
+            },
+            "0.02": {
+              "recall": 0.5330739299610895,
+              "actual_fpr": 0.019533927347498287,
+              "threshold": 0.6532208323478699
+            },
+            "0.05": {
+              "recall": 0.6108949416342413,
+              "actual_fpr": 0.04876138255164986,
+              "threshold": 0.5872561931610107
+            }
+          }
+        },
+        "per_pattern_recall": {
+          "abnormal_spending": {
+            "count": 73,
+            "detected": 33,
+            "recall": 0.4520547945205479,
+            "mean_prob": 0.6323649203277206
+          },
+          "fan_in": {
+            "count": 14,
+            "detected": 10,
+            "recall": 0.7142857142857143,
+            "mean_prob": 0.7952590009995869
+          },
+          "fan_out": {
+            "count": 16,
+            "detected": 11,
+            "recall": 0.6875,
+            "mean_prob": 0.7907763561233878
+          },
+          "possible_account_takeover": {
+            "count": 75,
+            "detected": 34,
+            "recall": 0.4533333333333333,
+            "mean_prob": 0.637544148961703
+          },
+          "possible_mule_network": {
+            "count": 12,
+            "detected": 0,
+            "recall": 0.0,
+            "mean_prob": 0.4643341849247615
+          },
+          "rapid_burst": {
+            "count": 67,
+            "detected": 49,
+            "recall": 0.7313432835820896,
+            "mean_prob": 0.8354778779086782
+          }
+        },
+        "top_features": [
+          {
+            "feature": "is_new_beneficiary",
+            "importance": 0.5422347784042358
+          },
+          {
+            "feature": "seconds_since_prev_sender_txn",
+            "importance": 0.10769959539175034
+          },
+          {
+            "feature": "receiver_amount_sum_1h",
+            "importance": 0.04111849516630173
+          },
+          {
+            "feature": "sender_txn_count_1h",
+            "importance": 0.026156770065426826
+          },
+          {
+            "feature": "sender_prior_tx_count",
+            "importance": 0.025777246803045273
+          },
+          {
+            "feature": "tx_type_IMPS",
+            "importance": 0.017331521958112717
+          },
+          {
+            "feature": "mcat_retail_merchant",
+            "importance": 0.016575224697589874
+          },
+          {
+            "feature": "mcat_ecommerce",
+            "importance": 0.015879279002547264
+          }
+        ]
+      }
+    }
+  },
+  "local_banks": {
+    "SBI": {
+      "scope": "local_SBI",
+      "privacy_status": "BANK-LOCAL SILO (PRIVATE)",
+      "n_train": 20064,
+      "n_train_pos": 142,
+      "train_prevalence": 0.007077352472089314,
+      "n_val": 6530,
+      "n_val_pos": 53,
+      "val_prevalence": 0.008116385911179172,
+      "models": {
+        "logistic_regression": {
+          "model_name": "logistic_regression",
+          "display_name": "Logistic Regression",
+          "train_info": {
+            "model_name": "logistic_regression",
+            "display_name": "Logistic Regression",
+            "hyperparameters": {
+              "class_weight": "balanced",
+              "max_iter": 1000,
+              "random_state": 42
+            },
+            "n_train": 20064,
+            "n_train_pos": 142,
+            "n_train_neg": 19922,
+            "train_prevalence": 0.007077352472089314,
+            "fit_time_sec": 0.1468
+          },
+          "threshold_selection": {
+            "threshold": 0.9071694612503052,
+            "val_recall": 0.41509433962264153,
+            "val_fpr": 0.019762235602902578,
+            "val_precision": 0.14666666666666667,
+            "target_max_fpr": 0.02
+          },
+          "val_metrics": {
+            "n_samples": 6530,
+            "n_positives": 53,
+            "prevalence": 0.008116385911179172,
+            "average_precision": 0.24280526810079403,
+            "roc_auc": 0.9184691258764686,
+            "threshold": 0.9071694612503052,
+            "precision": 0.14666666666666667,
+            "recall": 0.41509433962264153,
+            "f1": 0.21674876847290642,
+            "fpr": 0.019762235602902578,
+            "tp": 22,
+            "fp": 128,
+            "fn": 31,
+            "tn": 6349,
+            "recall_at_fpr": {
+              "0.01": {
+                "recall": 0.39622641509433965,
+                "actual_fpr": 0.006330091091554732,
+                "threshold": 0.9528394341468811
+              },
+              "0.02": {
+                "recall": 0.41509433962264153,
+                "actual_fpr": 0.019762235602902578,
+                "threshold": 0.9071694612503052
+              },
+              "0.05": {
+                "recall": 0.49056603773584906,
+                "actual_fpr": 0.04523699243476918,
+                "threshold": 0.8494032621383667
+              }
+            }
+          },
+          "per_pattern_recall": {
+            "abnormal_spending": {
+              "count": 28,
+              "detected": 9,
+              "recall": 0.32142857142857145,
+              "mean_prob": 0.7522402570715973
+            },
+            "fan_in": {
+              "count": 3,
+              "detected": 1,
+              "recall": 0.3333333333333333,
+              "mean_prob": 0.7043090562025706
+            },
+            "fan_out": {
+              "count": 4,
+              "detected": 4,
+              "recall": 1.0,
+              "mean_prob": 0.9713571518659592
+            },
+            "possible_account_takeover": {
+              "count": 8,
+              "detected": 3,
+              "recall": 0.375,
+              "mean_prob": 0.7964844740927219
+            },
+            "possible_mule_network": {
+              "count": 4,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.6969475895166397
+            },
+            "rapid_burst": {
+              "count": 6,
+              "detected": 5,
+              "recall": 0.8333333333333334,
+              "mean_prob": 0.9653850793838501
+            }
+          },
+          "top_features": [
+            {
+              "feature": "is_new_beneficiary",
+              "importance": 6.759765148162842,
+              "signed_coef": 6.759765148162842
+            },
+            {
+              "feature": "sender_txn_count_1h",
+              "importance": 3.4312539100646973,
+              "signed_coef": -3.4312539100646973
+            },
+            {
+              "feature": "sender_distinct_receivers_1h",
+              "importance": 2.514007329940796,
+              "signed_coef": 2.514007329940796
+            },
+            {
+              "feature": "receiver_fan_in_count_24h",
+              "importance": 1.4877474308013916,
+              "signed_coef": -1.4877474308013916
+            },
+            {
+              "feature": "receiver_fan_in_count_1h",
+              "importance": 1.378937005996704,
+              "signed_coef": 1.378937005996704
+            },
+            {
+              "feature": "sender_amount_sum_24h",
+              "importance": 1.1953240633010864,
+              "signed_coef": -1.1953240633010864
+            },
+            {
+              "feature": "tx_type_credit_card",
+              "importance": 0.9890366792678833,
+              "signed_coef": -0.9890366792678833
+            },
+            {
+              "feature": "mcat_retail_merchant",
+              "importance": 0.919080376625061,
+              "signed_coef": -0.919080376625061
+            }
+          ]
+        },
+        "random_forest": {
+          "model_name": "random_forest",
+          "display_name": "Random Forest",
+          "train_info": {
+            "model_name": "random_forest",
+            "display_name": "Random Forest",
+            "hyperparameters": {
+              "n_estimators": 200,
+              "max_depth": 12,
+              "class_weight": "balanced",
+              "n_jobs": -1,
+              "random_state": 42
+            },
+            "n_train": 20064,
+            "n_train_pos": 142,
+            "n_train_neg": 19922,
+            "train_prevalence": 0.007077352472089314,
+            "fit_time_sec": 0.8754
+          },
+          "threshold_selection": {
+            "threshold": 0.46908064413697914,
+            "val_recall": 0.32075471698113206,
+            "val_fpr": 0.01621120889300602,
+            "val_precision": 0.13934426229508196,
+            "target_max_fpr": 0.02
+          },
+          "val_metrics": {
+            "n_samples": 6530,
+            "n_positives": 53,
+            "prevalence": 0.008116385911179172,
+            "average_precision": 0.24342212469944766,
+            "roc_auc": 0.9098435392579257,
+            "threshold": 0.46908064413697914,
+            "precision": 0.13934426229508196,
+            "recall": 0.32075471698113206,
+            "f1": 0.19428571428571428,
+            "fpr": 0.01621120889300602,
+            "tp": 17,
+            "fp": 105,
+            "fn": 36,
+            "tn": 6372,
+            "recall_at_fpr": {
+              "0.01": {
+                "recall": 0.2641509433962264,
+                "actual_fpr": 0.006021306160259379,
+                "threshold": 0.5314126678719784
+              },
+              "0.02": {
+                "recall": 0.32075471698113206,
+                "actual_fpr": 0.01621120889300602,
+                "threshold": 0.46908064413697914
+              },
+              "0.05": {
+                "recall": 0.39622641509433965,
+                "actual_fpr": 0.047244094488188976,
+                "threshold": 0.3875145025357808
+              }
+            }
+          },
+          "per_pattern_recall": {
+            "abnormal_spending": {
+              "count": 28,
+              "detected": 8,
+              "recall": 0.2857142857142857,
+              "mean_prob": 0.3715855542712608
+            },
+            "fan_in": {
+              "count": 3,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.2684943165359262
+            },
+            "fan_out": {
+              "count": 4,
+              "detected": 2,
+              "recall": 0.5,
+              "mean_prob": 0.42489599294284536
+            },
+            "possible_account_takeover": {
+              "count": 8,
+              "detected": 1,
+              "recall": 0.125,
+              "mean_prob": 0.38931925651509236
+            },
+            "possible_mule_network": {
+              "count": 4,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.2506998723938994
+            },
+            "rapid_burst": {
+              "count": 6,
+              "detected": 6,
+              "recall": 1.0,
+              "mean_prob": 0.717811653906812
+            }
+          },
+          "top_features": [
+            {
+              "feature": "is_new_beneficiary",
+              "importance": 0.2959427945430939
+            },
+            {
+              "feature": "log_seconds_since_prev_sender_txn",
+              "importance": 0.09007273928834342
+            },
+            {
+              "feature": "seconds_since_prev_sender_txn",
+              "importance": 0.08999446802376947
+            },
+            {
+              "feature": "amount",
+              "importance": 0.048354380681596636
+            },
+            {
+              "feature": "log_amount",
+              "importance": 0.047890183549718524
+            },
+            {
+              "feature": "amount_ratio_vs_sender_mean",
+              "importance": 0.03999531799804992
+            },
+            {
+              "feature": "amount_zscore_vs_sender_history",
+              "importance": 0.03820919515230388
+            },
+            {
+              "feature": "sender_distinct_receivers_1h",
+              "importance": 0.03495719251529211
+            }
+          ]
+        },
+        "xgboost": {
+          "model_name": "xgboost",
+          "display_name": "XGBoost",
+          "train_info": {
+            "model_name": "xgboost",
+            "display_name": "XGBoost",
+            "hyperparameters": {
+              "n_estimators": 200,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "scale_pos_weight": 140.29577464788733,
+              "eval_metric": "aucpr",
+              "random_state": 42
+            },
+            "n_train": 20064,
+            "n_train_pos": 142,
+            "n_train_neg": 19922,
+            "train_prevalence": 0.007077352472089314,
+            "fit_time_sec": 0.3833
+          },
+          "threshold_selection": {
+            "threshold": 0.6816071271896362,
+            "val_recall": 0.2830188679245283,
+            "val_fpr": 0.017755133549482785,
+            "val_precision": 0.11538461538461539,
+            "target_max_fpr": 0.02
+          },
+          "val_metrics": {
+            "n_samples": 6530,
+            "n_positives": 53,
+            "prevalence": 0.008116385911179172,
+            "average_precision": 0.2049024185250596,
+            "roc_auc": 0.8965949178661213,
+            "threshold": 0.6816071271896362,
+            "precision": 0.11538461538461539,
+            "recall": 0.2830188679245283,
+            "f1": 0.16393442622950818,
+            "fpr": 0.017755133549482785,
+            "tp": 15,
+            "fp": 115,
+            "fn": 38,
+            "tn": 6362,
+            "recall_at_fpr": {
+              "0.01": {
+                "recall": 0.20754716981132076,
+                "actual_fpr": 0.004477381503782615,
+                "threshold": 0.7969227433204651
+              },
+              "0.02": {
+                "recall": 0.2830188679245283,
+                "actual_fpr": 0.017755133549482785,
+                "threshold": 0.6816071271896362
+              },
+              "0.05": {
+                "recall": 0.32075471698113206,
+                "actual_fpr": 0.04832484174772271,
+                "threshold": 0.5197564959526062
+              }
+            }
+          },
+          "per_pattern_recall": {
+            "abnormal_spending": {
+              "count": 28,
+              "detected": 7,
+              "recall": 0.25,
+              "mean_prob": 0.3932513506151736
+            },
+            "fan_in": {
+              "count": 3,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.11017446964979172
+            },
+            "fan_out": {
+              "count": 4,
+              "detected": 3,
+              "recall": 0.75,
+              "mean_prob": 0.7769978269934654
+            },
+            "possible_account_takeover": {
+              "count": 8,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.23785868752747774
+            },
+            "possible_mule_network": {
+              "count": 4,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.12817637575790286
+            },
+            "rapid_burst": {
+              "count": 6,
+              "detected": 5,
+              "recall": 0.8333333333333334,
+              "mean_prob": 0.7729153235753378
+            }
+          },
+          "top_features": [
+            {
+              "feature": "is_new_beneficiary",
+              "importance": 0.4240114688873291
+            },
+            {
+              "feature": "seconds_since_prev_sender_txn",
+              "importance": 0.06008592247962952
+            },
+            {
+              "feature": "mcat_travel_dining",
+              "importance": 0.04122508317232132
+            },
+            {
+              "feature": "sender_prior_tx_count",
+              "importance": 0.03759203106164932
+            },
+            {
+              "feature": "mcat_utilities_bills",
+              "importance": 0.035948365926742554
+            },
+            {
+              "feature": "tx_type_NEFT",
+              "importance": 0.02776513248682022
+            },
+            {
+              "feature": "receiver_fan_in_count_24h",
+              "importance": 0.0272919200360775
+            },
+            {
+              "feature": "amount",
+              "importance": 0.024627894163131714
+            }
+          ]
+        }
+      }
+    },
+    "HDFC": {
+      "scope": "local_HDFC",
+      "privacy_status": "BANK-LOCAL SILO (PRIVATE)",
+      "n_train": 21411,
+      "n_train_pos": 208,
+      "train_prevalence": 0.009714632665452338,
+      "n_val": 6786,
+      "n_val_pos": 46,
+      "val_prevalence": 0.006778661951075744,
+      "models": {
+        "logistic_regression": {
+          "model_name": "logistic_regression",
+          "display_name": "Logistic Regression",
+          "train_info": {
+            "model_name": "logistic_regression",
+            "display_name": "Logistic Regression",
+            "hyperparameters": {
+              "class_weight": "balanced",
+              "max_iter": 1000,
+              "random_state": 42
+            },
+            "n_train": 21411,
+            "n_train_pos": 208,
+            "n_train_neg": 21203,
+            "train_prevalence": 0.009714632665452338,
+            "fit_time_sec": 0.2071
+          },
+          "threshold_selection": {
+            "threshold": 0.8419570326805115,
+            "val_recall": 0.5652173913043478,
+            "val_fpr": 0.018991097922848664,
+            "val_precision": 0.16883116883116883,
+            "target_max_fpr": 0.02
+          },
+          "val_metrics": {
+            "n_samples": 6786,
+            "n_positives": 46,
+            "prevalence": 0.006778661951075744,
+            "average_precision": 0.4555445164118224,
+            "roc_auc": 0.9483002193265386,
+            "threshold": 0.8419570326805115,
+            "precision": 0.16883116883116883,
+            "recall": 0.5652173913043478,
+            "f1": 0.26,
+            "fpr": 0.018991097922848664,
+            "tp": 26,
+            "fp": 128,
+            "fn": 20,
+            "tn": 6612,
+            "recall_at_fpr": {
+              "0.01": {
+                "recall": 0.5434782608695652,
+                "actual_fpr": 0.005489614243323442,
+                "threshold": 0.9245717525482178
+              },
+              "0.02": {
+                "recall": 0.5652173913043478,
+                "actual_fpr": 0.018991097922848664,
+                "threshold": 0.8419570326805115
+              },
+              "0.05": {
+                "recall": 0.6304347826086957,
+                "actual_fpr": 0.04658753709198813,
+                "threshold": 0.764471173286438
+              }
+            }
+          },
+          "per_pattern_recall": {
+            "abnormal_spending": {
+              "count": 9,
+              "detected": 3,
+              "recall": 0.3333333333333333,
+              "mean_prob": 0.7198557919926114
+            },
+            "fan_in": {
+              "count": 3,
+              "detected": 1,
+              "recall": 0.3333333333333333,
+              "mean_prob": 0.6760578552881876
+            },
+            "fan_out": {
+              "count": 4,
+              "detected": 3,
+              "recall": 0.75,
+              "mean_prob": 0.8545800670981407
+            },
+            "possible_account_takeover": {
+              "count": 10,
+              "detected": 4,
+              "recall": 0.4,
+              "mean_prob": 0.7790279418230057
+            },
+            "possible_mule_network": {
+              "count": 3,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.7015623847643534
+            },
+            "rapid_burst": {
+              "count": 17,
+              "detected": 15,
+              "recall": 0.8823529411764706,
+              "mean_prob": 0.9589246336151572
+            }
+          },
+          "top_features": [
+            {
+              "feature": "is_new_beneficiary",
+              "importance": 6.655859470367432,
+              "signed_coef": 6.655859470367432
+            },
+            {
+              "feature": "sender_txn_count_24h",
+              "importance": 2.344212770462036,
+              "signed_coef": -2.344212770462036
+            },
+            {
+              "feature": "sender_distinct_receivers_24h",
+              "importance": 1.4910684823989868,
+              "signed_coef": 1.4910684823989868
+            },
+            {
+              "feature": "sender_amount_sum_24h",
+              "importance": 1.246230959892273,
+              "signed_coef": -1.246230959892273
+            },
+            {
+              "feature": "sender_distinct_receivers_1h",
+              "importance": 1.2337429523468018,
+              "signed_coef": 1.2337429523468018
+            },
+            {
+              "feature": "sender_txn_count_1h",
+              "importance": 0.8271530866622925,
+              "signed_coef": -0.8271530866622925
+            },
+            {
+              "feature": "log_seconds_since_prev_sender_txn",
+              "importance": 0.7568660974502563,
+              "signed_coef": -0.7568660974502563
+            },
+            {
+              "feature": "sender_amount_sum_1h",
+              "importance": 0.7396506071090698,
+              "signed_coef": 0.7396506071090698
+            }
+          ]
+        },
+        "random_forest": {
+          "model_name": "random_forest",
+          "display_name": "Random Forest",
+          "train_info": {
+            "model_name": "random_forest",
+            "display_name": "Random Forest",
+            "hyperparameters": {
+              "n_estimators": 200,
+              "max_depth": 12,
+              "class_weight": "balanced",
+              "n_jobs": -1,
+              "random_state": 42
+            },
+            "n_train": 21411,
+            "n_train_pos": 208,
+            "n_train_neg": 21203,
+            "train_prevalence": 0.009714632665452338,
+            "fit_time_sec": 0.961
+          },
+          "threshold_selection": {
+            "threshold": 0.48343532762114827,
+            "val_recall": 0.5,
+            "val_fpr": 0.0066765578635014835,
+            "val_precision": 0.3382352941176471,
+            "target_max_fpr": 0.02
+          },
+          "val_metrics": {
+            "n_samples": 6786,
+            "n_positives": 46,
+            "prevalence": 0.006778661951075744,
+            "average_precision": 0.3987371902956604,
+            "roc_auc": 0.9347213262804799,
+            "threshold": 0.48343532762114827,
+            "precision": 0.3382352941176471,
+            "recall": 0.5,
+            "f1": 0.40350877192982454,
+            "fpr": 0.0066765578635014835,
+            "tp": 23,
+            "fp": 45,
+            "fn": 23,
+            "tn": 6695,
+            "recall_at_fpr": {
+              "0.01": {
+                "recall": 0.5,
+                "actual_fpr": 0.0066765578635014835,
+                "threshold": 0.48343532762114827
+              },
+              "0.02": {
+                "recall": 0.5,
+                "actual_fpr": 0.0066765578635014835,
+                "threshold": 0.48343532762114827
+              },
+              "0.05": {
+                "recall": 0.5652173913043478,
+                "actual_fpr": 0.04080118694362018,
+                "threshold": 0.40151407935788475
+              }
+            }
+          },
+          "per_pattern_recall": {
+            "abnormal_spending": {
+              "count": 9,
+              "detected": 4,
+              "recall": 0.4444444444444444,
+              "mean_prob": 0.4685966082700388
+            },
+            "fan_in": {
+              "count": 3,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.21004611384200564
+            },
+            "fan_out": {
+              "count": 4,
+              "detected": 2,
+              "recall": 0.5,
+              "mean_prob": 0.5081812525150495
+            },
+            "possible_account_takeover": {
+              "count": 10,
+              "detected": 3,
+              "recall": 0.3,
+              "mean_prob": 0.3724654486452523
+            },
+            "possible_mule_network": {
+              "count": 3,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.2970314509440133
+            },
+            "rapid_burst": {
+              "count": 17,
+              "detected": 14,
+              "recall": 0.8235294117647058,
+              "mean_prob": 0.7360874695856303
+            }
+          },
+          "top_features": [
+            {
+              "feature": "is_new_beneficiary",
+              "importance": 0.21313738110402627
+            },
+            {
+              "feature": "log_seconds_since_prev_sender_txn",
+              "importance": 0.12831189841865337
+            },
+            {
+              "feature": "seconds_since_prev_sender_txn",
+              "importance": 0.12360396978562287
+            },
+            {
+              "feature": "sender_amount_sum_1h",
+              "importance": 0.07462443838872268
+            },
+            {
+              "feature": "sender_distinct_receivers_1h",
+              "importance": 0.06942275401351505
+            },
+            {
+              "feature": "sender_txn_count_1h",
+              "importance": 0.05974450243061054
+            },
+            {
+              "feature": "sender_txn_count_24h",
+              "importance": 0.031895959122048595
+            },
+            {
+              "feature": "log_amount",
+              "importance": 0.031619207153905024
+            }
+          ]
+        },
+        "xgboost": {
+          "model_name": "xgboost",
+          "display_name": "XGBoost",
+          "train_info": {
+            "model_name": "xgboost",
+            "display_name": "XGBoost",
+            "hyperparameters": {
+              "n_estimators": 200,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "scale_pos_weight": 101.9375,
+              "eval_metric": "aucpr",
+              "random_state": 42
+            },
+            "n_train": 21411,
+            "n_train_pos": 208,
+            "n_train_neg": 21203,
+            "train_prevalence": 0.009714632665452338,
+            "fit_time_sec": 0.3892
+          },
+          "threshold_selection": {
+            "threshold": 0.5046895742416382,
+            "val_recall": 0.5434782608695652,
+            "val_fpr": 0.01973293768545994,
+            "val_precision": 0.15822784810126583,
+            "target_max_fpr": 0.02
+          },
+          "val_metrics": {
+            "n_samples": 6786,
+            "n_positives": 46,
+            "prevalence": 0.006778661951075744,
+            "average_precision": 0.40828587252811227,
+            "roc_auc": 0.9399496839117533,
+            "threshold": 0.5046895742416382,
+            "precision": 0.15822784810126583,
+            "recall": 0.5434782608695652,
+            "f1": 0.24509803921568626,
+            "fpr": 0.01973293768545994,
+            "tp": 25,
+            "fp": 133,
+            "fn": 21,
+            "tn": 6607,
+            "recall_at_fpr": {
+              "0.01": {
+                "recall": 0.5,
+                "actual_fpr": 0.004599406528189911,
+                "threshold": 0.6689163446426392
+              },
+              "0.02": {
+                "recall": 0.5434782608695652,
+                "actual_fpr": 0.01973293768545994,
+                "threshold": 0.5046895742416382
+              },
+              "0.05": {
+                "recall": 0.5869565217391305,
+                "actual_fpr": 0.03560830860534125,
+                "threshold": 0.40777939558029175
+              }
+            }
+          },
+          "per_pattern_recall": {
+            "abnormal_spending": {
+              "count": 9,
+              "detected": 3,
+              "recall": 0.3333333333333333,
+              "mean_prob": 0.4331972579368287
+            },
+            "fan_in": {
+              "count": 3,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.20780029147863388
+            },
+            "fan_out": {
+              "count": 4,
+              "detected": 3,
+              "recall": 0.75,
+              "mean_prob": 0.6749024065211415
+            },
+            "possible_account_takeover": {
+              "count": 10,
+              "detected": 4,
+              "recall": 0.4,
+              "mean_prob": 0.32990518119186163
+            },
+            "possible_mule_network": {
+              "count": 3,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.1943615898489952
+            },
+            "rapid_burst": {
+              "count": 17,
+              "detected": 15,
+              "recall": 0.8823529411764706,
+              "mean_prob": 0.8752520846969941
+            }
+          },
+          "top_features": [
+            {
+              "feature": "is_new_beneficiary",
+              "importance": 0.2949388325214386
+            },
+            {
+              "feature": "seconds_since_prev_sender_txn",
+              "importance": 0.13163891434669495
+            },
+            {
+              "feature": "tx_type_IMPS",
+              "importance": 0.054354313760995865
+            },
+            {
+              "feature": "sender_prior_tx_count",
+              "importance": 0.039136216044425964
+            },
+            {
+              "feature": "mcat_travel_dining",
+              "importance": 0.034733861684799194
+            },
+            {
+              "feature": "tx_type_debit_card",
+              "importance": 0.03412488475441933
+            },
+            {
+              "feature": "tx_type_credit_card",
+              "importance": 0.0325094535946846
+            },
+            {
+              "feature": "sender_txn_count_24h",
+              "importance": 0.02808425948023796
+            }
+          ]
+        }
+      }
+    },
+    "ICICI": {
+      "scope": "local_ICICI",
+      "privacy_status": "BANK-LOCAL SILO (PRIVATE)",
+      "n_train": 12877,
+      "n_train_pos": 165,
+      "train_prevalence": 0.012813543527219072,
+      "n_val": 4217,
+      "n_val_pos": 65,
+      "val_prevalence": 0.015413801280531183,
+      "models": {
+        "logistic_regression": {
+          "model_name": "logistic_regression",
+          "display_name": "Logistic Regression",
+          "train_info": {
+            "model_name": "logistic_regression",
+            "display_name": "Logistic Regression",
+            "hyperparameters": {
+              "class_weight": "balanced",
+              "max_iter": 1000,
+              "random_state": 42
+            },
+            "n_train": 12877,
+            "n_train_pos": 165,
+            "n_train_neg": 12712,
+            "train_prevalence": 0.012813543527219072,
+            "fit_time_sec": 0.082
+          },
+          "threshold_selection": {
+            "threshold": 0.8709514141082764,
+            "val_recall": 0.5538461538461539,
+            "val_fpr": 0.019026974951830443,
+            "val_precision": 0.3130434782608696,
+            "target_max_fpr": 0.02
+          },
+          "val_metrics": {
+            "n_samples": 4217,
+            "n_positives": 65,
+            "prevalence": 0.015413801280531183,
+            "average_precision": 0.4752666504953224,
+            "roc_auc": 0.9429783607529273,
+            "threshold": 0.8709514141082764,
+            "precision": 0.3130434782608696,
+            "recall": 0.5538461538461539,
+            "f1": 0.4,
+            "fpr": 0.019026974951830443,
+            "tp": 36,
+            "fp": 79,
+            "fn": 29,
+            "tn": 4073,
+            "recall_at_fpr": {
+              "0.01": {
+                "recall": 0.5230769230769231,
+                "actual_fpr": 0.008670520231213872,
+                "threshold": 0.9132848381996155
+              },
+              "0.02": {
+                "recall": 0.5538461538461539,
+                "actual_fpr": 0.019026974951830443,
+                "threshold": 0.8709514141082764
+              },
+              "0.05": {
+                "recall": 0.5846153846153846,
+                "actual_fpr": 0.039739884393063585,
+                "threshold": 0.8231462836265564
+              }
+            }
+          },
+          "per_pattern_recall": {
+            "abnormal_spending": {
+              "count": 14,
+              "detected": 4,
+              "recall": 0.2857142857142857,
+              "mean_prob": 0.7213409497801747
+            },
+            "fan_in": {
+              "count": 3,
+              "detected": 1,
+              "recall": 0.3333333333333333,
+              "mean_prob": 0.8251342376073202
+            },
+            "possible_account_takeover": {
+              "count": 19,
+              "detected": 8,
+              "recall": 0.42105263157894735,
+              "mean_prob": 0.7867077243955511
+            },
+            "possible_mule_network": {
+              "count": 2,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.698905736207962
+            },
+            "rapid_burst": {
+              "count": 27,
+              "detected": 23,
+              "recall": 0.8518518518518519,
+              "mean_prob": 0.9503893410718
+            }
+          },
+          "top_features": [
+            {
+              "feature": "is_new_beneficiary",
+              "importance": 6.152117729187012,
+              "signed_coef": 6.152117729187012
+            },
+            {
+              "feature": "sender_distinct_receivers_1h",
+              "importance": 1.6215760707855225,
+              "signed_coef": 1.6215760707855225
+            },
+            {
+              "feature": "sender_txn_count_24h",
+              "importance": 1.6037706136703491,
+              "signed_coef": -1.6037706136703491
+            },
+            {
+              "feature": "sender_txn_count_1h",
+              "importance": 1.3973972797393799,
+              "signed_coef": -1.3973972797393799
+            },
+            {
+              "feature": "sender_distinct_receivers_24h",
+              "importance": 1.0983102321624756,
+              "signed_coef": 1.0983102321624756
+            },
+            {
+              "feature": "mcat_utilities_bills",
+              "importance": 0.7352126240730286,
+              "signed_coef": -0.7352126240730286
+            },
+            {
+              "feature": "receiver_fan_in_count_1h",
+              "importance": 0.7338405251502991,
+              "signed_coef": 0.7338405251502991
+            },
+            {
+              "feature": "log_seconds_since_prev_sender_txn",
+              "importance": 0.45880457758903503,
+              "signed_coef": -0.45880457758903503
+            }
+          ]
+        },
+        "random_forest": {
+          "model_name": "random_forest",
+          "display_name": "Random Forest",
+          "train_info": {
+            "model_name": "random_forest",
+            "display_name": "Random Forest",
+            "hyperparameters": {
+              "n_estimators": 200,
+              "max_depth": 12,
+              "class_weight": "balanced",
+              "n_jobs": -1,
+              "random_state": 42
+            },
+            "n_train": 12877,
+            "n_train_pos": 165,
+            "n_train_neg": 12712,
+            "train_prevalence": 0.012813543527219072,
+            "fit_time_sec": 0.7314
+          },
+          "threshold_selection": {
+            "threshold": 0.39464191617708544,
+            "val_recall": 0.5692307692307692,
+            "val_fpr": 0.018304431599229287,
+            "val_precision": 0.3274336283185841,
+            "target_max_fpr": 0.02
+          },
+          "val_metrics": {
+            "n_samples": 4217,
+            "n_positives": 65,
+            "prevalence": 0.015413801280531183,
+            "average_precision": 0.5353745117859232,
+            "roc_auc": 0.9491144212242478,
+            "threshold": 0.39464191617708544,
+            "precision": 0.3274336283185841,
+            "recall": 0.5692307692307692,
+            "f1": 0.4157303370786517,
+            "fpr": 0.018304431599229287,
+            "tp": 37,
+            "fp": 76,
+            "fn": 28,
+            "tn": 4076,
+            "recall_at_fpr": {
+              "0.01": {
+                "recall": 0.5230769230769231,
+                "actual_fpr": 0.004335260115606936,
+                "threshold": 0.49758829223895495
+              },
+              "0.02": {
+                "recall": 0.5692307692307692,
+                "actual_fpr": 0.018304431599229287,
+                "threshold": 0.39464191617708544
+              },
+              "0.05": {
+                "recall": 0.676923076923077,
+                "actual_fpr": 0.049614643545279384,
+                "threshold": 0.3069708693332097
+              }
+            }
+          },
+          "per_pattern_recall": {
+            "abnormal_spending": {
+              "count": 14,
+              "detected": 5,
+              "recall": 0.35714285714285715,
+              "mean_prob": 0.38887731895873695
+            },
+            "fan_in": {
+              "count": 3,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.260209321772448
+            },
+            "possible_account_takeover": {
+              "count": 19,
+              "detected": 9,
+              "recall": 0.47368421052631576,
+              "mean_prob": 0.3774434032655402
+            },
+            "possible_mule_network": {
+              "count": 2,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.2232546101741482
+            },
+            "rapid_burst": {
+              "count": 27,
+              "detected": 23,
+              "recall": 0.8518518518518519,
+              "mean_prob": 0.6982217686783749
+            }
+          },
+          "top_features": [
+            {
+              "feature": "is_new_beneficiary",
+              "importance": 0.24749923057303339
+            },
+            {
+              "feature": "log_seconds_since_prev_sender_txn",
+              "importance": 0.10782238933517181
+            },
+            {
+              "feature": "seconds_since_prev_sender_txn",
+              "importance": 0.10465388835495971
+            },
+            {
+              "feature": "sender_amount_sum_1h",
+              "importance": 0.04546147090481302
+            },
+            {
+              "feature": "log_amount",
+              "importance": 0.04467862007230901
+            },
+            {
+              "feature": "amount",
+              "importance": 0.04382254217030488
+            },
+            {
+              "feature": "sender_distinct_receivers_1h",
+              "importance": 0.042331193980470666
+            },
+            {
+              "feature": "amount_ratio_vs_sender_mean",
+              "importance": 0.039786395290735785
+            }
+          ]
+        },
+        "xgboost": {
+          "model_name": "xgboost",
+          "display_name": "XGBoost",
+          "train_info": {
+            "model_name": "xgboost",
+            "display_name": "XGBoost",
+            "hyperparameters": {
+              "n_estimators": 200,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "scale_pos_weight": 77.04242424242425,
+              "eval_metric": "aucpr",
+              "random_state": 42
+            },
+            "n_train": 12877,
+            "n_train_pos": 165,
+            "n_train_neg": 12712,
+            "train_prevalence": 0.012813543527219072,
+            "fit_time_sec": 0.3373
+          },
+          "threshold_selection": {
+            "threshold": 0.5750009417533875,
+            "val_recall": 0.5384615384615384,
+            "val_fpr": 0.019990366088631986,
+            "val_precision": 0.2966101694915254,
+            "target_max_fpr": 0.02
+          },
+          "val_metrics": {
+            "n_samples": 4217,
+            "n_positives": 65,
+            "prevalence": 0.015413801280531183,
+            "average_precision": 0.5107141997570108,
+            "roc_auc": 0.9442937601897139,
+            "threshold": 0.5750009417533875,
+            "precision": 0.2966101694915254,
+            "recall": 0.5384615384615384,
+            "f1": 0.3825136612021858,
+            "fpr": 0.019990366088631986,
+            "tp": 35,
+            "fp": 83,
+            "fn": 30,
+            "tn": 4069,
+            "recall_at_fpr": {
+              "0.01": {
+                "recall": 0.46153846153846156,
+                "actual_fpr": 0.005539499036608863,
+                "threshold": 0.7227289080619812
+              },
+              "0.02": {
+                "recall": 0.5384615384615384,
+                "actual_fpr": 0.019990366088631986,
+                "threshold": 0.5750009417533875
+              },
+              "0.05": {
+                "recall": 0.6153846153846154,
+                "actual_fpr": 0.04841040462427745,
+                "threshold": 0.4020668566226959
+              }
+            }
+          },
+          "per_pattern_recall": {
+            "abnormal_spending": {
+              "count": 14,
+              "detected": 6,
+              "recall": 0.42857142857142855,
+              "mean_prob": 0.48819708691111635
+            },
+            "fan_in": {
+              "count": 3,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.20338251690069833
+            },
+            "possible_account_takeover": {
+              "count": 19,
+              "detected": 6,
+              "recall": 0.3157894736842105,
+              "mean_prob": 0.4110198397201633
+            },
+            "possible_mule_network": {
+              "count": 2,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.31202465295791626
+            },
+            "rapid_burst": {
+              "count": 27,
+              "detected": 23,
+              "recall": 0.8518518518518519,
+              "mean_prob": 0.8343900487999674
+            }
+          },
+          "top_features": [
+            {
+              "feature": "is_new_beneficiary",
+              "importance": 0.39712461829185486
+            },
+            {
+              "feature": "receiver_amount_sum_1h",
+              "importance": 0.082195945084095
+            },
+            {
+              "feature": "seconds_since_prev_sender_txn",
+              "importance": 0.05763328820466995
+            },
+            {
+              "feature": "tx_type_IMPS",
+              "importance": 0.051307179033756256
+            },
+            {
+              "feature": "sender_prior_tx_count",
+              "importance": 0.032715436071157455
+            },
+            {
+              "feature": "hour_cos",
+              "importance": 0.02861674502491951
+            },
+            {
+              "feature": "mcat_utilities_bills",
+              "importance": 0.027086783200502396
+            },
+            {
+              "feature": "sender_txn_count_24h",
+              "importance": 0.026242481544613838
+            }
+          ]
+        }
+      }
+    },
+    "Axis": {
+      "scope": "local_Axis",
+      "privacy_status": "BANK-LOCAL SILO (PRIVATE)",
+      "n_train": 6176,
+      "n_train_pos": 150,
+      "train_prevalence": 0.024287564766839378,
+      "n_val": 1979,
+      "n_val_pos": 41,
+      "val_prevalence": 0.020717534108135423,
+      "models": {
+        "logistic_regression": {
+          "model_name": "logistic_regression",
+          "display_name": "Logistic Regression",
+          "train_info": {
+            "model_name": "logistic_regression",
+            "display_name": "Logistic Regression",
+            "hyperparameters": {
+              "class_weight": "balanced",
+              "max_iter": 1000,
+              "random_state": 42
+            },
+            "n_train": 6176,
+            "n_train_pos": 150,
+            "n_train_neg": 6026,
+            "train_prevalence": 0.024287564766839378,
+            "fit_time_sec": 0.0579
+          },
+          "threshold_selection": {
+            "threshold": 0.917291522026062,
+            "val_recall": 0.3170731707317073,
+            "val_fpr": 0.007223942208462332,
+            "val_precision": 0.48148148148148145,
+            "target_max_fpr": 0.02
+          },
+          "val_metrics": {
+            "n_samples": 1979,
+            "n_positives": 41,
+            "prevalence": 0.020717534108135423,
+            "average_precision": 0.34079847992942963,
+            "roc_auc": 0.9098265750459362,
+            "threshold": 0.917291522026062,
+            "precision": 0.48148148148148145,
+            "recall": 0.3170731707317073,
+            "f1": 0.38235294117647056,
+            "fpr": 0.007223942208462332,
+            "tp": 13,
+            "fp": 14,
+            "fn": 28,
+            "tn": 1924,
+            "recall_at_fpr": {
+              "0.01": {
+                "recall": 0.3170731707317073,
+                "actual_fpr": 0.007223942208462332,
+                "threshold": 0.917291522026062
+              },
+              "0.02": {
+                "recall": 0.3170731707317073,
+                "actual_fpr": 0.007223942208462332,
+                "threshold": 0.917291522026062
+              },
+              "0.05": {
+                "recall": 0.43902439024390244,
+                "actual_fpr": 0.04592363261093911,
+                "threshold": 0.7838793396949768
+              }
+            }
+          },
+          "per_pattern_recall": {
+            "abnormal_spending": {
+              "count": 12,
+              "detected": 4,
+              "recall": 0.3333333333333333,
+              "mean_prob": 0.7761367460091909
+            },
+            "fan_in": {
+              "count": 3,
+              "detected": 1,
+              "recall": 0.3333333333333333,
+              "mean_prob": 0.7846548159917196
+            },
+            "possible_account_takeover": {
+              "count": 21,
+              "detected": 5,
+              "recall": 0.23809523809523808,
+              "mean_prob": 0.7038462460041046
+            },
+            "possible_mule_network": {
+              "count": 1,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.8196696043014526
+            },
+            "rapid_burst": {
+              "count": 4,
+              "detected": 3,
+              "recall": 0.75,
+              "mean_prob": 0.9485555589199066
+            }
+          },
+          "top_features": [
+            {
+              "feature": "is_new_beneficiary",
+              "importance": 5.915581703186035,
+              "signed_coef": 5.915581703186035
+            },
+            {
+              "feature": "sender_txn_count_24h",
+              "importance": 1.81857430934906,
+              "signed_coef": -1.81857430934906
+            },
+            {
+              "feature": "sender_distinct_receivers_1h",
+              "importance": 1.5650898218154907,
+              "signed_coef": 1.5650898218154907
+            },
+            {
+              "feature": "sender_txn_count_1h",
+              "importance": 1.2805603742599487,
+              "signed_coef": -1.2805603742599487
+            },
+            {
+              "feature": "sender_distinct_receivers_24h",
+              "importance": 1.024535059928894,
+              "signed_coef": 1.024535059928894
+            },
+            {
+              "feature": "receiver_fan_in_count_1h",
+              "importance": 0.9368149638175964,
+              "signed_coef": 0.9368149638175964
+            },
+            {
+              "feature": "amount_ratio_vs_sender_mean",
+              "importance": 0.5428760051727295,
+              "signed_coef": -0.5428760051727295
+            },
+            {
+              "feature": "receiver_amount_sum_1h",
+              "importance": 0.5318761467933655,
+              "signed_coef": -0.5318761467933655
+            }
+          ]
+        },
+        "random_forest": {
+          "model_name": "random_forest",
+          "display_name": "Random Forest",
+          "train_info": {
+            "model_name": "random_forest",
+            "display_name": "Random Forest",
+            "hyperparameters": {
+              "n_estimators": 200,
+              "max_depth": 12,
+              "class_weight": "balanced",
+              "n_jobs": -1,
+              "random_state": 42
+            },
+            "n_train": 6176,
+            "n_train_pos": 150,
+            "n_train_neg": 6026,
+            "train_prevalence": 0.024287564766839378,
+            "fit_time_sec": 0.7079
+          },
+          "threshold_selection": {
+            "threshold": 0.500748117258123,
+            "val_recall": 0.21951219512195122,
+            "val_fpr": 0.01393188854489164,
+            "val_precision": 0.25,
+            "target_max_fpr": 0.02
+          },
+          "val_metrics": {
+            "n_samples": 1979,
+            "n_positives": 41,
+            "prevalence": 0.020717534108135423,
+            "average_precision": 0.18358598751166041,
+            "roc_auc": 0.8869465629640817,
+            "threshold": 0.500748117258123,
+            "precision": 0.25,
+            "recall": 0.21951219512195122,
+            "f1": 0.23376623376623376,
+            "fpr": 0.01393188854489164,
+            "tp": 9,
+            "fp": 27,
+            "fn": 32,
+            "tn": 1911,
+            "recall_at_fpr": {
+              "0.01": {
+                "recall": 0.1951219512195122,
+                "actual_fpr": 0.0025799793601651187,
+                "threshold": 0.6794090131250509
+              },
+              "0.02": {
+                "recall": 0.21951219512195122,
+                "actual_fpr": 0.01393188854489164,
+                "threshold": 0.500748117258123
+              },
+              "0.05": {
+                "recall": 0.2682926829268293,
+                "actual_fpr": 0.03199174406604747,
+                "threshold": 0.4421577212753329
+              }
+            }
+          },
+          "per_pattern_recall": {
+            "abnormal_spending": {
+              "count": 12,
+              "detected": 5,
+              "recall": 0.4166666666666667,
+              "mean_prob": 0.44633049860951685
+            },
+            "fan_in": {
+              "count": 3,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.23878896508967262
+            },
+            "possible_account_takeover": {
+              "count": 21,
+              "detected": 4,
+              "recall": 0.19047619047619047,
+              "mean_prob": 0.3655879368093198
+            },
+            "possible_mule_network": {
+              "count": 1,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.3381967315715603
+            },
+            "rapid_burst": {
+              "count": 4,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.3713778536957967
+            }
+          },
+          "top_features": [
+            {
+              "feature": "is_new_beneficiary",
+              "importance": 0.22669465714804712
+            },
+            {
+              "feature": "seconds_since_prev_sender_txn",
+              "importance": 0.10717478341365835
+            },
+            {
+              "feature": "log_seconds_since_prev_sender_txn",
+              "importance": 0.09848752589277478
+            },
+            {
+              "feature": "amount",
+              "importance": 0.0545152987499838
+            },
+            {
+              "feature": "log_amount",
+              "importance": 0.05420017396315248
+            },
+            {
+              "feature": "sender_amount_sum_1h",
+              "importance": 0.045043915304640726
+            },
+            {
+              "feature": "sender_distinct_receivers_1h",
+              "importance": 0.044961955261305454
+            },
+            {
+              "feature": "amount_ratio_vs_sender_mean",
+              "importance": 0.042578086117389516
+            }
+          ]
+        },
+        "xgboost": {
+          "model_name": "xgboost",
+          "display_name": "XGBoost",
+          "train_info": {
+            "model_name": "xgboost",
+            "display_name": "XGBoost",
+            "hyperparameters": {
+              "n_estimators": 200,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "scale_pos_weight": 40.17333333333333,
+              "eval_metric": "aucpr",
+              "random_state": 42
+            },
+            "n_train": 6176,
+            "n_train_pos": 150,
+            "n_train_neg": 6026,
+            "train_prevalence": 0.024287564766839378,
+            "fit_time_sec": 0.275
+          },
+          "threshold_selection": {
+            "threshold": 0.7053802013397217,
+            "val_recall": 0.1951219512195122,
+            "val_fpr": 0.013415892672858616,
+            "val_precision": 0.23529411764705882,
+            "target_max_fpr": 0.02
+          },
+          "val_metrics": {
+            "n_samples": 1979,
+            "n_positives": 41,
+            "prevalence": 0.020717534108135423,
+            "average_precision": 0.15553152883836738,
+            "roc_auc": 0.8841526340960004,
+            "threshold": 0.7053802013397217,
+            "precision": 0.23529411764705882,
+            "recall": 0.1951219512195122,
+            "f1": 0.21333333333333335,
+            "fpr": 0.013415892672858616,
+            "tp": 8,
+            "fp": 26,
+            "fn": 33,
+            "tn": 1912,
+            "recall_at_fpr": {
+              "0.01": {
+                "recall": 0.17073170731707318,
+                "actual_fpr": 0.006707946336429308,
+                "threshold": 0.7542576789855957
+              },
+              "0.02": {
+                "recall": 0.1951219512195122,
+                "actual_fpr": 0.013415892672858616,
+                "threshold": 0.7053802013397217
+              },
+              "0.05": {
+                "recall": 0.3170731707317073,
+                "actual_fpr": 0.04540763673890609,
+                "threshold": 0.4949379861354828
+              }
+            }
+          },
+          "per_pattern_recall": {
+            "abnormal_spending": {
+              "count": 12,
+              "detected": 4,
+              "recall": 0.3333333333333333,
+              "mean_prob": 0.4971276625680427
+            },
+            "fan_in": {
+              "count": 3,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.3027791455388069
+            },
+            "possible_account_takeover": {
+              "count": 21,
+              "detected": 4,
+              "recall": 0.19047619047619047,
+              "mean_prob": 0.32983402712714105
+            },
+            "possible_mule_network": {
+              "count": 1,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.35496193170547485
+            },
+            "rapid_burst": {
+              "count": 4,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.19543500989675522
+            }
+          },
+          "top_features": [
+            {
+              "feature": "is_new_beneficiary",
+              "importance": 0.30677321553230286
+            },
+            {
+              "feature": "seconds_since_prev_sender_txn",
+              "importance": 0.07568438351154327
+            },
+            {
+              "feature": "receiver_fan_in_count_1h",
+              "importance": 0.05676766857504845
+            },
+            {
+              "feature": "mcat_retail_merchant",
+              "importance": 0.04371413588523865
+            },
+            {
+              "feature": "receiver_fan_in_count_24h",
+              "importance": 0.041307058185338974
+            },
+            {
+              "feature": "tx_type_NEFT",
+              "importance": 0.03070913255214691
+            },
+            {
+              "feature": "tx_type_RTGS",
+              "importance": 0.02928299643099308
+            },
+            {
+              "feature": "tx_type_UPI",
+              "importance": 0.02508826181292534
+            }
+          ]
+        }
+      }
+    },
+    "Kotak": {
+      "scope": "local_Kotak",
+      "privacy_status": "BANK-LOCAL SILO (PRIVATE)",
+      "n_train": 3596,
+      "n_train_pos": 169,
+      "train_prevalence": 0.04699666295884316,
+      "n_val": 1171,
+      "n_val_pos": 52,
+      "val_prevalence": 0.0444064901793339,
+      "models": {
+        "logistic_regression": {
+          "model_name": "logistic_regression",
+          "display_name": "Logistic Regression",
+          "train_info": {
+            "model_name": "logistic_regression",
+            "display_name": "Logistic Regression",
+            "hyperparameters": {
+              "class_weight": "balanced",
+              "max_iter": 1000,
+              "random_state": 42
+            },
+            "n_train": 3596,
+            "n_train_pos": 169,
+            "n_train_neg": 3427,
+            "train_prevalence": 0.04699666295884316,
+            "fit_time_sec": 0.034
+          },
+          "threshold_selection": {
+            "threshold": 0.9132976531982422,
+            "val_recall": 0.5,
+            "val_fpr": 0.005361930294906166,
+            "val_precision": 0.8125,
+            "target_max_fpr": 0.02
+          },
+          "val_metrics": {
+            "n_samples": 1171,
+            "n_positives": 52,
+            "prevalence": 0.0444064901793339,
+            "average_precision": 0.5887952369642724,
+            "roc_auc": 0.9291606516807589,
+            "threshold": 0.9132976531982422,
+            "precision": 0.8125,
+            "recall": 0.5,
+            "f1": 0.6190476190476191,
+            "fpr": 0.005361930294906166,
+            "tp": 26,
+            "fp": 6,
+            "fn": 26,
+            "tn": 1113,
+            "recall_at_fpr": {
+              "0.01": {
+                "recall": 0.5,
+                "actual_fpr": 0.005361930294906166,
+                "threshold": 0.9132976531982422
+              },
+              "0.02": {
+                "recall": 0.5,
+                "actual_fpr": 0.005361930294906166,
+                "threshold": 0.9132976531982422
+              },
+              "0.05": {
+                "recall": 0.5961538461538461,
+                "actual_fpr": 0.049151027703306524,
+                "threshold": 0.772553026676178
+              }
+            }
+          },
+          "per_pattern_recall": {
+            "abnormal_spending": {
+              "count": 10,
+              "detected": 3,
+              "recall": 0.3,
+              "mean_prob": 0.678440535068512
+            },
+            "fan_in": {
+              "count": 2,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.7176958620548248
+            },
+            "fan_out": {
+              "count": 8,
+              "detected": 6,
+              "recall": 0.75,
+              "mean_prob": 0.915942557156086
+            },
+            "possible_account_takeover": {
+              "count": 17,
+              "detected": 6,
+              "recall": 0.35294117647058826,
+              "mean_prob": 0.7303953942130593
+            },
+            "possible_mule_network": {
+              "count": 2,
+              "detected": 1,
+              "recall": 0.5,
+              "mean_prob": 0.775586873292923
+            },
+            "rapid_burst": {
+              "count": 13,
+              "detected": 10,
+              "recall": 0.7692307692307693,
+              "mean_prob": 0.9095189456756299
+            }
+          },
+          "top_features": [
+            {
+              "feature": "is_new_beneficiary",
+              "importance": 5.55702018737793,
+              "signed_coef": 5.55702018737793
+            },
+            {
+              "feature": "sender_txn_count_24h",
+              "importance": 1.606101155281067,
+              "signed_coef": -1.606101155281067
+            },
+            {
+              "feature": "sender_amount_sum_24h",
+              "importance": 1.252549409866333,
+              "signed_coef": 1.252549409866333
+            },
+            {
+              "feature": "receiver_fan_in_count_1h",
+              "importance": 1.2323764562606812,
+              "signed_coef": 1.2323764562606812
+            },
+            {
+              "feature": "sender_distinct_receivers_24h",
+              "importance": 1.1361007690429688,
+              "signed_coef": 1.1361007690429688
+            },
+            {
+              "feature": "sender_txn_count_1h",
+              "importance": 0.8369577527046204,
+              "signed_coef": -0.8369577527046204
+            },
+            {
+              "feature": "sender_distinct_receivers_1h",
+              "importance": 0.8273166418075562,
+              "signed_coef": 0.8273166418075562
+            },
+            {
+              "feature": "receiver_fan_in_count_24h",
+              "importance": 0.7664929628372192,
+              "signed_coef": -0.7664929628372192
+            }
+          ]
+        },
+        "random_forest": {
+          "model_name": "random_forest",
+          "display_name": "Random Forest",
+          "train_info": {
+            "model_name": "random_forest",
+            "display_name": "Random Forest",
+            "hyperparameters": {
+              "n_estimators": 200,
+              "max_depth": 12,
+              "class_weight": "balanced",
+              "n_jobs": -1,
+              "random_state": 42
+            },
+            "n_train": 3596,
+            "n_train_pos": 169,
+            "n_train_neg": 3427,
+            "train_prevalence": 0.04699666295884316,
+            "fit_time_sec": 0.6581
+          },
+          "threshold_selection": {
+            "threshold": 0.44498000000000004,
+            "val_recall": 0.4807692307692308,
+            "val_fpr": 0.016979445933869526,
+            "val_precision": 0.5681818181818182,
+            "target_max_fpr": 0.02
+          },
+          "val_metrics": {
+            "n_samples": 1171,
+            "n_positives": 52,
+            "prevalence": 0.0444064901793339,
+            "average_precision": 0.5581155836964649,
+            "roc_auc": 0.9166151096446002,
+            "threshold": 0.44498000000000004,
+            "precision": 0.5681818181818182,
+            "recall": 0.4807692307692308,
+            "f1": 0.5208333333333334,
+            "fpr": 0.016979445933869526,
+            "tp": 25,
+            "fp": 19,
+            "fn": 27,
+            "tn": 1100,
+            "recall_at_fpr": {
+              "0.01": {
+                "recall": 0.46153846153846156,
+                "actual_fpr": 0.005361930294906166,
+                "threshold": 0.49829064138765633
+              },
+              "0.02": {
+                "recall": 0.4807692307692308,
+                "actual_fpr": 0.016979445933869526,
+                "threshold": 0.44498000000000004
+              },
+              "0.05": {
+                "recall": 0.5,
+                "actual_fpr": 0.028596961572832886,
+                "threshold": 0.4102988526054112
+              }
+            }
+          },
+          "per_pattern_recall": {
+            "abnormal_spending": {
+              "count": 10,
+              "detected": 3,
+              "recall": 0.3,
+              "mean_prob": 0.4374767063263354
+            },
+            "fan_in": {
+              "count": 2,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.26720544847054667
+            },
+            "fan_out": {
+              "count": 8,
+              "detected": 6,
+              "recall": 0.75,
+              "mean_prob": 0.542251993094633
+            },
+            "possible_account_takeover": {
+              "count": 17,
+              "detected": 6,
+              "recall": 0.35294117647058826,
+              "mean_prob": 0.45437285765729196
+            },
+            "possible_mule_network": {
+              "count": 2,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.38953873004299816
+            },
+            "rapid_burst": {
+              "count": 13,
+              "detected": 10,
+              "recall": 0.7692307692307693,
+              "mean_prob": 0.7582264207880676
+            }
+          },
+          "top_features": [
+            {
+              "feature": "is_new_beneficiary",
+              "importance": 0.1961370921634389
+            },
+            {
+              "feature": "seconds_since_prev_sender_txn",
+              "importance": 0.10933240676341378
+            },
+            {
+              "feature": "log_seconds_since_prev_sender_txn",
+              "importance": 0.10054920753609792
+            },
+            {
+              "feature": "amount",
+              "importance": 0.05354788864946631
+            },
+            {
+              "feature": "sender_amount_sum_1h",
+              "importance": 0.05296619070859841
+            },
+            {
+              "feature": "log_amount",
+              "importance": 0.05238484274979613
+            },
+            {
+              "feature": "amount_ratio_vs_sender_mean",
+              "importance": 0.04791020489159824
+            },
+            {
+              "feature": "sender_distinct_receivers_1h",
+              "importance": 0.04146922542497428
+            }
+          ]
+        },
+        "xgboost": {
+          "model_name": "xgboost",
+          "display_name": "XGBoost",
+          "train_info": {
+            "model_name": "xgboost",
+            "display_name": "XGBoost",
+            "hyperparameters": {
+              "n_estimators": 200,
+              "max_depth": 5,
+              "learning_rate": 0.05,
+              "scale_pos_weight": 20.27810650887574,
+              "eval_metric": "aucpr",
+              "random_state": 42
+            },
+            "n_train": 3596,
+            "n_train_pos": 169,
+            "n_train_neg": 3427,
+            "train_prevalence": 0.04699666295884316,
+            "fit_time_sec": 0.2501
+          },
+          "threshold_selection": {
+            "threshold": 0.6778261065483093,
+            "val_recall": 0.4807692307692308,
+            "val_fpr": 0.01876675603217158,
+            "val_precision": 0.5434782608695652,
+            "target_max_fpr": 0.02
+          },
+          "val_metrics": {
+            "n_samples": 1171,
+            "n_positives": 52,
+            "prevalence": 0.0444064901793339,
+            "average_precision": 0.5174620752721789,
+            "roc_auc": 0.9170619371691758,
+            "threshold": 0.6778261065483093,
+            "precision": 0.5434782608695652,
+            "recall": 0.4807692307692308,
+            "f1": 0.5102040816326531,
+            "fpr": 0.01876675603217158,
+            "tp": 25,
+            "fp": 21,
+            "fn": 27,
+            "tn": 1098,
+            "recall_at_fpr": {
+              "0.01": {
+                "recall": 0.40384615384615385,
+                "actual_fpr": 0.005361930294906166,
+                "threshold": 0.808203399181366
+              },
+              "0.02": {
+                "recall": 0.4807692307692308,
+                "actual_fpr": 0.01876675603217158,
+                "threshold": 0.6778261065483093
+              },
+              "0.05": {
+                "recall": 0.5576923076923077,
+                "actual_fpr": 0.041108132260947276,
+                "threshold": 0.5335440635681152
+              }
+            }
+          },
+          "per_pattern_recall": {
+            "abnormal_spending": {
+              "count": 10,
+              "detected": 4,
+              "recall": 0.4,
+              "mean_prob": 0.5132011964917182
+            },
+            "fan_in": {
+              "count": 2,
+              "detected": 0,
+              "recall": 0.0,
+              "mean_prob": 0.12119481340050697
+            },
+            "fan_out": {
+              "count": 8,
+              "detected": 6,
+              "recall": 0.75,
+              "mean_prob": 0.6420158897526562
+            },
+            "possible_account_takeover": {
+              "count": 17,
+              "detected": 4,
+              "recall": 0.23529411764705882,
+              "mean_prob": 0.44384905827396054
+            },
+            "possible_mule_network": {
+              "count": 2,
+              "detected": 2,
+              "recall": 1.0,
+              "mean_prob": 0.7140953838825226
+            },
+            "rapid_burst": {
+              "count": 13,
+              "detected": 9,
+              "recall": 0.6923076923076923,
+              "mean_prob": 0.7576375148044183
+            }
+          },
+          "top_features": [
+            {
+              "feature": "is_new_beneficiary",
+              "importance": 0.3567992150783539
+            },
+            {
+              "feature": "seconds_since_prev_sender_txn",
+              "importance": 0.11297064274549484
+            },
+            {
+              "feature": "sender_prior_tx_count",
+              "importance": 0.048066627234220505
+            },
+            {
+              "feature": "receiver_fan_in_count_1h",
+              "importance": 0.034052543342113495
+            },
+            {
+              "feature": "mcat_travel_dining",
+              "importance": 0.03337425738573074
+            },
+            {
+              "feature": "amount_ratio_vs_sender_mean",
+              "importance": 0.02671326883137226
+            },
+            {
+              "feature": "tx_type_RTGS",
+              "importance": 0.026600288227200508
+            },
+            {
+              "feature": "tx_type_credit_card",
+              "importance": 0.02405991032719612
+            }
+          ]
+        }
+      }
+    }
+  },
+  "local_bank_summary": {
+    "logistic_regression": {
+      "max_fpr_budget": 0.02,
+      "mean_ap": 0.42064203038032816,
+      "std_ap": 0.11872526277504836,
+      "min_ap": 0.24280526810079403,
+      "worst_bank_ap": "SBI",
+      "max_ap": 0.5887952369642724,
+      "best_bank_ap": "Kotak",
+      "mean_roc_auc": 0.9297469865365258,
+      "std_roc_auc": 0.014447480293809217,
+      "min_roc_auc": 0.9098265750459362,
+      "max_roc_auc": 0.9483002193265386,
+      "mean_recall_at_target_fpr": 0.47024621110097015,
+      "std_recall_at_target_fpr": 0.0931638048531664,
+      "min_recall_at_target_fpr": 0.3170731707317073,
+      "worst_bank_recall_at_target_fpr": "Axis",
+      "max_recall_at_target_fpr": 0.5652173913043478,
+      "best_bank_recall_at_target_fpr": "HDFC",
+      "mean_recall_at_2pct_fpr": 0.47024621110097015,
+      "std_recall_at_2pct_fpr": 0.0931638048531664,
+      "min_recall_at_2pct_fpr": 0.3170731707317073,
+      "worst_bank_recall_at_2pct_fpr": "Axis",
+      "max_recall_at_2pct_fpr": 0.5652173913043478,
+      "best_bank_recall_at_2pct_fpr": "HDFC",
+      "mean_f1": 0.3756298657393992
+    },
+    "random_forest": {
+      "max_fpr_budget": 0.02,
+      "mean_ap": 0.38384707959783126,
+      "std_ap": 0.15058251066086312,
+      "min_ap": 0.18358598751166041,
+      "worst_bank_ap": "Axis",
+      "max_ap": 0.5581155836964649,
+      "best_bank_ap": "Kotak",
+      "mean_roc_auc": 0.9194481918742671,
+      "std_roc_auc": 0.02130720717058876,
+      "min_roc_auc": 0.8869465629640817,
+      "max_roc_auc": 0.9491144212242478,
+      "mean_recall_at_target_fpr": 0.4180533824206166,
+      "std_recall_at_target_fpr": 0.1283656974427382,
+      "min_recall_at_target_fpr": 0.21951219512195122,
+      "worst_bank_recall_at_target_fpr": "Axis",
+      "max_recall_at_target_fpr": 0.5692307692307692,
+      "best_bank_recall_at_target_fpr": "ICICI",
+      "mean_recall_at_2pct_fpr": 0.4180533824206166,
+      "std_recall_at_2pct_fpr": 0.1283656974427382,
+      "min_recall_at_2pct_fpr": 0.21951219512195122,
+      "worst_bank_recall_at_2pct_fpr": "Axis",
+      "max_recall_at_2pct_fpr": 0.5692307692307692,
+      "best_bank_recall_at_2pct_fpr": "ICICI",
+      "mean_f1": 0.35362487807875154
+    },
+    "xgboost": {
+      "max_fpr_budget": 0.02,
+      "mean_ap": 0.35937921898414577,
+      "std_ap": 0.1521192225042066,
+      "min_ap": 0.15553152883836738,
+      "worst_bank_ap": "Axis",
+      "max_ap": 0.5174620752721789,
+      "best_bank_ap": "Kotak",
+      "mean_roc_auc": 0.916410586646553,
+      "std_roc_auc": 0.02351689161590614,
+      "min_roc_auc": 0.8841526340960004,
+      "max_roc_auc": 0.9442937601897139,
+      "mean_recall_at_target_fpr": 0.4081699698488749,
+      "std_recall_at_target_fpr": 0.14255324318404378,
+      "min_recall_at_target_fpr": 0.1951219512195122,
+      "worst_bank_recall_at_target_fpr": "Axis",
+      "max_recall_at_target_fpr": 0.5434782608695652,
+      "best_bank_recall_at_target_fpr": "HDFC",
+      "mean_recall_at_2pct_fpr": 0.4081699698488749,
+      "std_recall_at_2pct_fpr": 0.14255324318404378,
+      "min_recall_at_2pct_fpr": 0.1951219512195122,
+      "worst_bank_recall_at_2pct_fpr": "Axis",
+      "max_recall_at_2pct_fpr": 0.5434782608695652,
+      "best_bank_recall_at_2pct_fpr": "HDFC",
+      "mean_f1": 0.30301670832267336
+    }
+  }
+}

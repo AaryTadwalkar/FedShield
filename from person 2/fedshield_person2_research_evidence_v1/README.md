@@ -1,0 +1,18 @@
+# FedShield Person 2 research evidence archive v1
+
+Evidence baseline `f6ecb72` on `person2/stage1`. This archive is for paper preparation and academic submission. It was assembled from existing records without fitting, scoring, encryption, or access to transaction partitions.
+
+Start with [publication tables](tables/PUBLICATION_TABLES.md), the [claims-to-evidence matrix](CLAIMS.md), and [limitations](LIMITATIONS.md). [Reproducibility](REPRODUCIBILITY.md) distinguishes audit-only commands from historical experiment commands. `SOURCE_PROVENANCE.csv` records the original path, size, SHA-256, and whether each file is copied or used to derive tables. `SHA256SUMS.json` binds the portable archive members. The ZIP contains no raw datasets, model weights, bank updates or keys. Dataset rights, authenticity and distribution remain governed by the original handoffs.
+
+| Stage | Evidence and provenance |
+|---|---|
+| 1 / 1.2 | `16fe782`, `88f4c2a`. Isolated environment and synchronized Person 1 snapshot, CPU artifact parity and chronology. [Progress log](source/PROGRESS_LOG.md) and `source/configs/handoff_sha256_827a261.json`. |
+| 2–3 | `9080d6b`, `86fadf9`, `1423cb0`. Flower reference parity, matched exposure, optimizer-step and class-weight control, adaptive weight and replay results. [Consolidated research](source/docs/person2_stage4e_research_freeze_v1.md) and `tables/historical_controls.csv`. |
+| 4 CKKS | `f536a28`, `f2b693a`, `1c20c20`, `e02e72d`. Fresh-key failure, SBI ReLU/AdamW feedback and midpoint diagnosis. [CKKS reconstruction](source/docs/person2_ckks_reconstruction.md). Diagnostic trace paths and hashes are indexed. |
+| 4B–4E | `1eb2b57`, `0233bd9`, `b55e9cc`, `f82f0e6`, `7d02073`. [Canonical exact arithmetic](source/docs/person2_canonical_aggregation_v1.md), [BFV signed-limb specification](source/docs/person2_bfv_signed_limb_v1.md), [three-seed verification](source/docs/person2_stage4d_results.md) and `tables/bfv_rounds.csv`. Seed 42 is exploratory. Seeds 43 and 44 are verification training seeds on the shared May population. |
+| 5A / 5B | `461f6bb`, `b213d8f`, `0dcd7cf`, `96d384f`. [Independent development](source/docs/person2_stage5a_results.md), [multi-source and v2 audit](source/docs/person2_stage5b_results.md). All 54 DEV101/102 arms appear in the matrix and R8 bank/pattern tables. |
+| 5B.2 | `c184106`, `2aa7471`. [Corrected v2 audit](source/docs/person2_stage5b2_results.md) and structured counterexamples. Both v2 candidates were stopped before predictive evaluation. |
+| 5C | `aca1bea`, `95df283`. [Predeclared final protocol](source/docs/person2_stage5c_final_evaluation_v1.md), [final results](source/docs/person2_stage5c_final_results.md), access audit, all 27 EVAL999 arms and three exact BFV trajectories. |
+| 5D | `f6ecb72`. [CPU release validation](source/docs/person2_stage5d_release_record_v1.md), [Person 1 handoff](source/docs/person1_stage5d_research_handoff_v1.md) and [Person 3 interface](source/docs/person3_stage5d_integration_v1.md). The release itself remains separate. |
+
+`tables/bank_contrasts.csv` retains all paired contrasts, including negative changes and false-positive count increases. `tables/campaign_intervals.csv` distinguishes available conditional intervals, insufficient support and missing campaign-level predictions. `tables/formal_bfv_summary.csv` covers formal accepted campaigns, separate from development probes and failed CKKS runs. All rates in CSV are fractions, and published differences in points multiply those fractions by 100. Blank means unavailable or undefined. The tables include no row-level transaction records.

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="320" viewBox="0 0 820 320">
+<rect width="820" height="320" rx="10" fill="#0f172a"/>
+<text x="28" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#f1f5f9">Bank Transaction Volume &amp; Fraud Prevalence</text>
+<text x="28" y="54" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#94a3b8">Contract A &amp; D: Deliberately uneven institutional scale across 5 silos</text>
+<text x="28" y="103" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">SBI</text>
+<rect x="110" y="88" width="396.8" height="22" rx="4" fill="#38bdf8"/>
+<text x="516.8" y="103" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#f1f5f9">32,914 tx (252 fraud, 0.77%)</text>
+<text x="28" y="147" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">HDFC</text>
+<rect x="110" y="132" width="420.0" height="22" rx="4" fill="#2dd4bf"/>
+<text x="540.0" y="147" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#f1f5f9">34,840 tx (312 fraud, 0.90%)</text>
+<text x="28" y="191" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">ICICI</text>
+<rect x="110" y="176" width="254.6" height="22" rx="4" fill="#a78bfa"/>
+<text x="374.6" y="191" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#f1f5f9">21,122 tx (285 fraud, 1.35%)</text>
+<text x="28" y="235" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">Axis</text>
+<rect x="110" y="220" width="121.1" height="22" rx="4" fill="#fbbf24"/>
+<text x="241.1" y="235" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#f1f5f9">10,049 tx (243 fraud, 2.42%)</text>
+<text x="28" y="279" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">Kotak</text>
+<rect x="110" y="264" width="72.3" height="22" rx="4" fill="#fb7185"/>
+<text x="192.3" y="279" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#f1f5f9">5,999 tx (288 fraud, 4.80%)</text>
+</svg>

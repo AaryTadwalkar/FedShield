@@ -1,0 +1,942 @@
+{
+  "bundle_version": "1.0.0",
+  "feature_contract_version": "2.0.0-candidate",
+  "sealed_eval_touched": false,
+  "evaluated_populations": [
+    "dev_pop_seed_101",
+    "dev_pop_seed_102"
+  ],
+  "fl_seeds": [
+    42,
+    43,
+    44
+  ],
+  "v1_integrity": {
+    "n_frozen_checked": 37,
+    "all_intact": true,
+    "checked_paths": [
+      "configs/bank_exposure_matrix_v1.json",
+      "configs/dataset_research_v1.json",
+      "configs/dataset_v1.json",
+      "configs/emerging_ato_axis_allbanks_v2.json",
+      "configs/emerging_ato_sbi_hdfc_allbanks_v2.json",
+      "configs/emerging_rapid_burst_hdfc_allbanks_v2.json",
+      "configs/emerging_scenario_v1.json",
+      "configs/feature_contract_v1.json",
+      "configs/label_mapping_v1.json",
+      "configs/model_contract_v1.json",
+      "configs/stage5_final_config.json",
+      "data/versions/dataset_v1/manifest.json",
+      "data/versions/dataset_v2/handoffs/sample_features_p3.csv",
+      "data/versions/dataset_v2/handoffs/sample_features_p3.json",
+      "data/versions/dataset_v2/handoffs/stage4_replay_p3.csv",
+      "data/versions/dataset_v2/handoffs/stage4_replay_p3.json",
+      "data/versions/dataset_v2/handoffs/stage6_regression_p3.json",
+      "data/versions/dataset_v2/manifest.json",
+      "data/versions/dataset_v2/manifests/bank_exposure_matrix_v1.json",
+      "data/versions/dataset_v2/manifests/split_manifest_v1.json",
+      "data/versions/dataset_v2/scenarios/emerging_ato_v1/independence_audit.json",
+      "data/versions/dataset_v2/scenarios/emerging_ato_v1/round_manifests.json",
+      "data/versions/dataset_v2/scenarios/emerging_ato_v1/round_manifests_seed_42.json",
+      "data/versions/dataset_v2/scenarios/emerging_ato_v1/round_manifests_seed_43.json",
+      "data/versions/dataset_v2/scenarios/emerging_ato_v1/round_manifests_seed_44.json",
+      "data/versions/dataset_v2/scenarios/emerging_ato_v1/round_schedule.json",
+      "data/versions/dataset_v2/scenarios/emerging_ato_v1/scenario_config.json",
+      "models_export/fraud_model_v1/feature_contract.json",
+      "models_export/fraud_model_v1/label_mapping.json",
+      "models_export/fraud_model_v1/model.pt",
+      "models_export/fraud_model_v1/model_config.json",
+      "models_export/fraud_model_v1/preprocessor.json",
+      "models_export/fraud_model_v1/threshold_config.json",
+      "models_export/fraud_model_v1/version_metadata.json",
+      "models_export/handoff_p2/initial_mlp_v1.pt",
+      "models_export/handoff_p2/mlp_config_v1.json",
+      "models_export/handoff_p2/test_batch_v1.pt"
+    ]
+  },
+  "sealed_parity": {
+    "sealed_files_verified": 151,
+    "parity_passed": true,
+    "untouched_by_tuning": true,
+    "model_evaluations_run": 0
+  },
+  "v2_47_causality_max_diff": 0.0,
+  "v2_47_scaler_max_diff": 2.3283064365386963e-10,
+  "initial_ckpt_sha256": "135906b1c2853816981bd90546bc051dd15fb664d18411852ab0aaa5df16fc1c",
+  "spec_md": "C:\\college\\3rd YEAR_SEM-5\\EDI\\Project\\fraud-intel-framework\\deliverables\\v2_47_candidate_dev\\FEATURE_CONTRACT_v2_47_SPEC.md",
+  "comparisons": [
+    {
+      "population_name": "dev_pop_seed_101",
+      "scenario_id": "emerging_ato_axis_allbanks_v2",
+      "target_pattern": "possible_account_takeover",
+      "source_banks": [
+        "Axis"
+      ],
+      "v1_33": {
+        "per_seed": [
+          {
+            "seed": 42,
+            "mean_recipient_emerging_recall": 0.020833333333333332,
+            "mean_recipient_emerging_ap": 0.010990173673741915,
+            "mean_recipient_known_macro_recall": 0.32497961355594873,
+            "mean_recipient_ap": 0.2965568093059392,
+            "mean_recipient_fpr": 0.01135218937254667,
+            "mean_recipient_mule_recall": 0.0,
+            "recipient_transfer_gain_vs_r4": 0.0
+          },
+          {
+            "seed": 43,
+            "mean_recipient_emerging_recall": 0.020833333333333332,
+            "mean_recipient_emerging_ap": 0.010523273661179378,
+            "mean_recipient_known_macro_recall": 0.32497961355594873,
+            "mean_recipient_ap": 0.294426879839555,
+            "mean_recipient_fpr": 0.011412931214660168,
+            "mean_recipient_mule_recall": 0.0,
+            "recipient_transfer_gain_vs_r4": 0.0
+          },
+          {
+            "seed": 44,
+            "mean_recipient_emerging_recall": 0.020833333333333332,
+            "mean_recipient_emerging_ap": 0.01095971112011121,
+            "mean_recipient_known_macro_recall": 0.32810461355594867,
+            "mean_recipient_ap": 0.3014206232062137,
+            "mean_recipient_fpr": 0.010797317142919358,
+            "mean_recipient_mule_recall": 0.0,
+            "recipient_transfer_gain_vs_r4": 0.0
+          }
+        ],
+        "aggregate": {
+          "mean_recipient_emerging_recall": {
+            "mean": 0.020833,
+            "std": 0.0
+          },
+          "mean_recipient_emerging_ap": {
+            "mean": 0.010824,
+            "std": 0.000261
+          },
+          "mean_recipient_known_macro_recall": {
+            "mean": 0.326021,
+            "std": 0.001804
+          },
+          "mean_recipient_ap": {
+            "mean": 0.297468,
+            "std": 0.003585
+          },
+          "mean_recipient_fpr": {
+            "mean": 0.011187,
+            "std": 0.000339
+          },
+          "mean_recipient_mule_recall": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "recipient_transfer_gain_vs_r4": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        }
+      },
+      "v2_47": {
+        "per_seed": [
+          {
+            "seed": 42,
+            "mean_recipient_emerging_recall": 0.02976190476190476,
+            "mean_recipient_emerging_ap": 0.014611207989286596,
+            "mean_recipient_known_macro_recall": 0.5651894480379872,
+            "mean_recipient_ap": 0.3564157251623986,
+            "mean_recipient_fpr": 0.012113244932398591,
+            "mean_recipient_mule_recall": 0.8875,
+            "recipient_transfer_gain_vs_r4": -0.020833333333333332
+          },
+          {
+            "seed": 43,
+            "mean_recipient_emerging_recall": 0.02976190476190476,
+            "mean_recipient_emerging_ap": 0.014097218570471175,
+            "mean_recipient_known_macro_recall": 0.5368660353395744,
+            "mean_recipient_ap": 0.3510990426112065,
+            "mean_recipient_fpr": 0.010238973330092183,
+            "mean_recipient_mule_recall": 0.8875,
+            "recipient_transfer_gain_vs_r4": 0.0
+          },
+          {
+            "seed": 44,
+            "mean_recipient_emerging_recall": 0.02976190476190476,
+            "mean_recipient_emerging_ap": 0.014363872746561217,
+            "mean_recipient_known_macro_recall": 0.5276992381382377,
+            "mean_recipient_ap": 0.35059080197852943,
+            "mean_recipient_fpr": 0.009153440749088854,
+            "mean_recipient_mule_recall": 0.8875,
+            "recipient_transfer_gain_vs_r4": -0.008928571428571428
+          }
+        ],
+        "aggregate": {
+          "mean_recipient_emerging_recall": {
+            "mean": 0.029762,
+            "std": 0.0
+          },
+          "mean_recipient_emerging_ap": {
+            "mean": 0.014357,
+            "std": 0.000257
+          },
+          "mean_recipient_known_macro_recall": {
+            "mean": 0.543252,
+            "std": 0.019544
+          },
+          "mean_recipient_ap": {
+            "mean": 0.352702,
+            "std": 0.003226
+          },
+          "mean_recipient_fpr": {
+            "mean": 0.010502,
+            "std": 0.001497
+          },
+          "mean_recipient_mule_recall": {
+            "mean": 0.8875,
+            "std": 0.0
+          },
+          "recipient_transfer_gain_vs_r4": {
+            "mean": -0.009921,
+            "std": 0.010452
+          }
+        }
+      },
+      "delta_v2_47_minus_v1_33": {
+        "mean_recipient_emerging_recall": 0.008929,
+        "mean_recipient_emerging_ap": 0.003533,
+        "mean_recipient_known_macro_recall": 0.217231,
+        "mean_recipient_ap": 0.055234,
+        "mean_recipient_fpr": -0.000685,
+        "mean_recipient_mule_recall": 0.8875,
+        "recipient_transfer_gain_vs_r4": -0.009921
+      }
+    },
+    {
+      "population_name": "dev_pop_seed_101",
+      "scenario_id": "emerging_ato_sbi_hdfc_allbanks_v2",
+      "target_pattern": "possible_account_takeover",
+      "source_banks": [
+        "SBI",
+        "HDFC"
+      ],
+      "v1_33": {
+        "per_seed": [
+          {
+            "seed": 42,
+            "mean_recipient_emerging_recall": 0.042270531400966184,
+            "mean_recipient_emerging_ap": 0.024059201929270097,
+            "mean_recipient_known_macro_recall": 0.39825422262922267,
+            "mean_recipient_ap": 0.38087117521168484,
+            "mean_recipient_fpr": 0.014584812793152145,
+            "mean_recipient_mule_recall": 0.0,
+            "recipient_transfer_gain_vs_r4": 0.007246376811594203
+          },
+          {
+            "seed": 43,
+            "mean_recipient_emerging_recall": 0.03502415458937198,
+            "mean_recipient_emerging_ap": 0.02626266262507444,
+            "mean_recipient_known_macro_recall": 0.35113120675620674,
+            "mean_recipient_ap": 0.3788451956592119,
+            "mean_recipient_fpr": 0.009807201292345042,
+            "mean_recipient_mule_recall": 0.0,
+            "recipient_transfer_gain_vs_r4": 0.0
+          },
+          {
+            "seed": 44,
+            "mean_recipient_emerging_recall": 0.049516908212560384,
+            "mean_recipient_emerging_ap": 0.025227121287337607,
+            "mean_recipient_known_macro_recall": 0.36852538665038664,
+            "mean_recipient_ap": 0.37503412450363083,
+            "mean_recipient_fpr": 0.012013103848638957,
+            "mean_recipient_mule_recall": 0.0,
+            "recipient_transfer_gain_vs_r4": 0.014492753623188406
+          }
+        ],
+        "aggregate": {
+          "mean_recipient_emerging_recall": {
+            "mean": 0.042271,
+            "std": 0.007246
+          },
+          "mean_recipient_emerging_ap": {
+            "mean": 0.025183,
+            "std": 0.001102
+          },
+          "mean_recipient_known_macro_recall": {
+            "mean": 0.372637,
+            "std": 0.023829
+          },
+          "mean_recipient_ap": {
+            "mean": 0.37825,
+            "std": 0.002964
+          },
+          "mean_recipient_fpr": {
+            "mean": 0.012135,
+            "std": 0.002391
+          },
+          "mean_recipient_mule_recall": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "recipient_transfer_gain_vs_r4": {
+            "mean": 0.007246,
+            "std": 0.007246
+          }
+        }
+      },
+      "v2_47": {
+        "per_seed": [
+          {
+            "seed": 42,
+            "mean_recipient_emerging_recall": 0.06746031746031746,
+            "mean_recipient_emerging_ap": 0.030429001824487198,
+            "mean_recipient_known_macro_recall": 0.5576705586080587,
+            "mean_recipient_ap": 0.3946013933797179,
+            "mean_recipient_fpr": 0.013291799842469651,
+            "mean_recipient_mule_recall": 0.8055555555555555,
+            "recipient_transfer_gain_vs_r4": -0.014492753623188406
+          },
+          {
+            "seed": 43,
+            "mean_recipient_emerging_recall": 0.03968253968253968,
+            "mean_recipient_emerging_ap": 0.02956539231321345,
+            "mean_recipient_known_macro_recall": 0.5314222120472121,
+            "mean_recipient_ap": 0.3927995531347727,
+            "mean_recipient_fpr": 0.013431303600369657,
+            "mean_recipient_mule_recall": 0.8055555555555555,
+            "recipient_transfer_gain_vs_r4": -0.049516908212560384
+          },
+          {
+            "seed": 44,
+            "mean_recipient_emerging_recall": 0.03502415458937198,
+            "mean_recipient_emerging_ap": 0.02899928854232023,
+            "mean_recipient_known_macro_recall": 0.5309592490842491,
+            "mean_recipient_ap": 0.38764119989196183,
+            "mean_recipient_fpr": 0.011928607267137523,
+            "mean_recipient_mule_recall": 0.8055555555555555,
+            "recipient_transfer_gain_vs_r4": -0.038302277432712216
+          }
+        ],
+        "aggregate": {
+          "mean_recipient_emerging_recall": {
+            "mean": 0.047389,
+            "std": 0.017538
+          },
+          "mean_recipient_emerging_ap": {
+            "mean": 0.029665,
+            "std": 0.00072
+          },
+          "mean_recipient_known_macro_recall": {
+            "mean": 0.540017,
+            "std": 0.01529
+          },
+          "mean_recipient_ap": {
+            "mean": 0.391681,
+            "std": 0.003612
+          },
+          "mean_recipient_fpr": {
+            "mean": 0.012884,
+            "std": 0.00083
+          },
+          "mean_recipient_mule_recall": {
+            "mean": 0.805556,
+            "std": 0.0
+          },
+          "recipient_transfer_gain_vs_r4": {
+            "mean": -0.034104,
+            "std": 0.017886
+          }
+        }
+      },
+      "delta_v2_47_minus_v1_33": {
+        "mean_recipient_emerging_recall": 0.005118,
+        "mean_recipient_emerging_ap": 0.004482,
+        "mean_recipient_known_macro_recall": 0.16738,
+        "mean_recipient_ap": 0.013431,
+        "mean_recipient_fpr": 0.000749,
+        "mean_recipient_mule_recall": 0.805556,
+        "recipient_transfer_gain_vs_r4": -0.04135
+      }
+    },
+    {
+      "population_name": "dev_pop_seed_101",
+      "scenario_id": "emerging_rapid_burst_hdfc_allbanks_v2",
+      "target_pattern": "rapid_burst",
+      "source_banks": [
+        "HDFC"
+      ],
+      "v1_33": {
+        "per_seed": [
+          {
+            "seed": 42,
+            "mean_recipient_emerging_recall": 0.43564560439560435,
+            "mean_recipient_emerging_ap": 0.08459023791217068,
+            "mean_recipient_known_macro_recall": 0.21828110898763073,
+            "mean_recipient_ap": 0.21703350196499,
+            "mean_recipient_fpr": 0.01581245847374351,
+            "mean_recipient_mule_recall": 0.0,
+            "recipient_transfer_gain_vs_r4": 0.19714972527472524
+          },
+          {
+            "seed": 43,
+            "mean_recipient_emerging_recall": 0.3528159340659341,
+            "mean_recipient_emerging_ap": 0.08219231234087362,
+            "mean_recipient_known_macro_recall": 0.20748516881669055,
+            "mean_recipient_ap": 0.21594829015480738,
+            "mean_recipient_fpr": 0.013238098394377496,
+            "mean_recipient_mule_recall": 0.0,
+            "recipient_transfer_gain_vs_r4": 0.12682005494505494
+          },
+          {
+            "seed": 44,
+            "mean_recipient_emerging_recall": 0.468698489010989,
+            "mean_recipient_emerging_ap": 0.11220511564667082,
+            "mean_recipient_known_macro_recall": 0.22631884721558632,
+            "mean_recipient_ap": 0.24103638064053123,
+            "mean_recipient_fpr": 0.016136971574596943,
+            "mean_recipient_mule_recall": 0.0,
+            "recipient_transfer_gain_vs_r4": 0.2427026098901099
+          }
+        ],
+        "aggregate": {
+          "mean_recipient_emerging_recall": {
+            "mean": 0.419053,
+            "std": 0.059696
+          },
+          "mean_recipient_emerging_ap": {
+            "mean": 0.092996,
+            "std": 0.016679
+          },
+          "mean_recipient_known_macro_recall": {
+            "mean": 0.217362,
+            "std": 0.00945
+          },
+          "mean_recipient_ap": {
+            "mean": 0.224673,
+            "std": 0.014182
+          },
+          "mean_recipient_fpr": {
+            "mean": 0.015063,
+            "std": 0.001588
+          },
+          "mean_recipient_mule_recall": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "recipient_transfer_gain_vs_r4": {
+            "mean": 0.188891,
+            "std": 0.058381
+          }
+        }
+      },
+      "v2_47": {
+        "per_seed": [
+          {
+            "seed": 42,
+            "mean_recipient_emerging_recall": 0.4446256868131868,
+            "mean_recipient_emerging_ap": 0.13820528568787652,
+            "mean_recipient_known_macro_recall": 0.42957971678080376,
+            "mean_recipient_ap": 0.3153327168241854,
+            "mean_recipient_fpr": 0.01130558668675277,
+            "mean_recipient_mule_recall": 0.8541666666666666,
+            "recipient_transfer_gain_vs_r4": -0.08665865384615382
+          },
+          {
+            "seed": 43,
+            "mean_recipient_emerging_recall": 0.37984203296703295,
+            "mean_recipient_emerging_ap": 0.1108065138993798,
+            "mean_recipient_known_macro_recall": 0.41955556219143175,
+            "mean_recipient_ap": 0.29905263504016777,
+            "mean_recipient_fpr": 0.011521984287661435,
+            "mean_recipient_mule_recall": 0.8541666666666666,
+            "recipient_transfer_gain_vs_r4": -0.01430288461538462
+          },
+          {
+            "seed": 44,
+            "mean_recipient_emerging_recall": 0.4667410714285714,
+            "mean_recipient_emerging_ap": 0.17698309435532145,
+            "mean_recipient_known_macro_recall": 0.4334444510803206,
+            "mean_recipient_ap": 0.3315585287585808,
+            "mean_recipient_fpr": 0.012000766218339478,
+            "mean_recipient_mule_recall": 0.8541666666666666,
+            "recipient_transfer_gain_vs_r4": 0.08307005494505496
+          }
+        ],
+        "aggregate": {
+          "mean_recipient_emerging_recall": {
+            "mean": 0.430403,
+            "std": 0.045162
+          },
+          "mean_recipient_emerging_ap": {
+            "mean": 0.141998,
+            "std": 0.033251
+          },
+          "mean_recipient_known_macro_recall": {
+            "mean": 0.427527,
+            "std": 0.007168
+          },
+          "mean_recipient_ap": {
+            "mean": 0.315315,
+            "std": 0.016253
+          },
+          "mean_recipient_fpr": {
+            "mean": 0.011609,
+            "std": 0.000356
+          },
+          "mean_recipient_mule_recall": {
+            "mean": 0.854167,
+            "std": 0.0
+          },
+          "recipient_transfer_gain_vs_r4": {
+            "mean": -0.005964,
+            "std": 0.085171
+          }
+        }
+      },
+      "delta_v2_47_minus_v1_33": {
+        "mean_recipient_emerging_recall": 0.01135,
+        "mean_recipient_emerging_ap": 0.049002,
+        "mean_recipient_known_macro_recall": 0.210165,
+        "mean_recipient_ap": 0.090642,
+        "mean_recipient_fpr": -0.003454,
+        "mean_recipient_mule_recall": 0.854167,
+        "recipient_transfer_gain_vs_r4": -0.194855
+      }
+    },
+    {
+      "population_name": "dev_pop_seed_102",
+      "scenario_id": "emerging_ato_axis_allbanks_v2",
+      "target_pattern": "possible_account_takeover",
+      "source_banks": [
+        "Axis"
+      ],
+      "v1_33": {
+        "per_seed": [
+          {
+            "seed": 42,
+            "mean_recipient_emerging_recall": 0.013157894736842105,
+            "mean_recipient_emerging_ap": 0.01368220808934595,
+            "mean_recipient_known_macro_recall": 0.38597786271699314,
+            "mean_recipient_ap": 0.2900583046025045,
+            "mean_recipient_fpr": 0.011575919971778603,
+            "mean_recipient_mule_recall": 0.14583333333333331,
+            "recipient_transfer_gain_vs_r4": 0.0035425101214574886
+          },
+          {
+            "seed": 43,
+            "mean_recipient_emerging_recall": 0.02631578947368421,
+            "mean_recipient_emerging_ap": 0.014238058853249856,
+            "mean_recipient_known_macro_recall": 0.3917333572224876,
+            "mean_recipient_ap": 0.29131622606908003,
+            "mean_recipient_fpr": 0.01397378811310078,
+            "mean_recipient_mule_recall": 0.14583333333333331,
+            "recipient_transfer_gain_vs_r4": 0.016700404858299593
+          },
+          {
+            "seed": 44,
+            "mean_recipient_emerging_recall": 0.013157894736842105,
+            "mean_recipient_emerging_ap": 0.013727243194405847,
+            "mean_recipient_known_macro_recall": 0.39182025402134096,
+            "mean_recipient_ap": 0.2949559425985473,
+            "mean_recipient_fpr": 0.013476916515467475,
+            "mean_recipient_mule_recall": 0.14583333333333331,
+            "recipient_transfer_gain_vs_r4": 0.0035425101214574886
+          }
+        ],
+        "aggregate": {
+          "mean_recipient_emerging_recall": {
+            "mean": 0.017544,
+            "std": 0.007597
+          },
+          "mean_recipient_emerging_ap": {
+            "mean": 0.013883,
+            "std": 0.000309
+          },
+          "mean_recipient_known_macro_recall": {
+            "mean": 0.389844,
+            "std": 0.003348
+          },
+          "mean_recipient_ap": {
+            "mean": 0.29211,
+            "std": 0.002544
+          },
+          "mean_recipient_fpr": {
+            "mean": 0.013009,
+            "std": 0.001266
+          },
+          "mean_recipient_mule_recall": {
+            "mean": 0.145833,
+            "std": 0.0
+          },
+          "recipient_transfer_gain_vs_r4": {
+            "mean": 0.007928,
+            "std": 0.007597
+          }
+        }
+      },
+      "v2_47": {
+        "per_seed": [
+          {
+            "seed": 42,
+            "mean_recipient_emerging_recall": 0.05603351327035537,
+            "mean_recipient_emerging_ap": 0.01968096296379344,
+            "mean_recipient_known_macro_recall": 0.6053654045230132,
+            "mean_recipient_ap": 0.35458064211655527,
+            "mean_recipient_fpr": 0.01276032364422729,
+            "mean_recipient_mule_recall": 1.0,
+            "recipient_transfer_gain_vs_r4": 0.019371345029239765
+          },
+          {
+            "seed": 43,
+            "mean_recipient_emerging_recall": 0.06919140800719747,
+            "mean_recipient_emerging_ap": 0.021277054799205417,
+            "mean_recipient_known_macro_recall": 0.5980737378563465,
+            "mean_recipient_ap": 0.35628573841872,
+            "mean_recipient_fpr": 0.01090565591590701,
+            "mean_recipient_mule_recall": 1.0,
+            "recipient_transfer_gain_vs_r4": 0.04568713450292397
+          },
+          {
+            "seed": 44,
+            "mean_recipient_emerging_recall": 0.05603351327035537,
+            "mean_recipient_emerging_ap": 0.019138091744611355,
+            "mean_recipient_known_macro_recall": 0.6084904045230132,
+            "mean_recipient_ap": 0.3523365336318295,
+            "mean_recipient_fpr": 0.01290399654543974,
+            "mean_recipient_mule_recall": 1.0,
+            "recipient_transfer_gain_vs_r4": 0.05603351327035537
+          }
+        ],
+        "aggregate": {
+          "mean_recipient_emerging_recall": {
+            "mean": 0.060419,
+            "std": 0.007597
+          },
+          "mean_recipient_emerging_ap": {
+            "mean": 0.020032,
+            "std": 0.001112
+          },
+          "mean_recipient_known_macro_recall": {
+            "mean": 0.603977,
+            "std": 0.005345
+          },
+          "mean_recipient_ap": {
+            "mean": 0.354401,
+            "std": 0.001981
+          },
+          "mean_recipient_fpr": {
+            "mean": 0.01219,
+            "std": 0.001115
+          },
+          "mean_recipient_mule_recall": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "recipient_transfer_gain_vs_r4": {
+            "mean": 0.040364,
+            "std": 0.018902
+          }
+        }
+      },
+      "delta_v2_47_minus_v1_33": {
+        "mean_recipient_emerging_recall": 0.042875,
+        "mean_recipient_emerging_ap": 0.006149,
+        "mean_recipient_known_macro_recall": 0.214133,
+        "mean_recipient_ap": 0.062291,
+        "mean_recipient_fpr": -0.000819,
+        "mean_recipient_mule_recall": 0.854167,
+        "recipient_transfer_gain_vs_r4": 0.032436
+      }
+    },
+    {
+      "population_name": "dev_pop_seed_102",
+      "scenario_id": "emerging_ato_sbi_hdfc_allbanks_v2",
+      "target_pattern": "possible_account_takeover",
+      "source_banks": [
+        "SBI",
+        "HDFC"
+      ],
+      "v1_33": {
+        "per_seed": [
+          {
+            "seed": 42,
+            "mean_recipient_emerging_recall": 0.060541310541310546,
+            "mean_recipient_emerging_ap": 0.021188167290716747,
+            "mean_recipient_known_macro_recall": 0.4280836192792714,
+            "mean_recipient_ap": 0.36253135678047377,
+            "mean_recipient_fpr": 0.01711396224810856,
+            "mean_recipient_mule_recall": 0.19444444444444442,
+            "recipient_transfer_gain_vs_r4": 0.047720797720797715
+          },
+          {
+            "seed": 43,
+            "mean_recipient_emerging_recall": 0.04415954415954416,
+            "mean_recipient_emerging_ap": 0.022051791776021065,
+            "mean_recipient_known_macro_recall": 0.41515626885192103,
+            "mean_recipient_ap": 0.36178922277518905,
+            "mean_recipient_fpr": 0.01832135618736695,
+            "mean_recipient_mule_recall": 0.08333333333333333,
+            "recipient_transfer_gain_vs_r4": 0.03133903133903134
+          },
+          {
+            "seed": 44,
+            "mean_recipient_emerging_recall": 0.025641025641025644,
+            "mean_recipient_emerging_ap": 0.020542504934693215,
+            "mean_recipient_known_macro_recall": 0.39638337507902727,
+            "mean_recipient_ap": 0.3507466787930224,
+            "mean_recipient_fpr": 0.019227003709102977,
+            "mean_recipient_mule_recall": 0.08333333333333333,
+            "recipient_transfer_gain_vs_r4": 0.012820512820512822
+          }
+        ],
+        "aggregate": {
+          "mean_recipient_emerging_recall": {
+            "mean": 0.043447,
+            "std": 0.017461
+          },
+          "mean_recipient_emerging_ap": {
+            "mean": 0.021261,
+            "std": 0.000757
+          },
+          "mean_recipient_known_macro_recall": {
+            "mean": 0.413208,
+            "std": 0.01594
+          },
+          "mean_recipient_ap": {
+            "mean": 0.358356,
+            "std": 0.0066
+          },
+          "mean_recipient_fpr": {
+            "mean": 0.018221,
+            "std": 0.00106
+          },
+          "mean_recipient_mule_recall": {
+            "mean": 0.12037,
+            "std": 0.06415
+          },
+          "recipient_transfer_gain_vs_r4": {
+            "mean": 0.030627,
+            "std": 0.017461
+          }
+        }
+      },
+      "v2_47": {
+        "per_seed": [
+          {
+            "seed": 42,
+            "mean_recipient_emerging_recall": 0.038461538461538464,
+            "mean_recipient_emerging_ap": 0.027586310496120526,
+            "mean_recipient_known_macro_recall": 0.608104986800639,
+            "mean_recipient_ap": 0.40158658690274135,
+            "mean_recipient_fpr": 0.012680409233917408,
+            "mean_recipient_mule_recall": 1.0,
+            "recipient_transfer_gain_vs_r4": 0.016381766381766385
+          },
+          {
+            "seed": 43,
+            "mean_recipient_emerging_recall": 0.012820512820512822,
+            "mean_recipient_emerging_ap": 0.026841563546751133,
+            "mean_recipient_known_macro_recall": 0.608104986800639,
+            "mean_recipient_ap": 0.3997794887445802,
+            "mean_recipient_fpr": 0.01461292297651689,
+            "mean_recipient_mule_recall": 1.0,
+            "recipient_transfer_gain_vs_r4": -0.0056980056980056966
+          },
+          {
+            "seed": 44,
+            "mean_recipient_emerging_recall": 0.0349002849002849,
+            "mean_recipient_emerging_ap": 0.026708146934475666,
+            "mean_recipient_known_macro_recall": 0.602152605848258,
+            "mean_recipient_ap": 0.4006765606111124,
+            "mean_recipient_fpr": 0.014806502878063612,
+            "mean_recipient_mule_recall": 1.0,
+            "recipient_transfer_gain_vs_r4": 0.025641025641025644
+          }
+        ],
+        "aggregate": {
+          "mean_recipient_emerging_recall": {
+            "mean": 0.028727,
+            "std": 0.01389
+          },
+          "mean_recipient_emerging_ap": {
+            "mean": 0.027045,
+            "std": 0.000473
+          },
+          "mean_recipient_known_macro_recall": {
+            "mean": 0.606121,
+            "std": 0.003437
+          },
+          "mean_recipient_ap": {
+            "mean": 0.400681,
+            "std": 0.000904
+          },
+          "mean_recipient_fpr": {
+            "mean": 0.014033,
+            "std": 0.001176
+          },
+          "mean_recipient_mule_recall": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "recipient_transfer_gain_vs_r4": {
+            "mean": 0.012108,
+            "std": 0.016101
+          }
+        }
+      },
+      "delta_v2_47_minus_v1_33": {
+        "mean_recipient_emerging_recall": -0.01472,
+        "mean_recipient_emerging_ap": 0.005784,
+        "mean_recipient_known_macro_recall": 0.192913,
+        "mean_recipient_ap": 0.042325,
+        "mean_recipient_fpr": -0.004188,
+        "mean_recipient_mule_recall": 0.87963,
+        "recipient_transfer_gain_vs_r4": -0.018519
+      }
+    },
+    {
+      "population_name": "dev_pop_seed_102",
+      "scenario_id": "emerging_rapid_burst_hdfc_allbanks_v2",
+      "target_pattern": "rapid_burst",
+      "source_banks": [
+        "HDFC"
+      ],
+      "v1_33": {
+        "per_seed": [
+          {
+            "seed": 42,
+            "mean_recipient_emerging_recall": 0.1806020066889632,
+            "mean_recipient_emerging_ap": 0.06016388928012346,
+            "mean_recipient_known_macro_recall": 0.28870550978388504,
+            "mean_recipient_ap": 0.2685349755294374,
+            "mean_recipient_fpr": 0.014280068004989065,
+            "mean_recipient_mule_recall": 0.0625,
+            "recipient_transfer_gain_vs_r4": -0.01442307692307692
+          },
+          {
+            "seed": 43,
+            "mean_recipient_emerging_recall": 0.24676003344481606,
+            "mean_recipient_emerging_ap": 0.07995410793164387,
+            "mean_recipient_known_macro_recall": 0.30215556817959566,
+            "mean_recipient_ap": 0.2790888461553125,
+            "mean_recipient_fpr": 0.012774770209216984,
+            "mean_recipient_mule_recall": 0.0625,
+            "recipient_transfer_gain_vs_r4": 0.051734949832775934
+          },
+          {
+            "seed": 44,
+            "mean_recipient_emerging_recall": 0.24801421404682272,
+            "mean_recipient_emerging_ap": 0.09486356034401618,
+            "mean_recipient_known_macro_recall": 0.28388413709351923,
+            "mean_recipient_ap": 0.2858189000631798,
+            "mean_recipient_fpr": 0.01267877980209389,
+            "mean_recipient_mule_recall": 0.0625,
+            "recipient_transfer_gain_vs_r4": 0.06260451505016722
+          }
+        ],
+        "aggregate": {
+          "mean_recipient_emerging_recall": {
+            "mean": 0.225125,
+            "std": 0.038564
+          },
+          "mean_recipient_emerging_ap": {
+            "mean": 0.078327,
+            "std": 0.017407
+          },
+          "mean_recipient_known_macro_recall": {
+            "mean": 0.291582,
+            "std": 0.009469
+          },
+          "mean_recipient_ap": {
+            "mean": 0.277814,
+            "std": 0.008712
+          },
+          "mean_recipient_fpr": {
+            "mean": 0.013245,
+            "std": 0.000898
+          },
+          "mean_recipient_mule_recall": {
+            "mean": 0.0625,
+            "std": 0.0
+          },
+          "recipient_transfer_gain_vs_r4": {
+            "mean": 0.033305,
+            "std": 0.04169
+          }
+        }
+      },
+      "v2_47": {
+        "per_seed": [
+          {
+            "seed": 42,
+            "mean_recipient_emerging_recall": 0.2876254180602007,
+            "mean_recipient_emerging_ap": 0.09956546966587983,
+            "mean_recipient_known_macro_recall": 0.5059091428213282,
+            "mean_recipient_ap": 0.3666073553531977,
+            "mean_recipient_fpr": 0.014659146157499539,
+            "mean_recipient_mule_recall": 1.0,
+            "recipient_transfer_gain_vs_r4": 0.046927257525083615
+          },
+          {
+            "seed": 43,
+            "mean_recipient_emerging_recall": 0.26724498327759194,
+            "mean_recipient_emerging_ap": 0.10831002128092398,
+            "mean_recipient_known_macro_recall": 0.5290337794356673,
+            "mean_recipient_ap": 0.36772290751087433,
+            "mean_recipient_fpr": 0.01628414841664498,
+            "mean_recipient_mule_recall": 1.0,
+            "recipient_transfer_gain_vs_r4": -0.009615384615384623
+          },
+          {
+            "seed": 44,
+            "mean_recipient_emerging_recall": 0.23108277591973242,
+            "mean_recipient_emerging_ap": 0.09896280989764838,
+            "mean_recipient_known_macro_recall": 0.48979172588154285,
+            "mean_recipient_ap": 0.3459669956518151,
+            "mean_recipient_fpr": 0.012060618876254628,
+            "mean_recipient_mule_recall": 1.0,
+            "recipient_transfer_gain_vs_r4": -0.01567725752508363
+          }
+        ],
+        "aggregate": {
+          "mean_recipient_emerging_recall": {
+            "mean": 0.261984,
+            "std": 0.028636
+          },
+          "mean_recipient_emerging_ap": {
+            "mean": 0.102279,
+            "std": 0.005231
+          },
+          "mean_recipient_known_macro_recall": {
+            "mean": 0.508245,
+            "std": 0.019725
+          },
+          "mean_recipient_ap": {
+            "mean": 0.360099,
+            "std": 0.012251
+          },
+          "mean_recipient_fpr": {
+            "mean": 0.014335,
+            "std": 0.00213
+          },
+          "mean_recipient_mule_recall": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "recipient_transfer_gain_vs_r4": {
+            "mean": 0.007212,
+            "std": 0.034528
+          }
+        }
+      },
+      "delta_v2_47_minus_v1_33": {
+        "mean_recipient_emerging_recall": 0.036859,
+        "mean_recipient_emerging_ap": 0.023952,
+        "mean_recipient_known_macro_recall": 0.216663,
+        "mean_recipient_ap": 0.082285,
+        "mean_recipient_fpr": 0.00109,
+        "mean_recipient_mule_recall": 0.9375,
+        "recipient_transfer_gain_vs_r4": -0.026093
+      }
+    }
+  ],
+  "elapsed_seconds": 1255.49
+}

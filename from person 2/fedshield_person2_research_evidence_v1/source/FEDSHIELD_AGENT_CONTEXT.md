@@ -1,0 +1,33 @@
+# FedShield portable coding-agent context
+
+Stage 1 Phase 2 passed on person2/stage1, based on Person 1 reference 827a261898cec38a339cc0e5c8d8bea8a9dc96e3. See AGENTS.md, PERSON2_IMPLEMENTATION_PLAN.md, PROGRESS_LOG.md and DECISION_LOG.md for current constraints and exact commands. Preserve the original lab and both Person 1 checkouts.
+
+Person 1 owns data, features and reference models. Person 2 owns Flower, causal transfer controls, CKKS and release. Person 3 owns CPU application integration. Research concerns private transfer under unequal exposure and delayed labels. The binary MLP has 33 inputs and 4,289 parameters. Use CPU parity before GPU experiments, person-specific virtual environments and the frozen common R1 scaler. Keep June quarantined and record actual FPR, worst-bank and known-pattern performance alongside emerging recall.
+
+Publisher hashes shipped in the archive and were not independently authenticated. Imports, CPU parity and exact ordered memberships passed. Axis R4-R8 ATO counts are 0/4/21/34/46 for seeds 42 and 43 and 0/4/21/35/46 for 44. Person 1 already used June for the frozen Stage 5 evaluation. Person 2 did not inspect its scores.
+
+Person 1's source_boost8x_fedprox is an existing comparator using oracle Axis identity and confirmation metadata. A matched withheld-source control remains open. Future CKKS work must authorize aggregate-only decryption and account for visibility of weights, counts and scaler moments. Do not claim differential privacy or novelty without supporting evidence. Stage 2 requires user approval.
+
+Stage 2 checkpoint supersedes the previous stage gate. Flower parity against the same-environment runner and the three-seed withheld-source control are complete. Archived Person 1 metrics differ under the local package stack. Use stage2_flower.py and the commands in PROGRESS_LOG.md. Stage 3 requires approval.
+
+Stage 3 Phase 1 completed. The matched step/class-weight control retained a 39.02-point seed-42 recall gain. Both adaptive trials failed the emerging-recall gate and stopped. The decision log records the independent-population design. Further research phases require approval.
+
+Stage 3 Phase 2 completed. In the seed-42 diagnostic the 8x oracle boost accounted for more recall improvement than the proximal penalty. Difficulty weighting failed, and replay missed the advancement gate. Retain 8x as comparator. See progress and decision logs. Await approval.
+
+Stage 4 Phase 1 completed. The omitted-secret public context, addition-only CKKS packing and seed-42 eight-round boosted parity are verified. Use ckks_aggregation.py and stage4_ckks.py. The source policy metadata remains visible. Independent populations and additional evaluation require approval. No final holdout opened.
+
+Stage 4 extended check supersedes the single successful Phase 1 run as evidence of reproducibility. Seed-42 sample FedAvg passed. Fresh-key boosted closed-loop runs missed the fixed parameter gate with both original and increased signal encoding. Matched-input arithmetic passed. See PROGRESS_LOG.md for stored traces and the open gate. June remains quarantined.
+
+Stage 4D is complete. Approval b55e9cc preceded all runs. Seeds 43 and 44 passed every predictive gate on the shared May population. Four fresh BFV keys per seed/arm passed exactly in 128 rounds, including authorization and repeated-release rejection. Read docs/person2_stage4d_results.md and the progress log for traces. No Stage 4E, final evaluation or application integration without separate approval. Historical CKKS gate remains unresolved.
+
+Stage 4E supersedes the above pending Stage 4E gate. Encryption research is closed at `canonical-rational-f32-v1` and `bfv-signed-limb-v1`. Use docs/person2_stage4e_research_freeze_v1.md, docs/person2_stage5_evaluation_plan_v1.md and docs/person3_cpu_integration_draft_v1.md. Recommendation B. The independent populations and associated scenario handoff remain outstanding. The CPU contract is a draft and no release exists from Person 2. Stop before new experiments, holdout access or app integration without authorization.
+
+Stage 5A verified the new Person 1 archive and evaluated only DEV101/DEV102 train and May. Design `461f6bb`; 42 plaintext runs completed, 12 multi-source boosted/withheld runs await policy approval, and the single pilot BFV check passed. See docs/person2_stage5a_results.md and ignored `data/versions/person2_stage5a` traces. Recommendation B. No additional run, v2 implementation or selection, application integration, Stage 5B or sealed 999 access without approval.
+
+Stage 5B closed within its scope. Design `0dcd7cf`, full v1 54/54, exact denominator-19 BFV compatibility probe. The authoritative v2 input is `deliverables2.zip`. `v2_47` reproduced CPU fixtures but cannot support decision-time scoring with the supplied initiation timestamps and ID tie rule. Gate 9 failed before pilot training. Result C in docs/person2_stage5b_results.md. Retain v1 for development and keep 999 sealed. Do not start final evaluation, export or app integration without separate authorization.
+
+Stage 5B.2 closed under design `c184106`. `deliverables_v2.zip` contains rev2; neither older handoff was changed. Numeric historical input fixes passed in synthetic fixtures and both development scalers matched. Supplied inference fallback enables credits dynamically and applies status retrospectively. Pinned one-step parity missed tolerance. Rev2 training 0/54, no new BFV, recommendation C in docs/person2_stage5b2_results.md. Retain v1 and stop before any new feature cycle or sealed evaluation.
+
+Stage 5C complete under `aca1bea`. EVAL999 was opened for one predeclared campaign after all 151 hashes passed. 27/27 plaintext and 24/24 secure rounds (three fresh-key trajectories) passed execution. Result B, with weak Axis ATO absolute recall and bank-level qualifications. Use docs/person2_stage5c_final_results.md and the preserved `data/versions/person2_stage5c` outputs. DEV101 Axis seed-42 boosted R8 is the only preselected demo fit. Proceed to docs/person3_stage5d_cpu_release_plan_v1.md only with separate authorization. No June evaluation or further model development.
+
+Stage 5D complete. `models_export/fedshield_v1_dev101_axis_r8_demo_v1.zip` is the verified CPU bundle; hashes and timings are in docs/person2_stage5d_release_record_v1.md. Person 3 guide and separate Person 1 research handoff are linked there. Recommendation B. Person 3 must bind authentic bank identity, provide `merchant_category` or qualified engineered features, and map binary alerts separately from policy. No application change, new research run or deployment is authorized by this checkpoint.

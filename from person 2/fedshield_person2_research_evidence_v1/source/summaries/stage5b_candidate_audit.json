@@ -1,0 +1,61 @@
+{
+  "causal_gate_passed": false,
+  "numerical_parity": {
+    "initial_bce": 0.6688238978385925,
+    "weighted_bce_pw50": 14.93900203704834,
+    "one_step_adamw_eval": 0.6541765928268433,
+    "bitwise_round_trip": true,
+    "parameter_count": 5185,
+    "tolerance": 1e-06
+  },
+  "counterexamples": {
+    "pending_credit_counted_amount": 50.0,
+    "later_subsecond_batch_counted_amount": 50.0,
+    "later_subsecond_online_counted_amount": 0.0,
+    "later_whole_second_mutation_invariant": true,
+    "cold_inflow_10m": 0.0,
+    "cold_inflow_recency": 14.767940722256697
+  },
+  "reconstruction": {
+    "101": {
+      "development_rows_reconstructed": 168965,
+      "r1_rows": 58390,
+      "actual_v1_raw_columns": [
+        "transaction_id",
+        "timestamp",
+        "bank_id",
+        "sender_account_id",
+        "receiver_account_id",
+        "amount",
+        "currency",
+        "transaction_type",
+        "merchant_category"
+      ],
+      "outgoing_rows_with_equal_timestamp_credit": 0,
+      "prefix_invariant": true,
+      "hdfc_fixture_batch_online_and_non_depositor_isolation": true,
+      "scaler_mean_max_abs": 0.0,
+      "scaler_scale_max_abs": 0.0
+    },
+    "102": {
+      "development_rows_reconstructed": 168606,
+      "r1_rows": 58254,
+      "actual_v1_raw_columns": [
+        "transaction_id",
+        "timestamp",
+        "bank_id",
+        "sender_account_id",
+        "receiver_account_id",
+        "amount",
+        "currency",
+        "transaction_type",
+        "merchant_category"
+      ],
+      "outgoing_rows_with_equal_timestamp_credit": 0,
+      "prefix_invariant": true,
+      "hdfc_fixture_batch_online_and_non_depositor_isolation": true,
+      "scaler_mean_max_abs": 0.0,
+      "scaler_scale_max_abs": 0.0
+    }
+  }
+}

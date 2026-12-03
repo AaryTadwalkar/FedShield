@@ -1,0 +1,20 @@
+{
+  "archive_index_sha256": "f9e9e346353ad26d6bb1671d51fc55eb4671a11753e78707a9bef0436f97de96",
+  "independently_authenticated": false,
+  "reused_v1_files": 243,
+  "previous_index_sha256": "15b921252905761257d653fe05f145b0a5b01890a0858f61b8f2af9ee8a3f5ef",
+  "v1_registry_changed_fields": [
+    "artifacts",
+    "generated_at_utc",
+    "he_integration_status",
+    "he_scheme",
+    "n_artifacts",
+    "storage_summary"
+  ],
+  "candidate_verified": 247,
+  "candidate_june_skipped": 36,
+  "extracted_files": 28,
+  "aligned_rows": 337571,
+  "feature_contract_version": "2.0.0-candidate",
+  "final_external_lock_entries": 151
+}

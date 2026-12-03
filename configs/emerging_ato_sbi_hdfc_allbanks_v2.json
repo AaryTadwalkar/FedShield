@@ -1,0 +1,183 @@
+{
+  "scenario_id": "emerging_ato_sbi_hdfc_allbanks_v2",
+  "scenario_version": "2.0.0",
+  "dataset_version": "dataset_research_v1",
+  "feature_contract_version": "1.0.0",
+  "model_contract_version": "1.0.0",
+  "target_pattern": "possible_account_takeover",
+  "source_bank": "SBI",
+  "source_banks": [
+    "SBI",
+    "HDFC"
+  ],
+  "recipient_banks": [
+    "Axis",
+    "ICICI",
+    "Kotak"
+  ],
+  "all_banks": [
+    "Axis",
+    "HDFC",
+    "ICICI",
+    "Kotak",
+    "SBI"
+  ],
+  "known_patterns": [
+    "abnormal_spending",
+    "rapid_burst",
+    "fan_out",
+    "fan_in",
+    "possible_mule_network"
+  ],
+  "confirmations_mode": "all_banks",
+  "scorer_scope": "bank_local",
+  "exclude_co_tagged_target_from_known": false,
+  "split_boundaries": {
+    "t0_end": "2026-02-28 23:59:59",
+    "t1_start": "2026-03-01 00:00:00",
+    "t1_end": "2026-04-30 23:59:59",
+    "val_start": "2026-05-01 00:00:00",
+    "test_start": "2026-06-01 00:00:00"
+  },
+  "rounds": [
+    {
+      "round_id": "R1",
+      "round_index": 1,
+      "stage": "Pre-Emergence",
+      "phase": "T0_JanFeb",
+      "cutoff": "2026-02-28 23:59:59",
+      "cutoff_rule": "fixed",
+      "allow_source_confirmed_target": false,
+      "description": "Pre-emergence FL round 1 on T0_JanFeb known patterns only (0 target labels)."
+    },
+    {
+      "round_id": "R2",
+      "round_index": 2,
+      "stage": "Pre-Emergence",
+      "phase": "T0_JanFeb",
+      "cutoff": "2026-02-28 23:59:59",
+      "cutoff_rule": "fixed",
+      "allow_source_confirmed_target": false,
+      "description": "Pre-emergence FL round 2 on T0_JanFeb known patterns only (0 target labels)."
+    },
+    {
+      "round_id": "R3",
+      "round_index": 3,
+      "stage": "Pre-Emergence",
+      "phase": "T0_JanFeb",
+      "cutoff": "2026-02-28 23:59:59",
+      "cutoff_rule": "fixed",
+      "allow_source_confirmed_target": false,
+      "description": "Pre-emergence FL round 3 on T0_JanFeb known patterns only (0 target labels)."
+    },
+    {
+      "round_id": "R4",
+      "round_index": 4,
+      "stage": "Emergence Observation & Confirmation Lag",
+      "phase": "T1_MarApr",
+      "cutoff": null,
+      "cutoff_rule": "first_source_t1_ato_ts_plus_24h",
+      "offset_hours_after_first_ato": 24,
+      "allow_source_confirmed_target": true,
+      "description": "Initial SBI/HDFC T1 target transactions arrive; 0 T1 fraud confirmations released by R4 cutoff."
+    },
+    {
+      "round_id": "R5",
+      "round_index": 5,
+      "stage": "Emergence Incremental Window",
+      "phase": "T1_MarApr",
+      "cutoff": "2026-03-18 23:59:59",
+      "cutoff_rule": "fixed",
+      "allow_source_confirmed_target": true,
+      "description": "Incremental T1 window 1; bank-local confirmed known fraud (all 5 banks) + confirmed target fraud (SBI, HDFC) <= cutoff."
+    },
+    {
+      "round_id": "R6",
+      "round_index": 6,
+      "stage": "Emergence Incremental Window",
+      "phase": "T1_MarApr",
+      "cutoff": "2026-04-02 23:59:59",
+      "cutoff_rule": "fixed",
+      "allow_source_confirmed_target": true,
+      "description": "Incremental T1 window 2; bank-local confirmed known fraud (all 5 banks) + confirmed target fraud (SBI, HDFC) <= cutoff."
+    },
+    {
+      "round_id": "R7",
+      "round_index": 7,
+      "stage": "Emergence Incremental Window",
+      "phase": "T1_MarApr",
+      "cutoff": "2026-04-17 23:59:59",
+      "cutoff_rule": "fixed",
+      "allow_source_confirmed_target": true,
+      "description": "Incremental T1 window 3; bank-local confirmed known fraud (all 5 banks) + confirmed target fraud (SBI, HDFC) <= cutoff."
+    },
+    {
+      "round_id": "R8",
+      "round_index": 8,
+      "stage": "Emergence Final T1 Window",
+      "phase": "T1_MarApr",
+      "cutoff": "2026-04-30 23:59:59",
+      "cutoff_rule": "fixed",
+      "allow_source_confirmed_target": true,
+      "description": "Final T1 train cutoff; late-April confirmations after 2026-04-30 23:59:59 remain PENDING_POST_T1."
+    }
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "canonical_seed": 42,
+  "review_simulator": {
+    "scorer_model": {
+      "architecture": "FedShieldMLP",
+      "input_dim": 33,
+      "hidden_dims": [
+        64,
+        32
+      ],
+      "dropout": 0.15,
+      "oof_folds": 5,
+      "oof_epochs": 6,
+      "full_epochs": 10,
+      "batch_size": 256,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "max_pos_weight": 50.0
+    },
+    "alert_threshold_policy": "t0_oof_max_fpr",
+    "max_fpr": 0.02,
+    "causal_rule_heuristic": {
+      "zscore_feature": "amount_zscore_vs_sender_history",
+      "standardized_zscore_min": 2.0,
+      "new_beneficiary_feature": "is_new_beneficiary",
+      "new_beneficiary_value": 1.0
+    },
+    "review_delay_hours": 48.0,
+    "dispute_delay_hours": 168.0,
+    "dispute_report_lead_hours": 24.0,
+    "max_daily_reviews": 25,
+    "review_jitter_hours_min": 0.0,
+    "review_jitter_hours_max": 6.0,
+    "dispute_jitter_hours_min": 0.0,
+    "dispute_jitter_hours_max": 12.0
+  },
+  "replay_export": {
+    "output_json": "evaluation/results/emerging_ato_sbi_hdfc_allbanks_v2_replay.json",
+    "output_csv": "evaluation/results/emerging_ato_sbi_hdfc_allbanks_v2_replay.csv",
+    "include_test": false,
+    "source_t1_sample_counts": {
+      "genuine_unflagged": 6,
+      "false_positive_rejected": 5,
+      "known_fraud": 4,
+      "confirmed_emerging_target_triage": 5,
+      "confirmed_emerging_target_dispute": 5,
+      "pending_post_t1_target": 2
+    },
+    "recipient_val_sample_counts_per_bank": {
+      "genuine": 1,
+      "known_fraud": 1,
+      "emerging_target": 2
+    }
+  }
+}

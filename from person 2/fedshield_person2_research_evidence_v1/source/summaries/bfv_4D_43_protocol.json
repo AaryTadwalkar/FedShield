@@ -1,0 +1,31 @@
+{
+  "version": "bfv-signed-limb-v1",
+  "recipient_authentication": "pinned-ed25519",
+  "canonical": "canonical-rational-f32-v1",
+  "seed": 43,
+  "schema": "6de79776be9bf26238671cb129b46d51e27004f718fa11fc262ae574c40ba1b3",
+  "reference_sha256": "b4bd9038bc824cd64df12b5c46d6f3ecdc9090c51b60da0fb0d028cdd4bd65f2",
+  "trials_per_arm": 4,
+  "pilot": false,
+  "rounds": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8"
+  ],
+  "banks": [
+    "Axis",
+    "HDFC",
+    "ICICI",
+    "Kotak",
+    "SBI"
+  ],
+  "torch_version": "2.5.1+cpu",
+  "tenseal_version": "0.3.16",
+  "deterministic_torch": true,
+  "torch_threads": 1
+}

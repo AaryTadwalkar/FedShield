@@ -1,0 +1,41 @@
+# ── Core data stack (Stage 1 — dataset generator) ────────────────────────────
+numpy
+pandas
+faker
+pyarrow
+jsonschema
+
+# ── Database / migration (Stage 2+ — schema and ingestion) ───────────────────
+sqlalchemy
+alembic
+psycopg2-binary
+
+# ── ML / baseline models (Stage 2–3) ─────────────────────────────────────────
+scikit-learn>=1.9.0
+joblib
+xgboost
+
+# ── Deep learning — shared PyTorch MLP (Stage 3) ─────────────────────────────
+torch
+
+# ── Federated learning — FedAvg client/server (Stage 4–5, Person 2) ──────────
+flwr>=1.34
+
+# ── Homomorphic encryption — CKKS aggregation (Stage 5+, Person 2) ───────────
+tenseal
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest
+
+# ── API layer (Person 3 — application integration) ───────────────────────────
+fastapi
+uvicorn
+pydantic
+redis
+
+# ── Graph intelligence (Person 3 — mule network detection) ───────────────────
+networkx
+
+# ── Dashboard (Person 3 — visualisation) ─────────────────────────────────────
+streamlit
+plotly

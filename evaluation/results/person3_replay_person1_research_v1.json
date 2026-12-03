@@ -1,0 +1,460 @@
+{
+  "report_version": "person3_replay_v1",
+  "generated_at_utc": "2026-12-03 03:36:04",
+  "profile_id": "person1_research_v1",
+  "model_version": "fraud_model_v1",
+  "dataset_version": "dataset_v2",
+  "privacy_scope": "BANK_LOCAL",
+  "timeline_replay": {
+    "total_events": 41,
+    "scored_ok": 41,
+    "warmup_history_primed": 83414,
+    "workflow_followups_executed": 24,
+    "events": [
+      {
+        "replay_index": 1,
+        "transaction_id": "TXN_00029383_4464995a",
+        "event_category": "axis_t1_genuine",
+        "http_status": 200,
+        "fraud_risk_score": 0.19685176014900208,
+        "decision": "APPROVE",
+        "initial_status": "COMPLETED",
+        "followup": null
+      },
+      {
+        "replay_index": 2,
+        "transaction_id": "TXN_00029982_98cd5244",
+        "event_category": "axis_t1_known_fraud",
+        "http_status": 200,
+        "fraud_risk_score": 0.42100149393081665,
+        "decision": "STEP_UP",
+        "initial_status": "STEP_UP_PENDING",
+        "followup": "authorize->REJECTED"
+      },
+      {
+        "replay_index": 3,
+        "transaction_id": "TXN_00030049_1da50a82",
+        "event_category": "axis_t1_false_positive_rejected",
+        "http_status": 200,
+        "fraud_risk_score": 0.6365500688552856,
+        "decision": "STEP_UP",
+        "initial_status": "STEP_UP_PENDING",
+        "followup": "authorize->COMPLETED"
+      },
+      {
+        "replay_index": 4,
+        "transaction_id": "TXN_00030607_c764a96b",
+        "event_category": "axis_t1_emerging_ato_triage",
+        "http_status": 200,
+        "fraud_risk_score": 0.6546244621276855,
+        "decision": "STEP_UP",
+        "initial_status": "STEP_UP_PENDING",
+        "followup": "authorize->REJECTED"
+      },
+      {
+        "replay_index": 5,
+        "transaction_id": "TXN_00032604_ddde8eb2",
+        "event_category": "axis_t1_emerging_ato_dispute",
+        "http_status": 200,
+        "fraud_risk_score": 0.5316895842552185,
+        "decision": "STEP_UP",
+        "initial_status": "STEP_UP_PENDING",
+        "followup": "authorize->REJECTED"
+      },
+      {
+        "replay_index": 6,
+        "transaction_id": "TXN_00036681_54cdb03f",
+        "event_category": "axis_t1_genuine",
+        "http_status": 200,
+        "fraud_risk_score": 0.04086923226714134,
+        "decision": "APPROVE",
+        "initial_status": "COMPLETED",
+        "followup": null
+      },
+      {
+        "replay_index": 7,
+        "transaction_id": "TXN_00038602_653e3c97",
+        "event_category": "axis_t1_known_fraud",
+        "http_status": 200,
+        "fraud_risk_score": 0.9808375239372253,
+        "decision": "BLOCK",
+        "initial_status": "REJECTED",
+        "followup": null
+      },
+      {
+        "replay_index": 8,
+        "transaction_id": "TXN_00039031_0450c7c5",
+        "event_category": "axis_t1_emerging_ato_triage",
+        "http_status": 200,
+        "fraud_risk_score": 0.45659783482551575,
+        "decision": "STEP_UP",
+        "initial_status": "STEP_UP_PENDING",
+        "followup": "authorize->REJECTED"
+      },
+      {
+        "replay_index": 9,
+        "transaction_id": "TXN_00039052_71dbef46",
+        "event_category": "axis_t1_emerging_ato_triage",
+        "http_status": 200,
+        "fraud_risk_score": 0.6145358085632324,
+        "decision": "STEP_UP",
+        "initial_status": "STEP_UP_PENDING",
+        "followup": "authorize->REJECTED"
+      },
+      {
+        "replay_index": 10,
+        "transaction_id": "TXN_00039468_65edcfcb",
+        "event_category": "axis_t1_false_positive_rejected",
+        "http_status": 200,
+        "fraud_risk_score": 0.5057753920555115,
+        "decision": "STEP_UP",
+        "initial_status": "STEP_UP_PENDING",
+        "followup": "authorize->COMPLETED"
+      },
+      {
+        "replay_index": 11,
+        "transaction_id": "TXN_00040945_27ce0c5a",
+        "event_category": "axis_t1_emerging_ato_dispute",
+        "http_status": 200,
+        "fraud_risk_score": 0.4127385914325714,
+        "decision": "STEP_UP",
+        "initial_status": "STEP_UP_PENDING",
+        "followup": "authorize->REJECTED"
+      },
+      {
+        "replay_index": 12,
+        "transaction_id": "TXN_00043376_853e2295",
+        "event_category": "axis_t1_genuine",
+        "http_status": 200,
+        "fraud_risk_score": 0.025469070300459862,
+        "decision": "APPROVE",
+        "initial_status": "COMPLETED",
+        "followup": null
+      },
+      {
+        "replay_index": 13,
+        "transaction_id": "TXN_00045237_0de2e9b5",
+        "event_category": "axis_t1_emerging_ato_dispute",
+        "http_status": 200,
+        "fraud_risk_score": 0.3511255383491516,
+        "decision": "APPROVE",
+        "initial_status": "COMPLETED",
+        "followup": null
+      },
+      {
+        "replay_index": 14,
+        "transaction_id": "TXN_00045345_05371866",
+        "event_category": "axis_t1_emerging_ato_triage",
+        "http_status": 200,
+        "fraud_risk_score": 0.6328202486038208,
+        "decision": "STEP_UP",
+        "initial_status": "STEP_UP_PENDING",
+        "followup": "authorize->REJECTED"
+      },
+      {
+        "replay_index": 15,
+        "transaction_id": "TXN_00047044_434cc3f7",
+        "event_category": "axis_t1_false_positive_rejected",
+        "http_status": 200,
+        "fraud_risk_score": 0.9389246106147766,
+        "decision": "BLOCK",
+        "initial_status": "REJECTED",
+        "followup": null
+      },
+      {
+        "replay_index": 16,
+        "transaction_id": "TXN_00050340_727ec342",
+        "event_category": "axis_t1_genuine",
+        "http_status": 200,
+        "fraud_risk_score": 0.4717990458011627,
+        "decision": "STEP_UP",
+        "initial_status": "STEP_UP_PENDING",
+        "followup": "authorize->COMPLETED"
+      },
+      {
+        "replay_index": 17,
+        "transaction_id": "TXN_00052669_aaa44a4f",
+        "event_category": "axis_t1_emerging_ato_dispute",
+        "http_status": 200,
+        "fraud_risk_score": 0.4192064106464386,
+        "decision": "STEP_UP",
+        "initial_status": "STEP_UP_PENDING",
+        "followup": "authorize->REJECTED"
+      },
+      {
+        "replay_index": 18,
+        "transaction_id": "TXN_00055543_097612e0",
+        "event_category": "axis_t1_known_fraud",
+        "http_status": 200,
+        "fraud_risk_score": 0.4843122661113739,
+        "decision": "STEP_UP",
+        "initial_status": "STEP_UP_PENDING",
+        "followup": "authorize->REJECTED"
+      },
+      {
+        "replay_index": 19,
+        "transaction_id": "TXN_00055912_487afe54",
+        "event_category": "axis_t1_false_positive_rejected",
+        "http_status": 200,
+        "fraud_risk_score": 0.749726414680481,
+        "decision": "HOLD",
+        "initial_status": "HELD",
+        "followup": "review->COMPLETED"
+      },
+      {
+        "replay_index": 20,
+        "transaction_id": "TXN_00057228_160c6454",
+        "event_category": "axis_t1_genuine",
+        "http_status": 200,
+        "fraud_risk_score": 0.10339383035898209,
+        "decision": "APPROVE",
+        "initial_status": "COMPLETED",
+        "followup": null
+      },
+      {
+        "replay_index": 21,
+        "transaction_id": "TXN_00058917_af6d09d4",
+        "event_category": "axis_t1_emerging_ato_dispute",
+        "http_status": 200,
+        "fraud_risk_score": 0.7012155055999756,
+        "decision": "HOLD",
+        "initial_status": "HELD",
+        "followup": "review->REJECTED"
+      },
+      {
+        "replay_index": 22,
+        "transaction_id": "TXN_00062956_18f555f8",
+        "event_category": "axis_t1_known_fraud",
+        "http_status": 200,
+        "fraud_risk_score": 0.9928863644599915,
+        "decision": "BLOCK",
+        "initial_status": "REJECTED",
+        "followup": null
+      },
+      {
+        "replay_index": 23,
+        "transaction_id": "TXN_00063065_b5efa320",
+        "event_category": "axis_t1_emerging_ato_pending_post_t1",
+        "http_status": 200,
+        "fraud_risk_score": 0.5466694831848145,
+        "decision": "STEP_UP",
+        "initial_status": "STEP_UP_PENDING",
+        "followup": "authorize->REJECTED"
+      },
+      {
+        "replay_index": 24,
+        "transaction_id": "TXN_00064013_b0b2fb0b",
+        "event_category": "axis_t1_false_positive_rejected",
+        "http_status": 200,
+        "fraud_risk_score": 0.4635750651359558,
+        "decision": "STEP_UP",
+        "initial_status": "STEP_UP_PENDING",
+        "followup": "authorize->COMPLETED"
+      },
+      {
+        "replay_index": 25,
+        "transaction_id": "TXN_00064112_6fd94f2b",
+        "event_category": "axis_t1_genuine",
+        "http_status": 200,
+        "fraud_risk_score": 0.09430595487356186,
+        "decision": "APPROVE",
+        "initial_status": "COMPLETED",
+        "followup": null
+      },
+      {
+        "replay_index": 26,
+        "transaction_id": "TXN_00064125_93adfe87",
+        "event_category": "recipient_val_genuine",
+        "http_status": 200,
+        "fraud_risk_score": 0.03688115254044533,
+        "decision": "APPROVE",
+        "initial_status": "COMPLETED",
+        "followup": null
+      },
+      {
+        "replay_index": 27,
+        "transaction_id": "TXN_00064130_0f2035e5",
+        "event_category": "recipient_val_genuine",
+        "http_status": 200,
+        "fraud_risk_score": 0.04075537621974945,
+        "decision": "APPROVE",
+        "initial_status": "COMPLETED",
+        "followup": null
+      },
+      {
+        "replay_index": 28,
+        "transaction_id": "TXN_00064131_45ea7a8b",
+        "event_category": "recipient_val_genuine",
+        "http_status": 200,
+        "fraud_risk_score": 0.46130332350730896,
+        "decision": "STEP_UP",
+        "initial_status": "STEP_UP_PENDING",
+        "followup": "authorize->COMPLETED"
+      },
+      {
+        "replay_index": 29,
+        "transaction_id": "TXN_00064147_1ab29d2d",
+        "event_category": "recipient_val_genuine",
+        "http_status": 200,
+        "fraud_risk_score": 0.44676971435546875,
+        "decision": "STEP_UP",
+        "initial_status": "STEP_UP_PENDING",
+        "followup": "authorize->COMPLETED"
+      },
+      {
+        "replay_index": 30,
+        "transaction_id": "TXN_00064176_6a075f6b",
+        "event_category": "recipient_val_known_fraud",
+        "http_status": 200,
+        "fraud_risk_score": 0.2292488068342209,
+        "decision": "APPROVE",
+        "initial_status": "COMPLETED",
+        "followup": null
+      },
+      {
+        "replay_index": 31,
+        "transaction_id": "TXN_00064234_c19d1976",
+        "event_category": "recipient_val_known_fraud",
+        "http_status": 200,
+        "fraud_risk_score": 0.0790826752781868,
+        "decision": "APPROVE",
+        "initial_status": "COMPLETED",
+        "followup": null
+      },
+      {
+        "replay_index": 32,
+        "transaction_id": "TXN_00064348_883e7363",
+        "event_category": "recipient_val_emerging_ato",
+        "http_status": 200,
+        "fraud_risk_score": 0.5128924250602722,
+        "decision": "STEP_UP",
+        "initial_status": "STEP_UP_PENDING",
+        "followup": "authorize->REJECTED"
+      },
+      {
+        "replay_index": 33,
+        "transaction_id": "TXN_00064454_d2af608c",
+        "event_category": "recipient_val_known_fraud",
+        "http_status": 200,
+        "fraud_risk_score": 0.36792901158332825,
+        "decision": "APPROVE",
+        "initial_status": "COMPLETED",
+        "followup": null
+      },
+      {
+        "replay_index": 34,
+        "transaction_id": "TXN_00064457_3220cf2c",
+        "event_category": "recipient_val_known_fraud",
+        "http_status": 200,
+        "fraud_risk_score": 0.501049280166626,
+        "decision": "STEP_UP",
+        "initial_status": "STEP_UP_PENDING",
+        "followup": "authorize->REJECTED"
+      },
+      {
+        "replay_index": 35,
+        "transaction_id": "TXN_00064910_49241dde",
+        "event_category": "recipient_val_emerging_ato",
+        "http_status": 200,
+        "fraud_risk_score": 0.30648064613342285,
+        "decision": "APPROVE",
+        "initial_status": "REJECTED_INSUFFICIENT_FUNDS",
+        "followup": null
+      },
+      {
+        "replay_index": 36,
+        "transaction_id": "TXN_00065458_c8c70943",
+        "event_category": "recipient_val_emerging_ato",
+        "http_status": 200,
+        "fraud_risk_score": 0.19856056571006775,
+        "decision": "APPROVE",
+        "initial_status": "COMPLETED",
+        "followup": null
+      },
+      {
+        "replay_index": 37,
+        "transaction_id": "TXN_00067737_b84d4a78",
+        "event_category": "recipient_val_emerging_ato",
+        "http_status": 200,
+        "fraud_risk_score": 0.6686838269233704,
+        "decision": "STEP_UP",
+        "initial_status": "STEP_UP_PENDING",
+        "followup": "authorize->REJECTED"
+      },
+      {
+        "replay_index": 38,
+        "transaction_id": "TXN_00076602_8cb1399a",
+        "event_category": "recipient_val_emerging_ato",
+        "http_status": 200,
+        "fraud_risk_score": 0.7159744501113892,
+        "decision": "HOLD",
+        "initial_status": "HELD",
+        "followup": "review->REJECTED"
+      },
+      {
+        "replay_index": 39,
+        "transaction_id": "TXN_00079070_2c36c856",
+        "event_category": "recipient_val_emerging_ato",
+        "http_status": 200,
+        "fraud_risk_score": 0.28836676478385925,
+        "decision": "APPROVE",
+        "initial_status": "REJECTED_INSUFFICIENT_FUNDS",
+        "followup": null
+      },
+      {
+        "replay_index": 40,
+        "transaction_id": "TXN_00082782_ef75f614",
+        "event_category": "recipient_val_emerging_ato",
+        "http_status": 200,
+        "fraud_risk_score": 0.796358048915863,
+        "decision": "HOLD",
+        "initial_status": "HELD",
+        "followup": "review->REJECTED"
+      },
+      {
+        "replay_index": 41,
+        "transaction_id": "TXN_00083454_5dd8b387",
+        "event_category": "recipient_val_emerging_ato",
+        "http_status": 200,
+        "fraud_risk_score": 0.46601730585098267,
+        "decision": "STEP_UP",
+        "initial_status": "STEP_UP_PENDING",
+        "followup": "authorize->REJECTED"
+      }
+    ]
+  },
+  "constructed_scenarios": {
+    "scenario_a_fanout": {
+      "trigger_indicators": [
+        "CROSS_BANK_FAN_OUT(receivers=3,total_inr=72000)"
+      ],
+      "alerts_emitted": [
+        "ALT-6d9ea211203b",
+        "ALT-ea01e624e485",
+        "ALT-104a78d1d814"
+      ],
+      "hdfc_alerts_received": 2,
+      "resolved_alert_id": "ALT-6d9ea211203b",
+      "resolved_status": "RESOLVED_FALSE_POSITIVE"
+    },
+    "scenario_b_mule_chain": {
+      "hop1_indicators": [
+        "CROSS_BANK_FAN_OUT(receivers=3,total_inr=124000)"
+      ],
+      "hop2_indicators": [
+        "MULE_CHAIN_HOP(hop=2,alert_floor=100000)"
+      ],
+      "hop3_indicators": [
+        "MULE_CHAIN_HOP(hop=3,alert_floor=50000)"
+      ],
+      "hop3_alerts_emitted": [
+        "ALT-2dfed20aaa30"
+      ],
+      "icici_alerts_visible": 4,
+      "kotak_alerts_visible": 1,
+      "kotak_target_accounts": [
+        "KOTAK_000111"
+      ]
+    }
+  }
+}

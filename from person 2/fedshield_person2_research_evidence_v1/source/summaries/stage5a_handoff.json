@@ -1,0 +1,3876 @@
+{
+  "integrity": {
+    "files_verified": 295,
+    "index_sha256": "15b921252905761257d653fe05f145b0a5b01890a0858f61b8f2af9ee8a3f5ef",
+    "deliverables_manifest_sha256": "018d715b728df6bac051689ab5dad039b977d9277219330b37df81e4443b411c",
+    "final_seal_sha256": "35cd622a4a60b8711969f61b0520915542dd73320c3090476e687d90bc74f154",
+    "final_seal_entries": 151,
+    "independently_authenticated": false
+  },
+  "populations": {
+    "101": {
+      "accounts": 20000,
+      "transactions": 208927,
+      "campaigns": 1200,
+      "generator_version": "1.1.0",
+      "rounds": {
+        "emerging_ato_axis_allbanks_v2": {
+          "42": {
+            "Axis": [
+              {
+                "rows": 5511,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5511,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5511,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6092,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7508,
+                "primary_target": 11,
+                "secondary_target": 0
+              },
+              {
+                "rows": 9102,
+                "primary_target": 28,
+                "secondary_target": 0
+              },
+              {
+                "rows": 10668,
+                "primary_target": 50,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12151,
+                "primary_target": 64,
+                "secondary_target": 0
+              }
+            ],
+            "HDFC": [
+              {
+                "rows": 19519,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19519,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19519,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 21498,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 26294,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 31897,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 37491,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 42433,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "ICICI": [
+              {
+                "rows": 11860,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11860,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11860,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 13020,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 15944,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19309,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 22695,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25611,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "Kotak": [
+              {
+                "rows": 3461,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3461,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3461,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3785,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 4627,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5576,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6538,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7350,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "SBI": [
+              {
+                "rows": 18039,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18039,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18039,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19886,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 24309,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 29578,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 34828,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 39392,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ]
+          },
+          "43": {
+            "Axis": [
+              {
+                "rows": 5511,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5511,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5511,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6092,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7506,
+                "primary_target": 11,
+                "secondary_target": 0
+              },
+              {
+                "rows": 9102,
+                "primary_target": 28,
+                "secondary_target": 0
+              },
+              {
+                "rows": 10669,
+                "primary_target": 50,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12152,
+                "primary_target": 64,
+                "secondary_target": 0
+              }
+            ],
+            "HDFC": [
+              {
+                "rows": 19519,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19519,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19519,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 21498,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 26287,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 31877,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 37456,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 42388,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "ICICI": [
+              {
+                "rows": 11860,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11860,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11860,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 13020,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 15944,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19309,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 22695,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25611,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "Kotak": [
+              {
+                "rows": 3461,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3461,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3461,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3785,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 4627,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5576,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6538,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7350,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "SBI": [
+              {
+                "rows": 18039,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18039,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18039,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19886,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 24303,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 29578,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 34828,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 39393,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ]
+          },
+          "44": {
+            "Axis": [
+              {
+                "rows": 5511,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5511,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5511,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6092,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7508,
+                "primary_target": 12,
+                "secondary_target": 0
+              },
+              {
+                "rows": 9102,
+                "primary_target": 28,
+                "secondary_target": 0
+              },
+              {
+                "rows": 10668,
+                "primary_target": 50,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12151,
+                "primary_target": 64,
+                "secondary_target": 0
+              }
+            ],
+            "HDFC": [
+              {
+                "rows": 19519,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19519,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19519,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 21498,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 26294,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 31893,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 37469,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 42414,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "ICICI": [
+              {
+                "rows": 11860,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11860,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11860,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 13020,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 15944,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19309,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 22696,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25611,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "Kotak": [
+              {
+                "rows": 3461,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3461,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3461,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3785,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 4626,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5576,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6538,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7350,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "SBI": [
+              {
+                "rows": 18039,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18039,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18039,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19886,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 24304,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 29577,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 34828,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 39393,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ]
+          }
+        },
+        "emerging_ato_sbi_hdfc_allbanks_v2": {
+          "42": {
+            "Axis": [
+              {
+                "rows": 5511,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5511,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5511,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5734,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7497,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 9074,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 10618,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12087,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "HDFC": [
+              {
+                "rows": 19519,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19519,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19519,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 20278,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 26298,
+                "primary_target": 4,
+                "secondary_target": 0
+              },
+              {
+                "rows": 31907,
+                "primary_target": 10,
+                "secondary_target": 0
+              },
+              {
+                "rows": 37507,
+                "primary_target": 16,
+                "secondary_target": 0
+              },
+              {
+                "rows": 42457,
+                "primary_target": 24,
+                "secondary_target": 0
+              }
+            ],
+            "ICICI": [
+              {
+                "rows": 11860,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11860,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11860,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12289,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 15944,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19309,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 22695,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25611,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "Kotak": [
+              {
+                "rows": 3461,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3461,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3461,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3585,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 4627,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5576,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6538,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7350,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "SBI": [
+              {
+                "rows": 18039,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18039,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18039,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18766,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 24319,
+                "primary_target": 10,
+                "secondary_target": 0
+              },
+              {
+                "rows": 29600,
+                "primary_target": 22,
+                "secondary_target": 0
+              },
+              {
+                "rows": 34857,
+                "primary_target": 29,
+                "secondary_target": 0
+              },
+              {
+                "rows": 39426,
+                "primary_target": 34,
+                "secondary_target": 0
+              }
+            ]
+          },
+          "43": {
+            "Axis": [
+              {
+                "rows": 5511,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5511,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5511,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5734,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7495,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 9074,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 10619,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12088,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "HDFC": [
+              {
+                "rows": 19519,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19519,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19519,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 20278,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 26290,
+                "primary_target": 3,
+                "secondary_target": 0
+              },
+              {
+                "rows": 31887,
+                "primary_target": 10,
+                "secondary_target": 0
+              },
+              {
+                "rows": 37470,
+                "primary_target": 14,
+                "secondary_target": 0
+              },
+              {
+                "rows": 42410,
+                "primary_target": 22,
+                "secondary_target": 0
+              }
+            ],
+            "ICICI": [
+              {
+                "rows": 11860,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11860,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11860,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12289,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 15944,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19309,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 22695,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25611,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "Kotak": [
+              {
+                "rows": 3461,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3461,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3461,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3585,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 4627,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5576,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6538,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7350,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "SBI": [
+              {
+                "rows": 18039,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18039,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18039,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18766,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 24314,
+                "primary_target": 11,
+                "secondary_target": 0
+              },
+              {
+                "rows": 29600,
+                "primary_target": 22,
+                "secondary_target": 0
+              },
+              {
+                "rows": 34857,
+                "primary_target": 29,
+                "secondary_target": 0
+              },
+              {
+                "rows": 39427,
+                "primary_target": 34,
+                "secondary_target": 0
+              }
+            ]
+          },
+          "44": {
+            "Axis": [
+              {
+                "rows": 5511,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5511,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5511,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5734,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7496,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 9074,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 10618,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12087,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "HDFC": [
+              {
+                "rows": 19519,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19519,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19519,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 20278,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 26298,
+                "primary_target": 4,
+                "secondary_target": 0
+              },
+              {
+                "rows": 31903,
+                "primary_target": 10,
+                "secondary_target": 0
+              },
+              {
+                "rows": 37485,
+                "primary_target": 16,
+                "secondary_target": 0
+              },
+              {
+                "rows": 42438,
+                "primary_target": 24,
+                "secondary_target": 0
+              }
+            ],
+            "ICICI": [
+              {
+                "rows": 11860,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11860,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11860,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12289,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 15944,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19309,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 22696,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25611,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "Kotak": [
+              {
+                "rows": 3461,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3461,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3461,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3585,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 4626,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5576,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6538,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7350,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "SBI": [
+              {
+                "rows": 18039,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18039,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18039,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18766,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 24315,
+                "primary_target": 11,
+                "secondary_target": 0
+              },
+              {
+                "rows": 29599,
+                "primary_target": 22,
+                "secondary_target": 0
+              },
+              {
+                "rows": 34857,
+                "primary_target": 29,
+                "secondary_target": 0
+              },
+              {
+                "rows": 39427,
+                "primary_target": 34,
+                "secondary_target": 0
+              }
+            ]
+          }
+        },
+        "emerging_rapid_burst_hdfc_allbanks_v2": {
+          "42": {
+            "Axis": [
+              {
+                "rows": 5581,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5581,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5581,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5924,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7572,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 9159,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 10706,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12183,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "HDFC": [
+              {
+                "rows": 19481,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19481,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19481,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 20669,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 26260,
+                "primary_target": 15,
+                "secondary_target": 0
+              },
+              {
+                "rows": 31869,
+                "primary_target": 26,
+                "secondary_target": 0
+              },
+              {
+                "rows": 37466,
+                "primary_target": 49,
+                "secondary_target": 4
+              },
+              {
+                "rows": 42414,
+                "primary_target": 58,
+                "secondary_target": 8
+              }
+            ],
+            "ICICI": [
+              {
+                "rows": 11826,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11826,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11826,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12526,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 15880,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19232,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 22600,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25510,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "Kotak": [
+              {
+                "rows": 3429,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3429,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3429,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3625,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 4608,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5548,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6518,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7337,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "SBI": [
+              {
+                "rows": 18007,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18007,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18007,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19093,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 24278,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 29558,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 34807,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 39372,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ]
+          },
+          "43": {
+            "Axis": [
+              {
+                "rows": 5581,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5581,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5581,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5924,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7572,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 9159,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 10709,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12183,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "HDFC": [
+              {
+                "rows": 19481,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19481,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19481,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 20669,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 26259,
+                "primary_target": 15,
+                "secondary_target": 0
+              },
+              {
+                "rows": 31869,
+                "primary_target": 26,
+                "secondary_target": 0
+              },
+              {
+                "rows": 37467,
+                "primary_target": 49,
+                "secondary_target": 4
+              },
+              {
+                "rows": 42416,
+                "primary_target": 60,
+                "secondary_target": 8
+              }
+            ],
+            "ICICI": [
+              {
+                "rows": 11826,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11826,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11826,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12526,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 15880,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19232,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 22600,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25510,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "Kotak": [
+              {
+                "rows": 3429,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3429,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3429,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3625,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 4607,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5547,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6518,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7337,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "SBI": [
+              {
+                "rows": 18007,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18007,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18007,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19093,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 24278,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 29556,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 34805,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 39371,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ]
+          },
+          "44": {
+            "Axis": [
+              {
+                "rows": 5581,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5581,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5581,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5924,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7572,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 9159,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 10708,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12182,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "HDFC": [
+              {
+                "rows": 19481,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19481,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19481,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 20669,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 26259,
+                "primary_target": 14,
+                "secondary_target": 0
+              },
+              {
+                "rows": 31869,
+                "primary_target": 26,
+                "secondary_target": 0
+              },
+              {
+                "rows": 37469,
+                "primary_target": 50,
+                "secondary_target": 4
+              },
+              {
+                "rows": 42414,
+                "primary_target": 60,
+                "secondary_target": 8
+              }
+            ],
+            "ICICI": [
+              {
+                "rows": 11826,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11826,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11826,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12526,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 15879,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19234,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 22600,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25510,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "Kotak": [
+              {
+                "rows": 3429,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3429,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3429,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3625,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 4607,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5547,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6518,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7337,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "SBI": [
+              {
+                "rows": 18007,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18007,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18007,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19093,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 24280,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 29557,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 34806,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 39372,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ]
+          }
+        }
+      }
+    },
+    "102": {
+      "accounts": 20000,
+      "transactions": 208899,
+      "campaigns": 1202,
+      "generator_version": "1.1.0",
+      "rounds": {
+        "emerging_ato_axis_allbanks_v2": {
+          "42": {
+            "Axis": [
+              {
+                "rows": 5644,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5644,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5644,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5804,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7677,
+                "primary_target": 15,
+                "secondary_target": 0
+              },
+              {
+                "rows": 9297,
+                "primary_target": 34,
+                "secondary_target": 0
+              },
+              {
+                "rows": 10869,
+                "primary_target": 44,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12212,
+                "primary_target": 67,
+                "secondary_target": 0
+              }
+            ],
+            "HDFC": [
+              {
+                "rows": 19176,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19176,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19176,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19662,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25904,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 31539,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 37108,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 42008,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "ICICI": [
+              {
+                "rows": 11710,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11710,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11710,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12028,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 15855,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19230,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 22649,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25623,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "Kotak": [
+              {
+                "rows": 3356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3449,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 4525,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5487,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6448,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7258,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "SBI": [
+              {
+                "rows": 18368,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18368,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18368,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18907,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 24654,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 29917,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 35332,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 39809,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ]
+          },
+          "43": {
+            "Axis": [
+              {
+                "rows": 5644,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5644,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5644,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5804,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7677,
+                "primary_target": 15,
+                "secondary_target": 0
+              },
+              {
+                "rows": 9295,
+                "primary_target": 33,
+                "secondary_target": 0
+              },
+              {
+                "rows": 10869,
+                "primary_target": 44,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12212,
+                "primary_target": 67,
+                "secondary_target": 0
+              }
+            ],
+            "HDFC": [
+              {
+                "rows": 19176,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19176,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19176,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19662,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25904,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 31540,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 37109,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 42009,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "ICICI": [
+              {
+                "rows": 11710,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11710,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11710,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12028,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 15855,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19228,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 22649,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25623,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "Kotak": [
+              {
+                "rows": 3356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3449,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 4525,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5488,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6448,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7258,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "SBI": [
+              {
+                "rows": 18368,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18368,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18368,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18907,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 24665,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 29929,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 35353,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 39825,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ]
+          },
+          "44": {
+            "Axis": [
+              {
+                "rows": 5644,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5644,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5644,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5804,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7677,
+                "primary_target": 15,
+                "secondary_target": 0
+              },
+              {
+                "rows": 9296,
+                "primary_target": 33,
+                "secondary_target": 0
+              },
+              {
+                "rows": 10869,
+                "primary_target": 44,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12211,
+                "primary_target": 66,
+                "secondary_target": 0
+              }
+            ],
+            "HDFC": [
+              {
+                "rows": 19176,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19176,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19176,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19662,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25904,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 31542,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 37109,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 42008,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "ICICI": [
+              {
+                "rows": 11710,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11710,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11710,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12028,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 15855,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19228,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 22649,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25623,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "Kotak": [
+              {
+                "rows": 3356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3449,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 4525,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5488,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6448,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7259,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "SBI": [
+              {
+                "rows": 18368,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18368,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18368,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18907,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 24666,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 29929,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 35353,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 39825,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ]
+          }
+        },
+        "emerging_ato_sbi_hdfc_allbanks_v2": {
+          "42": {
+            "Axis": [
+              {
+                "rows": 5644,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5644,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5644,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5901,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7662,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 9263,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 10825,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12145,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "HDFC": [
+              {
+                "rows": 19176,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19176,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19176,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19960,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25910,
+                "primary_target": 6,
+                "secondary_target": 0
+              },
+              {
+                "rows": 31561,
+                "primary_target": 22,
+                "secondary_target": 0
+              },
+              {
+                "rows": 37137,
+                "primary_target": 29,
+                "secondary_target": 0
+              },
+              {
+                "rows": 42040,
+                "primary_target": 32,
+                "secondary_target": 0
+              }
+            ],
+            "ICICI": [
+              {
+                "rows": 11710,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11710,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11710,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12234,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 15855,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19230,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 22649,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25623,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "Kotak": [
+              {
+                "rows": 3356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3492,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 4525,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5487,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6448,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7258,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "SBI": [
+              {
+                "rows": 18368,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18368,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18368,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19168,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 24661,
+                "primary_target": 7,
+                "secondary_target": 0
+              },
+              {
+                "rows": 29932,
+                "primary_target": 15,
+                "secondary_target": 0
+              },
+              {
+                "rows": 35351,
+                "primary_target": 19,
+                "secondary_target": 0
+              },
+              {
+                "rows": 39835,
+                "primary_target": 26,
+                "secondary_target": 0
+              }
+            ]
+          },
+          "43": {
+            "Axis": [
+              {
+                "rows": 5644,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5644,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5644,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5901,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7662,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 9262,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 10825,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12145,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "HDFC": [
+              {
+                "rows": 19176,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19176,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19176,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19960,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25910,
+                "primary_target": 6,
+                "secondary_target": 0
+              },
+              {
+                "rows": 31563,
+                "primary_target": 23,
+                "secondary_target": 0
+              },
+              {
+                "rows": 37137,
+                "primary_target": 28,
+                "secondary_target": 0
+              },
+              {
+                "rows": 42041,
+                "primary_target": 32,
+                "secondary_target": 0
+              }
+            ],
+            "ICICI": [
+              {
+                "rows": 11710,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11710,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11710,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12234,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 15855,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19228,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 22649,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25623,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "Kotak": [
+              {
+                "rows": 3356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3492,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 4525,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5488,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6448,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7258,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "SBI": [
+              {
+                "rows": 18368,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18368,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18368,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19168,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 24672,
+                "primary_target": 7,
+                "secondary_target": 0
+              },
+              {
+                "rows": 29944,
+                "primary_target": 15,
+                "secondary_target": 0
+              },
+              {
+                "rows": 35373,
+                "primary_target": 20,
+                "secondary_target": 0
+              },
+              {
+                "rows": 39851,
+                "primary_target": 26,
+                "secondary_target": 0
+              }
+            ]
+          },
+          "44": {
+            "Axis": [
+              {
+                "rows": 5644,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5644,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5644,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5901,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7662,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 9263,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 10825,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12145,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "HDFC": [
+              {
+                "rows": 19176,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19176,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19176,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19960,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25910,
+                "primary_target": 6,
+                "secondary_target": 0
+              },
+              {
+                "rows": 31564,
+                "primary_target": 22,
+                "secondary_target": 0
+              },
+              {
+                "rows": 37138,
+                "primary_target": 29,
+                "secondary_target": 0
+              },
+              {
+                "rows": 42040,
+                "primary_target": 32,
+                "secondary_target": 0
+              }
+            ],
+            "ICICI": [
+              {
+                "rows": 11710,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11710,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11710,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12234,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 15855,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19228,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 22649,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25623,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "Kotak": [
+              {
+                "rows": 3356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3492,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 4525,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5488,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6448,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7259,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "SBI": [
+              {
+                "rows": 18368,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18368,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18368,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19168,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 24673,
+                "primary_target": 7,
+                "secondary_target": 0
+              },
+              {
+                "rows": 29944,
+                "primary_target": 15,
+                "secondary_target": 0
+              },
+              {
+                "rows": 35373,
+                "primary_target": 20,
+                "secondary_target": 0
+              },
+              {
+                "rows": 39851,
+                "primary_target": 26,
+                "secondary_target": 0
+              }
+            ]
+          }
+        },
+        "emerging_rapid_burst_hdfc_allbanks_v2": {
+          "42": {
+            "Axis": [
+              {
+                "rows": 5661,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5661,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5661,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6063,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7689,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 9302,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 10872,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12211,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "HDFC": [
+              {
+                "rows": 19101,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19101,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19101,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 20433,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25834,
+                "primary_target": 23,
+                "secondary_target": 0
+              },
+              {
+                "rows": 31487,
+                "primary_target": 41,
+                "secondary_target": 5
+              },
+              {
+                "rows": 37061,
+                "primary_target": 63,
+                "secondary_target": 6
+              },
+              {
+                "rows": 41965,
+                "primary_target": 71,
+                "secondary_target": 8
+              }
+            ],
+            "ICICI": [
+              {
+                "rows": 11735,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11735,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11735,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12580,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 15875,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19233,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 22656,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25621,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "Kotak": [
+              {
+                "rows": 3296,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3296,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3296,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3533,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 4452,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5412,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6371,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7187,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "SBI": [
+              {
+                "rows": 18356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19696,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 24645,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 29894,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 35291,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 39758,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ]
+          },
+          "43": {
+            "Axis": [
+              {
+                "rows": 5661,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5661,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5661,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6063,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7690,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 9303,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 10872,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12211,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "HDFC": [
+              {
+                "rows": 19101,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19101,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19101,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 20433,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25832,
+                "primary_target": 21,
+                "secondary_target": 0
+              },
+              {
+                "rows": 31482,
+                "primary_target": 36,
+                "secondary_target": 3
+              },
+              {
+                "rows": 37057,
+                "primary_target": 60,
+                "secondary_target": 6
+              },
+              {
+                "rows": 41965,
+                "primary_target": 71,
+                "secondary_target": 8
+              }
+            ],
+            "ICICI": [
+              {
+                "rows": 11735,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11735,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11735,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12580,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 15874,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19234,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 22656,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25621,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "Kotak": [
+              {
+                "rows": 3296,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3296,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3296,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3533,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 4452,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5412,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6371,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7188,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "SBI": [
+              {
+                "rows": 18356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19696,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 24649,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 29908,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 35315,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 39790,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ]
+          },
+          "44": {
+            "Axis": [
+              {
+                "rows": 5661,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5661,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5661,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6063,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7689,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 9303,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 10873,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12212,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "HDFC": [
+              {
+                "rows": 19101,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19101,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19101,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 20433,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25834,
+                "primary_target": 23,
+                "secondary_target": 0
+              },
+              {
+                "rows": 31486,
+                "primary_target": 41,
+                "secondary_target": 5
+              },
+              {
+                "rows": 37060,
+                "primary_target": 63,
+                "secondary_target": 6
+              },
+              {
+                "rows": 41965,
+                "primary_target": 71,
+                "secondary_target": 8
+              }
+            ],
+            "ICICI": [
+              {
+                "rows": 11735,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11735,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 11735,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 12580,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 15875,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19233,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 22656,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 25622,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "Kotak": [
+              {
+                "rows": 3296,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3296,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3296,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 3533,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 4451,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 5412,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 6371,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 7187,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ],
+            "SBI": [
+              {
+                "rows": 18356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 18356,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 19696,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 24650,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 29907,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 35316,
+                "primary_target": 0,
+                "secondary_target": 0
+              },
+              {
+                "rows": 39792,
+                "primary_target": 0,
+                "secondary_target": 0
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "overlap": {
+    "42/101": {
+      "accounts": 0,
+      "transactions": 0,
+      "campaigns": 0,
+      "exact_transaction_signatures": 0
+    },
+    "42/102": {
+      "accounts": 0,
+      "transactions": 0,
+      "campaigns": 0,
+      "exact_transaction_signatures": 0
+    },
+    "101/102": {
+      "accounts": 0,
+      "transactions": 0,
+      "campaigns": 0,
+      "exact_transaction_signatures": 0
+    }
+  }
+}

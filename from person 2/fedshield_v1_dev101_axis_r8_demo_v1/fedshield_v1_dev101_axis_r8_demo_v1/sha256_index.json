@@ -1,0 +1,19 @@
+{
+  "bank_thresholds.json": "fcd2ec055ca2c0ca803dd8b905358d39c710de4722c5ce189a834b622af7af65",
+  "cpu_release_adapter.py": "8ca5d04b995d972d6600bc4b35fe818b2440626d448488f1b15b359172aae142",
+  "feature_contract.json": "1a40eb40cdbbcca22d898065f30b18a90f7898248d0e7d73012d00870d294698",
+  "fixtures.json": "6d16615f11151c64dfa40848c8dea5fc52a522f941a7b6649ee3f10760131474",
+  "label_mapping.json": "5112764631e5fac1e9ba5657f9ea264bac4c679dfb6317d080915634d27063a3",
+  "LIMITATIONS.md": "cbcf73c3626df1ae3d8a986b5c19753be0daa72535f2bb213a6f9bb9c7e6424d",
+  "model.pt": "6c3bff0a79d6405c625cf0e6d33a34732a780008c410fa7ad1f4ebeccef60803",
+  "model_config.json": "70d019f6c2dcd68dbb811dac7bfbd06c82cb6ae2dfaa5ae92fa8e8d872f0c668",
+  "model_contract.json": "dcb1cb1f09df184592bc4f7b8a470f21d17dc73440d85beff1726719077e65e3",
+  "preprocessor.json": "a5b6191fbcb9b19fc5231d56bdeb1d4a6428cb38b9bae192494dbd53aeea6dad",
+  "provenance.json": "9a80306060e397f130ce14c79f773398f6b9b1bf4f95c3d02dc9a10688eaf523",
+  "README.md": "c2c9820cff62db31782415c607ca2a85231f11ebce0a640fb9e2c7e9901b7625",
+  "requirements-cpu.txt": "471c9151eb97e3be7e862c7f3e4b326d873f452ab48452f145a8a44b65e7e1d8",
+  "src/fraud_ml/data/preprocessing.py": "58b4357f0279c893e3a397d5cbc42b2a7c2fe13233c42e8e4e1d7562660d0472",
+  "src/fraud_ml/features/feature_engineering.py": "0135934ee0d8b9f91050e80cef34bff497a47679225867ab13d0648125e31ca1",
+  "src/fraud_ml/models/mlp.py": "16daa164f227514654682f82e9c7e085fd1133a68341216f826596c81e4b994e",
+  "verify_cpu_release.py": "28e50edc713725ef2ad2f0af159b6021cb9dbaced9603c543d2f50d860217437"
+}

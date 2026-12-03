@@ -1,0 +1,1865 @@
+{
+  "stage": "Stage 5 Phase 5.4",
+  "scenario_id": "emerging_ato_v1",
+  "evaluation_split": "test",
+  "test_split_name": "Test_Jun",
+  "threshold_calibration_split": "val",
+  "seed": 42,
+  "max_fpr": 0.02,
+  "protocol": "Zero out feature group in input space (dim=33 preserved), retrain R8 reference MLP from initial_mlp_v1.pt, calibrate threshold on masked Val_May, evaluate on masked Test_Jun.",
+  "full_model": {
+    "overall_ap": 0.325699,
+    "roc_auc": 0.917756,
+    "emerging_ato_recall": 0.27907,
+    "mean_recipient_emerging_recall": 0.147727,
+    "known_macro_recall": 0.45082,
+    "test_fpr": 0.020577,
+    "val_threshold": 0.652775
+  },
+  "feature_ablation": [
+    {
+      "group": "beneficiary_novelty",
+      "n_features": 1,
+      "columns": [
+        "is_new_beneficiary"
+      ],
+      "overall_ap": 0.242079,
+      "delta_overall_ap": -0.08362,
+      "emerging_ato_recall": 0.27907,
+      "delta_emerging_ato_recall": 0.0,
+      "mean_recipient_emerging_recall": 0.206169,
+      "delta_mean_recipient_emerging_recall": 0.058442,
+      "known_macro_recall": 0.417914,
+      "delta_known_macro_recall": -0.032906,
+      "test_fpr": 0.020173,
+      "val_threshold": 0.405562
+    },
+    {
+      "group": "receiver_fan_in",
+      "n_features": 3,
+      "columns": [
+        "receiver_fan_in_count_1h",
+        "receiver_fan_in_count_24h",
+        "receiver_amount_sum_1h"
+      ],
+      "overall_ap": 0.286336,
+      "delta_overall_ap": -0.039363,
+      "emerging_ato_recall": 0.313953,
+      "delta_emerging_ato_recall": 0.034884,
+      "mean_recipient_emerging_recall": 0.152597,
+      "delta_mean_recipient_emerging_recall": 0.00487,
+      "known_macro_recall": 0.389709,
+      "delta_known_macro_recall": -0.061111,
+      "test_fpr": 0.021434,
+      "val_threshold": 0.6706
+    },
+    {
+      "group": "velocity_burst_windows",
+      "n_features": 6,
+      "columns": [
+        "sender_txn_count_1h",
+        "sender_txn_count_24h",
+        "sender_amount_sum_1h",
+        "sender_amount_sum_24h",
+        "sender_distinct_receivers_1h",
+        "sender_distinct_receivers_24h"
+      ],
+      "overall_ap": 0.293091,
+      "delta_overall_ap": -0.032607,
+      "emerging_ato_recall": 0.209302,
+      "delta_emerging_ato_recall": -0.069767,
+      "mean_recipient_emerging_recall": 0.085227,
+      "delta_mean_recipient_emerging_recall": -0.0625,
+      "known_macro_recall": 0.436543,
+      "delta_known_macro_recall": -0.014277,
+      "test_fpr": 0.020325,
+      "val_threshold": 0.654608
+    },
+    {
+      "group": "sender_history_deviation",
+      "n_features": 5,
+      "columns": [
+        "sender_prior_tx_count",
+        "amount_zscore_vs_sender_history",
+        "amount_ratio_vs_sender_mean",
+        "seconds_since_prev_sender_txn",
+        "log_seconds_since_prev_sender_txn"
+      ],
+      "overall_ap": 0.297175,
+      "delta_overall_ap": -0.028524,
+      "emerging_ato_recall": 0.302326,
+      "delta_emerging_ato_recall": 0.023256,
+      "mean_recipient_emerging_recall": 0.188312,
+      "delta_mean_recipient_emerging_recall": 0.040584,
+      "known_macro_recall": 0.463726,
+      "delta_known_macro_recall": 0.012906,
+      "test_fpr": 0.023401,
+      "val_threshold": 0.5434
+    },
+    {
+      "group": "cyclical_time",
+      "n_features": 4,
+      "columns": [
+        "hour_sin",
+        "hour_cos",
+        "dow_sin",
+        "dow_cos"
+      ],
+      "overall_ap": 0.308181,
+      "delta_overall_ap": -0.017517,
+      "emerging_ato_recall": 0.325581,
+      "delta_emerging_ato_recall": 0.046512,
+      "mean_recipient_emerging_recall": 0.232955,
+      "delta_mean_recipient_emerging_recall": 0.085227,
+      "known_macro_recall": 0.433726,
+      "delta_known_macro_recall": -0.017094,
+      "test_fpr": 0.018156,
+      "val_threshold": 0.62151
+    },
+    {
+      "group": "amount_scale",
+      "n_features": 2,
+      "columns": [
+        "amount",
+        "log_amount"
+      ],
+      "overall_ap": 0.326595,
+      "delta_overall_ap": 0.000896,
+      "emerging_ato_recall": 0.27907,
+      "delta_emerging_ato_recall": 0.0,
+      "mean_recipient_emerging_recall": 0.179383,
+      "delta_mean_recipient_emerging_recall": 0.031656,
+      "known_macro_recall": 0.428598,
+      "delta_known_macro_recall": -0.022222,
+      "test_fpr": 0.018156,
+      "val_threshold": 0.63788
+    },
+    {
+      "group": "rail_and_category",
+      "n_features": 12,
+      "columns": [
+        "tx_type_UPI",
+        "tx_type_NEFT",
+        "tx_type_RTGS",
+        "tx_type_IMPS",
+        "tx_type_credit_card",
+        "tx_type_debit_card",
+        "mcat_p2p_transfer",
+        "mcat_retail_merchant",
+        "mcat_utilities_bills",
+        "mcat_ecommerce",
+        "mcat_travel_dining",
+        "mcat_corporate_settlement"
+      ],
+      "overall_ap": 0.345927,
+      "delta_overall_ap": 0.020229,
+      "emerging_ato_recall": 0.372093,
+      "delta_emerging_ato_recall": 0.093023,
+      "mean_recipient_emerging_recall": 0.260552,
+      "delta_mean_recipient_emerging_recall": 0.112825,
+      "known_macro_recall": 0.531162,
+      "delta_known_macro_recall": 0.080342,
+      "test_fpr": 0.019619,
+      "val_threshold": 0.596629
+    }
+  ],
+  "fedavg_tuned_masking_sensitivity": {
+    "protocol": "Inference-time zero-masking sensitivity on trained fedavg_tuned (R8, seed=42) with threshold calibrated on masked Val_May.",
+    "full_model": {
+      "overall_ap": 0.280314,
+      "emerging_ato_recall": 0.27907,
+      "mean_recipient_emerging_recall": 0.165584,
+      "known_macro_recall": 0.38697,
+      "test_fpr": 0.022493
+    },
+    "groups": [
+      {
+        "group": "velocity_burst_windows",
+        "n_features": 6,
+        "overall_ap": 0.226712,
+        "delta_overall_ap": -0.053602,
+        "emerging_ato_recall": 0.0,
+        "delta_emerging_ato_recall": -0.27907,
+        "mean_recipient_emerging_recall": 0.0,
+        "delta_mean_recipient_emerging_recall": -0.165584,
+        "known_macro_recall": 0.365186,
+        "delta_known_macro_recall": -0.021784,
+        "test_fpr": 0.0174,
+        "val_threshold": 0.640409
+      },
+      {
+        "group": "beneficiary_novelty",
+        "n_features": 1,
+        "overall_ap": 0.236978,
+        "delta_overall_ap": -0.043337,
+        "emerging_ato_recall": 0.290698,
+        "delta_emerging_ato_recall": 0.011628,
+        "mean_recipient_emerging_recall": 0.188312,
+        "delta_mean_recipient_emerging_recall": 0.022727,
+        "known_macro_recall": 0.381589,
+        "delta_known_macro_recall": -0.005381,
+        "test_fpr": 0.020375,
+        "val_threshold": 0.250048
+      },
+      {
+        "group": "receiver_fan_in",
+        "n_features": 3,
+        "overall_ap": 0.255448,
+        "delta_overall_ap": -0.024866,
+        "emerging_ato_recall": 0.325581,
+        "delta_emerging_ato_recall": 0.046512,
+        "mean_recipient_emerging_recall": 0.085227,
+        "delta_mean_recipient_emerging_recall": -0.080357,
+        "known_macro_recall": 0.381589,
+        "delta_known_macro_recall": -0.005381,
+        "test_fpr": 0.02562,
+        "val_threshold": 0.615327
+      },
+      {
+        "group": "sender_history_deviation",
+        "n_features": 5,
+        "overall_ap": 0.260641,
+        "delta_overall_ap": -0.019674,
+        "emerging_ato_recall": 0.046512,
+        "delta_emerging_ato_recall": -0.232558,
+        "mean_recipient_emerging_recall": 0.008929,
+        "delta_mean_recipient_emerging_recall": -0.156656,
+        "known_macro_recall": 0.373391,
+        "delta_known_macro_recall": -0.013579,
+        "test_fpr": 0.023855,
+        "val_threshold": 0.637924
+      },
+      {
+        "group": "rail_and_category",
+        "n_features": 12,
+        "overall_ap": 0.270908,
+        "delta_overall_ap": -0.009407,
+        "emerging_ato_recall": 0.127907,
+        "delta_emerging_ato_recall": -0.151163,
+        "mean_recipient_emerging_recall": 0.089286,
+        "delta_mean_recipient_emerging_recall": -0.076299,
+        "known_macro_recall": 0.392098,
+        "delta_known_macro_recall": 0.005128,
+        "test_fpr": 0.023502,
+        "val_threshold": 0.782566
+      },
+      {
+        "group": "amount_scale",
+        "n_features": 2,
+        "overall_ap": 0.282587,
+        "delta_overall_ap": 0.002273,
+        "emerging_ato_recall": 0.267442,
+        "delta_emerging_ato_recall": -0.011628,
+        "mean_recipient_emerging_recall": 0.165584,
+        "delta_mean_recipient_emerging_recall": 0.0,
+        "known_macro_recall": 0.384153,
+        "delta_known_macro_recall": -0.002817,
+        "test_fpr": 0.02093,
+        "val_threshold": 0.634814
+      },
+      {
+        "group": "cyclical_time",
+        "n_features": 4,
+        "overall_ap": 0.287333,
+        "delta_overall_ap": 0.007018,
+        "emerging_ato_recall": 0.27907,
+        "delta_emerging_ato_recall": 0.0,
+        "mean_recipient_emerging_recall": 0.210227,
+        "delta_mean_recipient_emerging_recall": 0.044643,
+        "known_macro_recall": 0.384406,
+        "delta_known_macro_recall": -0.002564,
+        "test_fpr": 0.022746,
+        "val_threshold": 0.643609
+      }
+    ]
+  },
+  "error_analysis": {
+    "seed": 42,
+    "primary_model": "fedavg_tuned",
+    "fn_by_pattern": {
+      "abnormal_spending": {
+        "total": 78,
+        "fn": 49,
+        "detected": 29,
+        "miss_rate": 0.628205
+      },
+      "rapid_burst": {
+        "total": 71,
+        "fn": 14,
+        "detected": 57,
+        "miss_rate": 0.197183
+      },
+      "possible_account_takeover": {
+        "total": 86,
+        "fn": 67,
+        "detected": 19,
+        "miss_rate": 0.77907
+      },
+      "fan_out": {
+        "total": 15,
+        "fn": 4,
+        "detected": 11,
+        "miss_rate": 0.266667
+      },
+      "fan_in": {
+        "total": 36,
+        "fn": 36,
+        "detected": 0,
+        "miss_rate": 1.0
+      },
+      "possible_mule_network": {
+        "total": 3,
+        "fn": 3,
+        "detected": 0,
+        "miss_rate": 1.0
+      }
+    },
+    "fp_by_hard_negative_flag": {
+      "both_zscore_ge2_and_new_benef": 14,
+      "high_zscore_only": 25,
+      "new_beneficiary_only": 168,
+      "other_genuine": 187
+    },
+    "by_bank": {
+      "Axis": {
+        "n_samples": 1894,
+        "n_positives": 52,
+        "prevalence": 0.027455,
+        "val_threshold": 0.68051,
+        "tp": 18,
+        "fp": 40,
+        "fn": 34,
+        "tn": 1802,
+        "fpr": 0.021716,
+        "precision": 0.310345,
+        "recall": 0.346154,
+        "ap": 0.264923,
+        "emerging_recall": 0.307692,
+        "known_macro_recall": 0.470833
+      },
+      "HDFC": {
+        "n_samples": 6643,
+        "n_positives": 58,
+        "prevalence": 0.008731,
+        "val_threshold": 0.687251,
+        "tp": 28,
+        "fp": 92,
+        "fn": 30,
+        "tn": 6493,
+        "fpr": 0.013971,
+        "precision": 0.233333,
+        "recall": 0.482759,
+        "ap": 0.345899,
+        "emerging_recall": 0.142857,
+        "known_macro_recall": 0.309028
+      },
+      "ICICI": {
+        "n_samples": 4028,
+        "n_positives": 55,
+        "prevalence": 0.013654,
+        "val_threshold": 0.611567,
+        "tp": 24,
+        "fp": 76,
+        "fn": 31,
+        "tn": 3897,
+        "fpr": 0.019129,
+        "precision": 0.24,
+        "recall": 0.436364,
+        "ap": 0.375283,
+        "emerging_recall": 0.090909,
+        "known_macro_recall": 0.3875
+      },
+      "Kotak": {
+        "n_samples": 1232,
+        "n_positives": 67,
+        "prevalence": 0.054383,
+        "val_threshold": 0.686057,
+        "tp": 28,
+        "fp": 35,
+        "fn": 39,
+        "tn": 1130,
+        "fpr": 0.030043,
+        "precision": 0.444444,
+        "recall": 0.41791,
+        "ap": 0.475475,
+        "emerging_recall": 0.214286,
+        "known_macro_recall": 0.378571
+      },
+      "SBI": {
+        "n_samples": 6320,
+        "n_positives": 57,
+        "prevalence": 0.009019,
+        "val_threshold": 0.668684,
+        "tp": 18,
+        "fp": 151,
+        "fn": 39,
+        "tn": 6112,
+        "fpr": 0.02411,
+        "precision": 0.106509,
+        "recall": 0.315789,
+        "ap": 0.152402,
+        "emerging_recall": 0.214286,
+        "known_macro_recall": 0.389163
+      }
+    },
+    "dominant_bank_check": {
+      "all_5_banks_macro": {
+        "n_banks": 5,
+        "macro_ap": 0.322796,
+        "macro_emerging_recall": 0.194006,
+        "macro_known_macro_recall": 0.387019,
+        "macro_recall": 0.399795,
+        "macro_fpr": 0.021794
+      },
+      "excluding_kotak_4_banks_macro": {
+        "n_banks": 4,
+        "macro_ap": 0.284627,
+        "macro_emerging_recall": 0.188936,
+        "macro_known_macro_recall": 0.389131,
+        "macro_recall": 0.395266,
+        "macro_fpr": 0.019731
+      },
+      "recipient_4_banks_macro": {
+        "n_banks": 4,
+        "macro_ap": 0.337265,
+        "macro_emerging_recall": 0.165584,
+        "macro_known_macro_recall": 0.366065,
+        "macro_recall": 0.413206,
+        "macro_fpr": 0.021813
+      },
+      "recipient_excluding_kotak_3_banks_macro": {
+        "n_banks": 3,
+        "macro_ap": 0.291195,
+        "macro_emerging_recall": 0.149351,
+        "macro_known_macro_recall": 0.361897,
+        "macro_recall": 0.411637,
+        "macro_fpr": 0.01907
+      },
+      "transaction_weighted_micro_pooled": {
+        "pooled_ap": 0.280314,
+        "pooled_emerging_recall": 0.27907,
+        "pooled_known_macro_recall": 0.38697,
+        "pooled_recall_at_pooled_thr": 0.425606,
+        "pooled_fpr_at_pooled_thr": 0.022493,
+        "micro_recall_across_bank_thrs": 0.401384,
+        "micro_fpr_across_bank_thrs": 0.019871
+      },
+      "kotak_profile": {
+        "n_samples": 1232,
+        "n_positives": 67,
+        "prevalence": 0.054383,
+        "val_threshold": 0.686057,
+        "tp": 28,
+        "fp": 35,
+        "fn": 39,
+        "tn": 1130,
+        "fpr": 0.030043,
+        "precision": 0.444444,
+        "recall": 0.41791,
+        "ap": 0.475475,
+        "emerging_recall": 0.214286,
+        "known_macro_recall": 0.378571,
+        "share_of_test_rows": 0.061242,
+        "share_of_test_fraud": 0.231834
+      }
+    },
+    "known_vs_emerging_tradeoff": {
+      "fedavg_tuned": {
+        "Axis": {
+          "known_macro_recall_r4": 0.470833,
+          "known_macro_recall_r8": 0.470833,
+          "delta_known_macro_recall": 0.0,
+          "forgetting_detected": false,
+          "emerging_recall_r4": 0.0,
+          "emerging_recall_r8": 0.307692,
+          "delta_emerging_recall": 0.307692,
+          "overall_ap_r4": 0.153208,
+          "overall_ap_r8": 0.264923,
+          "fpr_r4": 0.011944,
+          "fpr_r8": 0.021716,
+          "per_known_pattern": {
+            "abnormal_spending": {
+              "count": 9,
+              "r4_recall": 0.333333,
+              "r8_recall": 0.333333,
+              "delta": 0.0
+            },
+            "rapid_burst": {
+              "count": 5,
+              "r4_recall": 0.8,
+              "r8_recall": 0.8,
+              "delta": 0.0
+            },
+            "fan_out": {
+              "count": 4,
+              "r4_recall": 0.75,
+              "r8_recall": 0.75,
+              "delta": 0.0
+            },
+            "fan_in": {
+              "count": 8,
+              "r4_recall": 0.0,
+              "r8_recall": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "HDFC": {
+          "known_macro_recall_r4": 0.295139,
+          "known_macro_recall_r8": 0.309028,
+          "delta_known_macro_recall": 0.013889,
+          "forgetting_detected": false,
+          "emerging_recall_r4": 0.0,
+          "emerging_recall_r8": 0.142857,
+          "delta_emerging_recall": 0.142857,
+          "overall_ap_r4": 0.351092,
+          "overall_ap_r8": 0.345899,
+          "fpr_r4": 0.005467,
+          "fpr_r8": 0.013971,
+          "per_known_pattern": {
+            "abnormal_spending": {
+              "count": 18,
+              "r4_recall": 0.388889,
+              "r8_recall": 0.444444,
+              "delta": 0.055556
+            },
+            "rapid_burst": {
+              "count": 24,
+              "r4_recall": 0.791667,
+              "r8_recall": 0.791667,
+              "delta": 0.0
+            },
+            "fan_in": {
+              "count": 8,
+              "r4_recall": 0.0,
+              "r8_recall": 0.0,
+              "delta": 0.0
+            },
+            "possible_mule_network": {
+              "count": 1,
+              "r4_recall": 0.0,
+              "r8_recall": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "ICICI": {
+          "known_macro_recall_r4": 0.3875,
+          "known_macro_recall_r8": 0.3875,
+          "delta_known_macro_recall": 0.0,
+          "forgetting_detected": false,
+          "emerging_recall_r4": 0.0,
+          "emerging_recall_r8": 0.090909,
+          "delta_emerging_recall": 0.090909,
+          "overall_ap_r4": 0.301215,
+          "overall_ap_r8": 0.375283,
+          "fpr_r4": 0.012082,
+          "fpr_r8": 0.019129,
+          "per_known_pattern": {
+            "abnormal_spending": {
+              "count": 16,
+              "r4_recall": 0.4375,
+              "r8_recall": 0.4375,
+              "delta": 0.0
+            },
+            "rapid_burst": {
+              "count": 14,
+              "r4_recall": 0.785714,
+              "r8_recall": 0.785714,
+              "delta": 0.0
+            },
+            "fan_out": {
+              "count": 7,
+              "r4_recall": 0.714286,
+              "r8_recall": 0.714286,
+              "delta": 0.0
+            },
+            "fan_in": {
+              "count": 6,
+              "r4_recall": 0.0,
+              "r8_recall": 0.0,
+              "delta": 0.0
+            },
+            "possible_mule_network": {
+              "count": 1,
+              "r4_recall": 0.0,
+              "r8_recall": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "Kotak": {
+          "known_macro_recall_r4": 0.411905,
+          "known_macro_recall_r8": 0.378571,
+          "delta_known_macro_recall": -0.033333,
+          "forgetting_detected": false,
+          "emerging_recall_r4": 0.0,
+          "emerging_recall_r8": 0.214286,
+          "delta_emerging_recall": 0.214286,
+          "overall_ap_r4": 0.375252,
+          "overall_ap_r8": 0.475475,
+          "fpr_r4": 0.028326,
+          "fpr_r8": 0.030043,
+          "per_known_pattern": {
+            "abnormal_spending": {
+              "count": 6,
+              "r4_recall": 0.5,
+              "r8_recall": 0.333333,
+              "delta": -0.166667
+            },
+            "rapid_burst": {
+              "count": 21,
+              "r4_recall": 0.809524,
+              "r8_recall": 0.809524,
+              "delta": 0.0
+            },
+            "fan_out": {
+              "count": 4,
+              "r4_recall": 0.75,
+              "r8_recall": 0.75,
+              "delta": 0.0
+            },
+            "fan_in": {
+              "count": 7,
+              "r4_recall": 0.0,
+              "r8_recall": 0.0,
+              "delta": 0.0
+            },
+            "possible_mule_network": {
+              "count": 1,
+              "r4_recall": 0.0,
+              "r8_recall": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "SBI": {
+          "known_macro_recall_r4": 0.389163,
+          "known_macro_recall_r8": 0.389163,
+          "delta_known_macro_recall": 0.0,
+          "forgetting_detected": false,
+          "emerging_recall_r4": 0.071429,
+          "emerging_recall_r8": 0.214286,
+          "delta_emerging_recall": 0.142857,
+          "overall_ap_r4": 0.065657,
+          "overall_ap_r8": 0.152402,
+          "fpr_r4": 0.02395,
+          "fpr_r8": 0.02411,
+          "per_known_pattern": {
+            "abnormal_spending": {
+              "count": 29,
+              "r4_recall": 0.310345,
+              "r8_recall": 0.310345,
+              "delta": 0.0
+            },
+            "rapid_burst": {
+              "count": 7,
+              "r4_recall": 0.857143,
+              "r8_recall": 0.857143,
+              "delta": 0.0
+            },
+            "fan_in": {
+              "count": 7,
+              "r4_recall": 0.0,
+              "r8_recall": 0.0,
+              "delta": 0.0
+            }
+          }
+        }
+      },
+      "fedavg_baseline": {
+        "Axis": {
+          "known_macro_recall_r4": 0.470833,
+          "known_macro_recall_r8": 0.470833,
+          "delta_known_macro_recall": 0.0,
+          "forgetting_detected": false,
+          "emerging_recall_r4": 0.0,
+          "emerging_recall_r8": 0.0,
+          "delta_emerging_recall": 0.0,
+          "overall_ap_r4": 0.154911,
+          "overall_ap_r8": 0.213157,
+          "fpr_r4": 0.011944,
+          "fpr_r8": 0.021173,
+          "per_known_pattern": {
+            "abnormal_spending": {
+              "count": 9,
+              "r4_recall": 0.333333,
+              "r8_recall": 0.333333,
+              "delta": 0.0
+            },
+            "rapid_burst": {
+              "count": 5,
+              "r4_recall": 0.8,
+              "r8_recall": 0.8,
+              "delta": 0.0
+            },
+            "fan_out": {
+              "count": 4,
+              "r4_recall": 0.75,
+              "r8_recall": 0.75,
+              "delta": 0.0
+            },
+            "fan_in": {
+              "count": 8,
+              "r4_recall": 0.0,
+              "r8_recall": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "HDFC": {
+          "known_macro_recall_r4": 0.295139,
+          "known_macro_recall_r8": 0.211806,
+          "delta_known_macro_recall": -0.083333,
+          "forgetting_detected": true,
+          "emerging_recall_r4": 0.0,
+          "emerging_recall_r8": 0.0,
+          "delta_emerging_recall": 0.0,
+          "overall_ap_r4": 0.314753,
+          "overall_ap_r8": 0.363,
+          "fpr_r4": 0.005771,
+          "fpr_r8": 0.001974,
+          "per_known_pattern": {
+            "abnormal_spending": {
+              "count": 18,
+              "r4_recall": 0.388889,
+              "r8_recall": 0.222222,
+              "delta": -0.166667
+            },
+            "rapid_burst": {
+              "count": 24,
+              "r4_recall": 0.791667,
+              "r8_recall": 0.625,
+              "delta": -0.166667
+            },
+            "fan_in": {
+              "count": 8,
+              "r4_recall": 0.0,
+              "r8_recall": 0.0,
+              "delta": 0.0
+            },
+            "possible_mule_network": {
+              "count": 1,
+              "r4_recall": 0.0,
+              "r8_recall": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "ICICI": {
+          "known_macro_recall_r4": 0.3875,
+          "known_macro_recall_r8": 0.3875,
+          "delta_known_macro_recall": 0.0,
+          "forgetting_detected": false,
+          "emerging_recall_r4": 0.0,
+          "emerging_recall_r8": 0.090909,
+          "delta_emerging_recall": 0.090909,
+          "overall_ap_r4": 0.287523,
+          "overall_ap_r8": 0.386533,
+          "fpr_r4": 0.012837,
+          "fpr_r8": 0.013088,
+          "per_known_pattern": {
+            "abnormal_spending": {
+              "count": 16,
+              "r4_recall": 0.4375,
+              "r8_recall": 0.4375,
+              "delta": 0.0
+            },
+            "rapid_burst": {
+              "count": 14,
+              "r4_recall": 0.785714,
+              "r8_recall": 0.785714,
+              "delta": 0.0
+            },
+            "fan_out": {
+              "count": 7,
+              "r4_recall": 0.714286,
+              "r8_recall": 0.714286,
+              "delta": 0.0
+            },
+            "fan_in": {
+              "count": 6,
+              "r4_recall": 0.0,
+              "r8_recall": 0.0,
+              "delta": 0.0
+            },
+            "possible_mule_network": {
+              "count": 1,
+              "r4_recall": 0.0,
+              "r8_recall": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "Kotak": {
+          "known_macro_recall_r4": 0.411905,
+          "known_macro_recall_r8": 0.411905,
+          "delta_known_macro_recall": 0.0,
+          "forgetting_detected": false,
+          "emerging_recall_r4": 0.0,
+          "emerging_recall_r8": 0.0,
+          "delta_emerging_recall": 0.0,
+          "overall_ap_r4": 0.356344,
+          "overall_ap_r8": 0.422995,
+          "fpr_r4": 0.033476,
+          "fpr_r8": 0.028326,
+          "per_known_pattern": {
+            "abnormal_spending": {
+              "count": 6,
+              "r4_recall": 0.5,
+              "r8_recall": 0.5,
+              "delta": 0.0
+            },
+            "rapid_burst": {
+              "count": 21,
+              "r4_recall": 0.809524,
+              "r8_recall": 0.809524,
+              "delta": 0.0
+            },
+            "fan_out": {
+              "count": 4,
+              "r4_recall": 0.75,
+              "r8_recall": 0.75,
+              "delta": 0.0
+            },
+            "fan_in": {
+              "count": 7,
+              "r4_recall": 0.0,
+              "r8_recall": 0.0,
+              "delta": 0.0
+            },
+            "possible_mule_network": {
+              "count": 1,
+              "r4_recall": 0.0,
+              "r8_recall": 0.0,
+              "delta": 0.0
+            }
+          }
+        },
+        "SBI": {
+          "known_macro_recall_r4": 0.389163,
+          "known_macro_recall_r8": 0.389163,
+          "delta_known_macro_recall": 0.0,
+          "forgetting_detected": false,
+          "emerging_recall_r4": 0.071429,
+          "emerging_recall_r8": 0.0,
+          "delta_emerging_recall": -0.071429,
+          "overall_ap_r4": 0.069503,
+          "overall_ap_r8": 0.123412,
+          "fpr_r4": 0.022513,
+          "fpr_r8": 0.018521,
+          "per_known_pattern": {
+            "abnormal_spending": {
+              "count": 29,
+              "r4_recall": 0.310345,
+              "r8_recall": 0.310345,
+              "delta": 0.0
+            },
+            "rapid_burst": {
+              "count": 7,
+              "r4_recall": 0.857143,
+              "r8_recall": 0.857143,
+              "delta": 0.0
+            },
+            "fan_in": {
+              "count": 7,
+              "r4_recall": 0.0,
+              "r8_recall": 0.0,
+              "delta": 0.0
+            }
+          }
+        }
+      }
+    },
+    "models": {
+      "fedavg_tuned": {
+        "model_key": "fedavg_tuned",
+        "operating_point": "Per-bank frozen Val_May max_fpr=0.02 thresholds",
+        "total_tp": 116,
+        "total_fp": 394,
+        "total_fn": 173,
+        "total_tn": 19434,
+        "fn_by_pattern": {
+          "abnormal_spending": {
+            "total": 78,
+            "fn": 49,
+            "detected": 29,
+            "miss_rate": 0.628205
+          },
+          "rapid_burst": {
+            "total": 71,
+            "fn": 14,
+            "detected": 57,
+            "miss_rate": 0.197183
+          },
+          "possible_account_takeover": {
+            "total": 86,
+            "fn": 67,
+            "detected": 19,
+            "miss_rate": 0.77907
+          },
+          "fan_out": {
+            "total": 15,
+            "fn": 4,
+            "detected": 11,
+            "miss_rate": 0.266667
+          },
+          "fan_in": {
+            "total": 36,
+            "fn": 36,
+            "detected": 0,
+            "miss_rate": 1.0
+          },
+          "possible_mule_network": {
+            "total": 3,
+            "fn": 3,
+            "detected": 0,
+            "miss_rate": 1.0
+          }
+        },
+        "fp_by_hard_negative_flag": {
+          "both_zscore_ge2_and_new_benef": 14,
+          "high_zscore_only": 25,
+          "new_beneficiary_only": 168,
+          "other_genuine": 187
+        },
+        "by_bank": {
+          "Axis": {
+            "n_samples": 1894,
+            "n_positives": 52,
+            "prevalence": 0.027455,
+            "val_threshold": 0.68051,
+            "tp": 18,
+            "fp": 40,
+            "fn": 34,
+            "tn": 1802,
+            "fpr": 0.021716,
+            "precision": 0.310345,
+            "recall": 0.346154,
+            "ap": 0.264923,
+            "emerging_recall": 0.307692,
+            "known_macro_recall": 0.470833
+          },
+          "HDFC": {
+            "n_samples": 6643,
+            "n_positives": 58,
+            "prevalence": 0.008731,
+            "val_threshold": 0.687251,
+            "tp": 28,
+            "fp": 92,
+            "fn": 30,
+            "tn": 6493,
+            "fpr": 0.013971,
+            "precision": 0.233333,
+            "recall": 0.482759,
+            "ap": 0.345899,
+            "emerging_recall": 0.142857,
+            "known_macro_recall": 0.309028
+          },
+          "ICICI": {
+            "n_samples": 4028,
+            "n_positives": 55,
+            "prevalence": 0.013654,
+            "val_threshold": 0.611567,
+            "tp": 24,
+            "fp": 76,
+            "fn": 31,
+            "tn": 3897,
+            "fpr": 0.019129,
+            "precision": 0.24,
+            "recall": 0.436364,
+            "ap": 0.375283,
+            "emerging_recall": 0.090909,
+            "known_macro_recall": 0.3875
+          },
+          "Kotak": {
+            "n_samples": 1232,
+            "n_positives": 67,
+            "prevalence": 0.054383,
+            "val_threshold": 0.686057,
+            "tp": 28,
+            "fp": 35,
+            "fn": 39,
+            "tn": 1130,
+            "fpr": 0.030043,
+            "precision": 0.444444,
+            "recall": 0.41791,
+            "ap": 0.475475,
+            "emerging_recall": 0.214286,
+            "known_macro_recall": 0.378571
+          },
+          "SBI": {
+            "n_samples": 6320,
+            "n_positives": 57,
+            "prevalence": 0.009019,
+            "val_threshold": 0.668684,
+            "tp": 18,
+            "fp": 151,
+            "fn": 39,
+            "tn": 6112,
+            "fpr": 0.02411,
+            "precision": 0.106509,
+            "recall": 0.315789,
+            "ap": 0.152402,
+            "emerging_recall": 0.214286,
+            "known_macro_recall": 0.389163
+          }
+        },
+        "dominant_bank_check": {
+          "all_5_banks_macro": {
+            "n_banks": 5,
+            "macro_ap": 0.322796,
+            "macro_emerging_recall": 0.194006,
+            "macro_known_macro_recall": 0.387019,
+            "macro_recall": 0.399795,
+            "macro_fpr": 0.021794
+          },
+          "excluding_kotak_4_banks_macro": {
+            "n_banks": 4,
+            "macro_ap": 0.284627,
+            "macro_emerging_recall": 0.188936,
+            "macro_known_macro_recall": 0.389131,
+            "macro_recall": 0.395266,
+            "macro_fpr": 0.019731
+          },
+          "recipient_4_banks_macro": {
+            "n_banks": 4,
+            "macro_ap": 0.337265,
+            "macro_emerging_recall": 0.165584,
+            "macro_known_macro_recall": 0.366065,
+            "macro_recall": 0.413206,
+            "macro_fpr": 0.021813
+          },
+          "recipient_excluding_kotak_3_banks_macro": {
+            "n_banks": 3,
+            "macro_ap": 0.291195,
+            "macro_emerging_recall": 0.149351,
+            "macro_known_macro_recall": 0.361897,
+            "macro_recall": 0.411637,
+            "macro_fpr": 0.01907
+          },
+          "transaction_weighted_micro_pooled": {
+            "pooled_ap": 0.280314,
+            "pooled_emerging_recall": 0.27907,
+            "pooled_known_macro_recall": 0.38697,
+            "pooled_recall_at_pooled_thr": 0.425606,
+            "pooled_fpr_at_pooled_thr": 0.022493,
+            "micro_recall_across_bank_thrs": 0.401384,
+            "micro_fpr_across_bank_thrs": 0.019871
+          },
+          "kotak_profile": {
+            "n_samples": 1232,
+            "n_positives": 67,
+            "prevalence": 0.054383,
+            "val_threshold": 0.686057,
+            "tp": 28,
+            "fp": 35,
+            "fn": 39,
+            "tn": 1130,
+            "fpr": 0.030043,
+            "precision": 0.444444,
+            "recall": 0.41791,
+            "ap": 0.475475,
+            "emerging_recall": 0.214286,
+            "known_macro_recall": 0.378571,
+            "share_of_test_rows": 0.061242,
+            "share_of_test_fraud": 0.231834
+          }
+        },
+        "pooled_threshold_breakdown": {
+          "val_threshold": 0.634094,
+          "total_tp": 123,
+          "total_fp": 446,
+          "total_fn": 166,
+          "total_tn": 19382,
+          "fpr": 0.022493,
+          "fn_by_pattern": {
+            "abnormal_spending": {
+              "total": 78,
+              "fn": 48,
+              "detected": 30,
+              "miss_rate": 0.615385
+            },
+            "rapid_burst": {
+              "total": 71,
+              "fn": 13,
+              "detected": 58,
+              "miss_rate": 0.183099
+            },
+            "possible_account_takeover": {
+              "total": 86,
+              "fn": 62,
+              "detected": 24,
+              "miss_rate": 0.72093
+            },
+            "fan_out": {
+              "total": 15,
+              "fn": 4,
+              "detected": 11,
+              "miss_rate": 0.266667
+            },
+            "fan_in": {
+              "total": 36,
+              "fn": 36,
+              "detected": 0,
+              "miss_rate": 1.0
+            },
+            "possible_mule_network": {
+              "total": 3,
+              "fn": 3,
+              "detected": 0,
+              "miss_rate": 1.0
+            }
+          },
+          "fp_by_hard_negative_flag": {
+            "both_zscore_ge2_and_new_benef": 13,
+            "high_zscore_only": 25,
+            "new_beneficiary_only": 211,
+            "other_genuine": 197
+          }
+        }
+      },
+      "fedavg_baseline": {
+        "model_key": "fedavg_baseline",
+        "operating_point": "Per-bank frozen Val_May max_fpr=0.02 thresholds",
+        "total_tp": 91,
+        "total_fp": 253,
+        "total_fn": 198,
+        "total_tn": 19575,
+        "fn_by_pattern": {
+          "abnormal_spending": {
+            "total": 78,
+            "fn": 52,
+            "detected": 26,
+            "miss_rate": 0.666667
+          },
+          "rapid_burst": {
+            "total": 71,
+            "fn": 18,
+            "detected": 53,
+            "miss_rate": 0.253521
+          },
+          "possible_account_takeover": {
+            "total": 86,
+            "fn": 85,
+            "detected": 1,
+            "miss_rate": 0.988372
+          },
+          "fan_out": {
+            "total": 15,
+            "fn": 4,
+            "detected": 11,
+            "miss_rate": 0.266667
+          },
+          "fan_in": {
+            "total": 36,
+            "fn": 36,
+            "detected": 0,
+            "miss_rate": 1.0
+          },
+          "possible_mule_network": {
+            "total": 3,
+            "fn": 3,
+            "detected": 0,
+            "miss_rate": 1.0
+          }
+        },
+        "fp_by_hard_negative_flag": {
+          "both_zscore_ge2_and_new_benef": 19,
+          "high_zscore_only": 13,
+          "new_beneficiary_only": 140,
+          "other_genuine": 81
+        },
+        "by_bank": {
+          "Axis": {
+            "n_samples": 1894,
+            "n_positives": 52,
+            "prevalence": 0.027455,
+            "val_threshold": 0.458693,
+            "tp": 10,
+            "fp": 39,
+            "fn": 42,
+            "tn": 1803,
+            "fpr": 0.021173,
+            "precision": 0.204082,
+            "recall": 0.192308,
+            "ap": 0.213157,
+            "emerging_recall": 0.0,
+            "known_macro_recall": 0.470833
+          },
+          "HDFC": {
+            "n_samples": 6643,
+            "n_positives": 58,
+            "prevalence": 0.008731,
+            "val_threshold": 0.955575,
+            "tp": 19,
+            "fp": 13,
+            "fn": 39,
+            "tn": 6572,
+            "fpr": 0.001974,
+            "precision": 0.59375,
+            "recall": 0.327586,
+            "ap": 0.363,
+            "emerging_recall": 0.0,
+            "known_macro_recall": 0.211806
+          },
+          "ICICI": {
+            "n_samples": 4028,
+            "n_positives": 55,
+            "prevalence": 0.013654,
+            "val_threshold": 0.47872,
+            "tp": 24,
+            "fp": 52,
+            "fn": 31,
+            "tn": 3921,
+            "fpr": 0.013088,
+            "precision": 0.315789,
+            "recall": 0.436364,
+            "ap": 0.386533,
+            "emerging_recall": 0.090909,
+            "known_macro_recall": 0.3875
+          },
+          "Kotak": {
+            "n_samples": 1232,
+            "n_positives": 67,
+            "prevalence": 0.054383,
+            "val_threshold": 0.456613,
+            "tp": 23,
+            "fp": 33,
+            "fn": 44,
+            "tn": 1132,
+            "fpr": 0.028326,
+            "precision": 0.410714,
+            "recall": 0.343284,
+            "ap": 0.422995,
+            "emerging_recall": 0.0,
+            "known_macro_recall": 0.411905
+          },
+          "SBI": {
+            "n_samples": 6320,
+            "n_positives": 57,
+            "prevalence": 0.009019,
+            "val_threshold": 0.512063,
+            "tp": 15,
+            "fp": 116,
+            "fn": 42,
+            "tn": 6147,
+            "fpr": 0.018521,
+            "precision": 0.114504,
+            "recall": 0.263158,
+            "ap": 0.123412,
+            "emerging_recall": 0.0,
+            "known_macro_recall": 0.389163
+          }
+        },
+        "dominant_bank_check": {
+          "all_5_banks_macro": {
+            "n_banks": 5,
+            "macro_ap": 0.301819,
+            "macro_emerging_recall": 0.018182,
+            "macro_known_macro_recall": 0.374241,
+            "macro_recall": 0.31254,
+            "macro_fpr": 0.016616
+          },
+          "excluding_kotak_4_banks_macro": {
+            "n_banks": 4,
+            "macro_ap": 0.271526,
+            "macro_emerging_recall": 0.022727,
+            "macro_known_macro_recall": 0.364825,
+            "macro_recall": 0.304854,
+            "macro_fpr": 0.013689
+          },
+          "recipient_4_banks_macro": {
+            "n_banks": 4,
+            "macro_ap": 0.323985,
+            "macro_emerging_recall": 0.022727,
+            "macro_known_macro_recall": 0.350094,
+            "macro_recall": 0.342598,
+            "macro_fpr": 0.015477
+          },
+          "recipient_excluding_kotak_3_banks_macro": {
+            "n_banks": 3,
+            "macro_ap": 0.290982,
+            "macro_emerging_recall": 0.030303,
+            "macro_known_macro_recall": 0.32949,
+            "macro_recall": 0.342369,
+            "macro_fpr": 0.011194
+          },
+          "transaction_weighted_micro_pooled": {
+            "pooled_ap": 0.251676,
+            "pooled_emerging_recall": 0.011628,
+            "pooled_known_macro_recall": 0.405948,
+            "pooled_recall_at_pooled_thr": 0.359862,
+            "pooled_fpr_at_pooled_thr": 0.019972,
+            "micro_recall_across_bank_thrs": 0.314879,
+            "micro_fpr_across_bank_thrs": 0.01276
+          },
+          "kotak_profile": {
+            "n_samples": 1232,
+            "n_positives": 67,
+            "prevalence": 0.054383,
+            "val_threshold": 0.456613,
+            "tp": 23,
+            "fp": 33,
+            "fn": 44,
+            "tn": 1132,
+            "fpr": 0.028326,
+            "precision": 0.410714,
+            "recall": 0.343284,
+            "ap": 0.422995,
+            "emerging_recall": 0.0,
+            "known_macro_recall": 0.411905,
+            "share_of_test_rows": 0.061242,
+            "share_of_test_fraud": 0.231834
+          }
+        },
+        "pooled_threshold_breakdown": {
+          "val_threshold": 0.458693,
+          "total_tp": 104,
+          "total_fp": 396,
+          "total_fn": 185,
+          "total_tn": 19432,
+          "fpr": 0.019972,
+          "fn_by_pattern": {
+            "abnormal_spending": {
+              "total": 78,
+              "fn": 46,
+              "detected": 32,
+              "miss_rate": 0.589744
+            },
+            "rapid_burst": {
+              "total": 71,
+              "fn": 14,
+              "detected": 57,
+              "miss_rate": 0.197183
+            },
+            "possible_account_takeover": {
+              "total": 86,
+              "fn": 85,
+              "detected": 1,
+              "miss_rate": 0.988372
+            },
+            "fan_out": {
+              "total": 15,
+              "fn": 4,
+              "detected": 11,
+              "miss_rate": 0.266667
+            },
+            "fan_in": {
+              "total": 36,
+              "fn": 33,
+              "detected": 3,
+              "miss_rate": 0.916667
+            },
+            "possible_mule_network": {
+              "total": 3,
+              "fn": 3,
+              "detected": 0,
+              "miss_rate": 1.0
+            }
+          },
+          "fp_by_hard_negative_flag": {
+            "both_zscore_ge2_and_new_benef": 34,
+            "high_zscore_only": 15,
+            "new_beneficiary_only": 245,
+            "other_genuine": 102
+          }
+        }
+      },
+      "xgboost_centralized": {
+        "model_key": "xgboost_centralized",
+        "operating_point": "Per-bank frozen Val_May max_fpr=0.02 thresholds",
+        "total_tp": 157,
+        "total_fp": 224,
+        "total_fn": 132,
+        "total_tn": 19604,
+        "fn_by_pattern": {
+          "abnormal_spending": {
+            "total": 78,
+            "fn": 47,
+            "detected": 31,
+            "miss_rate": 0.602564
+          },
+          "rapid_burst": {
+            "total": 71,
+            "fn": 13,
+            "detected": 58,
+            "miss_rate": 0.183099
+          },
+          "possible_account_takeover": {
+            "total": 86,
+            "fn": 57,
+            "detected": 29,
+            "miss_rate": 0.662791
+          },
+          "fan_out": {
+            "total": 15,
+            "fn": 4,
+            "detected": 11,
+            "miss_rate": 0.266667
+          },
+          "fan_in": {
+            "total": 36,
+            "fn": 8,
+            "detected": 28,
+            "miss_rate": 0.222222
+          },
+          "possible_mule_network": {
+            "total": 3,
+            "fn": 3,
+            "detected": 0,
+            "miss_rate": 1.0
+          }
+        },
+        "fp_by_hard_negative_flag": {
+          "both_zscore_ge2_and_new_benef": 29,
+          "high_zscore_only": 2,
+          "new_beneficiary_only": 179,
+          "other_genuine": 14
+        },
+        "by_bank": {
+          "Axis": {
+            "n_samples": 1894,
+            "n_positives": 52,
+            "prevalence": 0.027455,
+            "val_threshold": 0.694711,
+            "tp": 29,
+            "fp": 43,
+            "fn": 23,
+            "tn": 1799,
+            "fpr": 0.023344,
+            "precision": 0.402778,
+            "recall": 0.557692,
+            "ap": 0.515261,
+            "emerging_recall": 0.461538,
+            "known_macro_recall": 0.689583
+          },
+          "HDFC": {
+            "n_samples": 6643,
+            "n_positives": 58,
+            "prevalence": 0.008731,
+            "val_threshold": 0.904429,
+            "tp": 31,
+            "fp": 23,
+            "fn": 27,
+            "tn": 6562,
+            "fpr": 0.003493,
+            "precision": 0.574074,
+            "recall": 0.534483,
+            "ap": 0.504265,
+            "emerging_recall": 0.0,
+            "known_macro_recall": 0.434028
+          },
+          "ICICI": {
+            "n_samples": 4028,
+            "n_positives": 55,
+            "prevalence": 0.013654,
+            "val_threshold": 0.692818,
+            "tp": 34,
+            "fp": 45,
+            "fn": 21,
+            "tn": 3928,
+            "fpr": 0.011326,
+            "precision": 0.43038,
+            "recall": 0.618182,
+            "ap": 0.56156,
+            "emerging_recall": 0.363636,
+            "known_macro_recall": 0.580952
+          },
+          "Kotak": {
+            "n_samples": 1232,
+            "n_positives": 67,
+            "prevalence": 0.054383,
+            "val_threshold": 0.841561,
+            "tp": 37,
+            "fp": 6,
+            "fn": 30,
+            "tn": 1159,
+            "fpr": 0.00515,
+            "precision": 0.860465,
+            "recall": 0.552239,
+            "ap": 0.680484,
+            "emerging_recall": 0.285714,
+            "known_macro_recall": 0.578571
+          },
+          "SBI": {
+            "n_samples": 6320,
+            "n_positives": 57,
+            "prevalence": 0.009019,
+            "val_threshold": 0.647618,
+            "tp": 26,
+            "fp": 107,
+            "fn": 31,
+            "tn": 6156,
+            "fpr": 0.017084,
+            "precision": 0.195489,
+            "recall": 0.45614,
+            "ap": 0.2363,
+            "emerging_recall": 0.357143,
+            "known_macro_recall": 0.638752
+          }
+        },
+        "dominant_bank_check": {
+          "all_5_banks_macro": {
+            "n_banks": 5,
+            "macro_ap": 0.499574,
+            "macro_emerging_recall": 0.293606,
+            "macro_known_macro_recall": 0.584377,
+            "macro_recall": 0.543747,
+            "macro_fpr": 0.012079
+          },
+          "excluding_kotak_4_banks_macro": {
+            "n_banks": 4,
+            "macro_ap": 0.454346,
+            "macro_emerging_recall": 0.295579,
+            "macro_known_macro_recall": 0.585829,
+            "macro_recall": 0.541624,
+            "macro_fpr": 0.013812
+          },
+          "recipient_4_banks_macro": {
+            "n_banks": 4,
+            "macro_ap": 0.495652,
+            "macro_emerging_recall": 0.251623,
+            "macro_known_macro_recall": 0.558076,
+            "macro_recall": 0.540261,
+            "macro_fpr": 0.009263
+          },
+          "recipient_excluding_kotak_3_banks_macro": {
+            "n_banks": 3,
+            "macro_ap": 0.434042,
+            "macro_emerging_recall": 0.24026,
+            "macro_known_macro_recall": 0.551244,
+            "macro_recall": 0.536268,
+            "macro_fpr": 0.010634
+          },
+          "transaction_weighted_micro_pooled": {
+            "pooled_ap": 0.464832,
+            "pooled_emerging_recall": 0.44186,
+            "pooled_known_macro_recall": 0.553209,
+            "pooled_recall_at_pooled_thr": 0.581315,
+            "pooled_fpr_at_pooled_thr": 0.018106,
+            "micro_recall_across_bank_thrs": 0.543253,
+            "micro_fpr_across_bank_thrs": 0.011297
+          },
+          "kotak_profile": {
+            "n_samples": 1232,
+            "n_positives": 67,
+            "prevalence": 0.054383,
+            "val_threshold": 0.841561,
+            "tp": 37,
+            "fp": 6,
+            "fn": 30,
+            "tn": 1159,
+            "fpr": 0.00515,
+            "precision": 0.860465,
+            "recall": 0.552239,
+            "ap": 0.680484,
+            "emerging_recall": 0.285714,
+            "known_macro_recall": 0.578571,
+            "share_of_test_rows": 0.061242,
+            "share_of_test_fraud": 0.231834
+          }
+        },
+        "pooled_threshold_breakdown": {
+          "val_threshold": 0.66867,
+          "total_tp": 168,
+          "total_fp": 359,
+          "total_fn": 121,
+          "total_tn": 19469,
+          "fpr": 0.018106,
+          "fn_by_pattern": {
+            "abnormal_spending": {
+              "total": 78,
+              "fn": 46,
+              "detected": 32,
+              "miss_rate": 0.589744
+            },
+            "rapid_burst": {
+              "total": 71,
+              "fn": 13,
+              "detected": 58,
+              "miss_rate": 0.183099
+            },
+            "possible_account_takeover": {
+              "total": 86,
+              "fn": 48,
+              "detected": 38,
+              "miss_rate": 0.55814
+            },
+            "fan_out": {
+              "total": 15,
+              "fn": 4,
+              "detected": 11,
+              "miss_rate": 0.266667
+            },
+            "fan_in": {
+              "total": 36,
+              "fn": 7,
+              "detected": 29,
+              "miss_rate": 0.194444
+            },
+            "possible_mule_network": {
+              "total": 3,
+              "fn": 3,
+              "detected": 0,
+              "miss_rate": 1.0
+            }
+          },
+          "fp_by_hard_negative_flag": {
+            "both_zscore_ge2_and_new_benef": 49,
+            "high_zscore_only": 2,
+            "new_beneficiary_only": 292,
+            "other_genuine": 16
+          }
+        }
+      },
+      "centralized_source_confirmed_ref": {
+        "model_key": "centralized_source_confirmed_ref",
+        "operating_point": "Per-bank frozen Val_May max_fpr=0.02 thresholds",
+        "total_tp": 130,
+        "total_fp": 278,
+        "total_fn": 159,
+        "total_tn": 19550,
+        "fn_by_pattern": {
+          "abnormal_spending": {
+            "total": 78,
+            "fn": 49,
+            "detected": 29,
+            "miss_rate": 0.628205
+          },
+          "rapid_burst": {
+            "total": 71,
+            "fn": 14,
+            "detected": 57,
+            "miss_rate": 0.197183
+          },
+          "possible_account_takeover": {
+            "total": 86,
+            "fn": 63,
+            "detected": 23,
+            "miss_rate": 0.732558
+          },
+          "fan_out": {
+            "total": 15,
+            "fn": 4,
+            "detected": 11,
+            "miss_rate": 0.266667
+          },
+          "fan_in": {
+            "total": 36,
+            "fn": 26,
+            "detected": 10,
+            "miss_rate": 0.722222
+          },
+          "possible_mule_network": {
+            "total": 3,
+            "fn": 3,
+            "detected": 0,
+            "miss_rate": 1.0
+          }
+        },
+        "fp_by_hard_negative_flag": {
+          "both_zscore_ge2_and_new_benef": 25,
+          "high_zscore_only": 10,
+          "new_beneficiary_only": 190,
+          "other_genuine": 53
+        },
+        "by_bank": {
+          "Axis": {
+            "n_samples": 1894,
+            "n_positives": 52,
+            "prevalence": 0.027455,
+            "val_threshold": 0.700842,
+            "tp": 26,
+            "fp": 41,
+            "fn": 26,
+            "tn": 1801,
+            "fpr": 0.022258,
+            "precision": 0.38806,
+            "recall": 0.5,
+            "ap": 0.391989,
+            "emerging_recall": 0.461538,
+            "known_macro_recall": 0.595833
+          },
+          "HDFC": {
+            "n_samples": 6643,
+            "n_positives": 58,
+            "prevalence": 0.008731,
+            "val_threshold": 0.697002,
+            "tp": 29,
+            "fp": 68,
+            "fn": 29,
+            "tn": 6517,
+            "fpr": 0.010326,
+            "precision": 0.298969,
+            "recall": 0.5,
+            "ap": 0.440215,
+            "emerging_recall": 0.142857,
+            "known_macro_recall": 0.357639
+          },
+          "ICICI": {
+            "n_samples": 4028,
+            "n_positives": 55,
+            "prevalence": 0.013654,
+            "val_threshold": 0.804274,
+            "tp": 25,
+            "fp": 23,
+            "fn": 30,
+            "tn": 3950,
+            "fpr": 0.005789,
+            "precision": 0.520833,
+            "recall": 0.454545,
+            "ap": 0.467415,
+            "emerging_recall": 0.090909,
+            "known_macro_recall": 0.420833
+          },
+          "Kotak": {
+            "n_samples": 1232,
+            "n_positives": 67,
+            "prevalence": 0.054383,
+            "val_threshold": 0.716042,
+            "tp": 32,
+            "fp": 18,
+            "fn": 35,
+            "tn": 1147,
+            "fpr": 0.015451,
+            "precision": 0.64,
+            "recall": 0.477612,
+            "ap": 0.584402,
+            "emerging_recall": 0.285714,
+            "known_macro_recall": 0.435714
+          },
+          "SBI": {
+            "n_samples": 6320,
+            "n_positives": 57,
+            "prevalence": 0.009019,
+            "val_threshold": 0.643593,
+            "tp": 18,
+            "fp": 128,
+            "fn": 39,
+            "tn": 6135,
+            "fpr": 0.020437,
+            "precision": 0.123288,
+            "recall": 0.315789,
+            "ap": 0.109285,
+            "emerging_recall": 0.071429,
+            "known_macro_recall": 0.448276
+          }
+        },
+        "dominant_bank_check": {
+          "all_5_banks_macro": {
+            "n_banks": 5,
+            "macro_ap": 0.398661,
+            "macro_emerging_recall": 0.210489,
+            "macro_known_macro_recall": 0.451659,
+            "macro_recall": 0.449589,
+            "macro_fpr": 0.014852
+          },
+          "excluding_kotak_4_banks_macro": {
+            "n_banks": 4,
+            "macro_ap": 0.352226,
+            "macro_emerging_recall": 0.191683,
+            "macro_known_macro_recall": 0.455645,
+            "macro_recall": 0.442584,
+            "macro_fpr": 0.014703
+          },
+          "recipient_4_banks_macro": {
+            "n_banks": 4,
+            "macro_ap": 0.400329,
+            "macro_emerging_recall": 0.147727,
+            "macro_known_macro_recall": 0.415616,
+            "macro_recall": 0.436986,
+            "macro_fpr": 0.013001
+          },
+          "recipient_excluding_kotak_3_banks_macro": {
+            "n_banks": 3,
+            "macro_ap": 0.338972,
+            "macro_emerging_recall": 0.101732,
+            "macro_known_macro_recall": 0.408916,
+            "macro_recall": 0.423445,
+            "macro_fpr": 0.012184
+          },
+          "transaction_weighted_micro_pooled": {
+            "pooled_ap": 0.325699,
+            "pooled_emerging_recall": 0.27907,
+            "pooled_known_macro_recall": 0.45082,
+            "pooled_recall_at_pooled_thr": 0.463668,
+            "pooled_fpr_at_pooled_thr": 0.020577,
+            "micro_recall_across_bank_thrs": 0.449827,
+            "micro_fpr_across_bank_thrs": 0.014021
+          },
+          "kotak_profile": {
+            "n_samples": 1232,
+            "n_positives": 67,
+            "prevalence": 0.054383,
+            "val_threshold": 0.716042,
+            "tp": 32,
+            "fp": 18,
+            "fn": 35,
+            "tn": 1147,
+            "fpr": 0.015451,
+            "precision": 0.64,
+            "recall": 0.477612,
+            "ap": 0.584402,
+            "emerging_recall": 0.285714,
+            "known_macro_recall": 0.435714,
+            "share_of_test_rows": 0.061242,
+            "share_of_test_fraud": 0.231834
+          }
+        },
+        "pooled_threshold_breakdown": {
+          "val_threshold": 0.652775,
+          "total_tp": 134,
+          "total_fp": 408,
+          "total_fn": 155,
+          "total_tn": 19420,
+          "fpr": 0.020577,
+          "fn_by_pattern": {
+            "abnormal_spending": {
+              "total": 78,
+              "fn": 48,
+              "detected": 30,
+              "miss_rate": 0.615385
+            },
+            "rapid_burst": {
+              "total": 71,
+              "fn": 14,
+              "detected": 57,
+              "miss_rate": 0.197183
+            },
+            "possible_account_takeover": {
+              "total": 86,
+              "fn": 62,
+              "detected": 24,
+              "miss_rate": 0.72093
+            },
+            "fan_out": {
+              "total": 15,
+              "fn": 4,
+              "detected": 11,
+              "miss_rate": 0.266667
+            },
+            "fan_in": {
+              "total": 36,
+              "fn": 24,
+              "detected": 12,
+              "miss_rate": 0.666667
+            },
+            "possible_mule_network": {
+              "total": 3,
+              "fn": 3,
+              "detected": 0,
+              "miss_rate": 1.0
+            }
+          },
+          "fp_by_hard_negative_flag": {
+            "both_zscore_ge2_and_new_benef": 36,
+            "high_zscore_only": 12,
+            "new_beneficiary_only": 298,
+            "other_genuine": 62
+          }
+        }
+      }
+    }
+  }
+}

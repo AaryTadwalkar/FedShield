@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="290" viewBox="0 0 760 290">
+<rect width="760" height="290" rx="10" fill="#0f172a"/>
+<text x="28" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#f1f5f9">Temporal Drift Across Bi-Monthly Periods</text>
+<text x="28" y="54" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#94a3b8">Increasing transaction volume, UPI adoption, and mean INR spend</text>
+<rect x="65" y="129.2" width="90" height="100.8" rx="4" fill="#2dd4bf"/>
+<text x="110" y="121.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#f1f5f9">29,382</text>
+<text x="110" y="252" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#f1f5f9">Jan-Feb</text>
+<text x="110" y="270" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94a3b8">UPI 23.6% | INR 47,751</text>
+<rect x="295" y="110.8" width="90" height="119.2" rx="4" fill="#2dd4bf"/>
+<text x="340" y="102.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#f1f5f9">34,742</text>
+<text x="340" y="252" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#f1f5f9">Mar-Apr</text>
+<text x="340" y="270" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94a3b8">UPI 27.9% | INR 51,023</text>
+<rect x="525" y="90.0" width="90" height="140.0" rx="4" fill="#2dd4bf"/>
+<text x="570" y="82.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#f1f5f9">40,800</text>
+<text x="570" y="252" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#f1f5f9">May-Jun</text>
+<text x="570" y="270" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94a3b8">UPI 31.5% | INR 53,292</text>
+</svg>

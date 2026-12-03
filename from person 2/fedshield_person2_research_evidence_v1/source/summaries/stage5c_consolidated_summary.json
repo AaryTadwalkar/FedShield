@@ -1,0 +1,3871 @@
+{
+  "scenarios": {
+    "emerging_ato_axis_allbanks_v2": {
+      "seeds": {
+        "42": {
+          "arms": {
+            "fedavg": {
+              "macro_emerging": 0.0,
+              "pooled_emerging": 0.0,
+              "worst_emerging": 0.0,
+              "recipient_ap": 0.2971091597827202,
+              "known_recall": 0.3037371968989616,
+              "macro_fpr": 0.015121333867182552,
+              "pooled_fpr": 0.014678519743642754,
+              "fp": 284,
+              "genuine": 19348,
+              "emerging_tp": 0,
+              "emerging_n": 57,
+              "tp": 73,
+              "positive": 217
+            },
+            "boost": {
+              "macro_emerging": 0.0,
+              "pooled_emerging": 0.0,
+              "worst_emerging": 0.0,
+              "recipient_ap": 0.3082046428255088,
+              "known_recall": 0.30706912731422537,
+              "macro_fpr": 0.013530566716681524,
+              "pooled_fpr": 0.013179656812073599,
+              "fp": 255,
+              "genuine": 19348,
+              "emerging_tp": 0,
+              "emerging_n": 57,
+              "tp": 74,
+              "positive": 217
+            },
+            "withheld": {
+              "macro_emerging": 0.0,
+              "pooled_emerging": 0.0,
+              "worst_emerging": 0.0,
+              "recipient_ap": 0.2983345606521242,
+              "known_recall": 0.30740889285006934,
+              "macro_fpr": 0.016418502174262016,
+              "pooled_fpr": 0.01571221831713872,
+              "fp": 304,
+              "genuine": 19348,
+              "emerging_tp": 0,
+              "emerging_n": 57,
+              "tp": 74,
+              "positive": 217
+            }
+          },
+          "contrasts": {
+            "fedavg": {
+              "deltas": {
+                "macro_emerging": 0.0,
+                "pooled_emerging": 0.0,
+                "worst_emerging": 0.0,
+                "recipient_ap": 0.011095483042788623,
+                "known_recall": 0.0033319304152637508,
+                "macro_fpr": -0.0015907671505010282,
+                "pooled_fpr": -0.0014988629315691553,
+                "fp": -29,
+                "genuine": 0,
+                "emerging_tp": 0,
+                "emerging_n": 0,
+                "tp": 1,
+                "positive": 0
+              },
+              "campaign_bootstrap": {
+                "campaigns": 38,
+                "per_bank": {
+                  "HDFC": 5,
+                  "ICICI": 10,
+                  "Kotak": 14,
+                  "SBI": 9
+                },
+                "macro_valid_draws": 994,
+                "pooled_draws": 1000,
+                "macro_ci95": [
+                  0.0,
+                  0.0
+                ],
+                "pooled_ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "withheld": {
+              "deltas": {
+                "macro_emerging": 0.0,
+                "pooled_emerging": 0.0,
+                "worst_emerging": 0.0,
+                "recipient_ap": 0.009870082173384587,
+                "known_recall": -0.0003397655358439722,
+                "macro_fpr": -0.002887935457580492,
+                "pooled_fpr": -0.0025325615050651226,
+                "fp": -49,
+                "genuine": 0,
+                "emerging_tp": 0,
+                "emerging_n": 0,
+                "tp": 0,
+                "positive": 0
+              },
+              "campaign_bootstrap": {
+                "campaigns": 38,
+                "per_bank": {
+                  "HDFC": 5,
+                  "ICICI": 10,
+                  "Kotak": 14,
+                  "SBI": 9
+                },
+                "macro_valid_draws": 994,
+                "pooled_draws": 1000,
+                "macro_ci95": [
+                  0.0,
+                  0.0
+                ],
+                "pooled_ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "guards": {
+            "fpr": {
+              "value": 0.013530566716681524,
+              "passed": true,
+              "legacy_rounded_passed": true
+            },
+            "known": {
+              "HDFC": {
+                "known_r8_minus_own_r4": -0.011363636363636409,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "ICICI": {
+                "known_r8_minus_own_r4": 0.0,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "Kotak": {
+                "known_r8_minus_own_r4": 0.0,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "SBI": {
+                "known_r8_minus_own_r4": 0.037037037037037035,
+                "passed": true,
+                "legacy_rounded_passed": true
+              }
+            },
+            "directional": {
+              "gain": 0.0,
+              "passed": false
+            }
+          },
+          "bank_delta": {
+            "HDFC": {
+              "fedavg": {
+                "emerging": 0.0,
+                "known": -0.011363636363636409,
+                "ap": 0.011699752864103241,
+                "fp": -45
+              },
+              "withheld": {
+                "emerging": 0.0,
+                "known": 0.0,
+                "ap": 0.014946389763174583,
+                "fp": -51
+              }
+            },
+            "ICICI": {
+              "fedavg": {
+                "emerging": 0.0,
+                "known": 0.0,
+                "ap": 0.021619549406537986,
+                "fp": 2
+              },
+              "withheld": {
+                "emerging": 0.0,
+                "known": -0.01428571428571429,
+                "ap": 0.008295699783724908,
+                "fp": -24
+              }
+            },
+            "Kotak": {
+              "fedavg": {
+                "emerging": 0.0,
+                "known": 0.0,
+                "ap": 0.004357174681408504,
+                "fp": -4
+              },
+              "withheld": {
+                "emerging": 0.0,
+                "known": -0.0117647058823529,
+                "ap": 0.012195066322273296,
+                "fp": -4
+              }
+            },
+            "SBI": {
+              "fedavg": {
+                "emerging": 0.0,
+                "known": 0.024691358024691357,
+                "ap": 0.006705455219104733,
+                "fp": 18
+              },
+              "withheld": {
+                "emerging": 0.0,
+                "known": 0.024691358024691357,
+                "ap": 0.004043172824365629,
+                "fp": 30
+              }
+            }
+          },
+          "source_recalls": {
+            "fedavg": {
+              "Axis": {
+                "target_pattern": "possible_account_takeover",
+                "count": 17,
+                "detected": 0,
+                "recall_at_op": 0.0,
+                "mean_prob": 0.23790210616939209,
+                "emerging_ap": 0.020905976293984406,
+                "emerging_recall_at_2pct_fpr": 0.0
+              }
+            },
+            "boost": {
+              "Axis": {
+                "target_pattern": "possible_account_takeover",
+                "count": 17,
+                "detected": 0,
+                "recall_at_op": 0.0,
+                "mean_prob": 0.5348773107809179,
+                "emerging_ap": 0.030685402929946003,
+                "emerging_recall_at_2pct_fpr": 0.0
+              }
+            },
+            "withheld": {
+              "Axis": {
+                "target_pattern": "possible_account_takeover",
+                "count": 17,
+                "detected": 0,
+                "recall_at_op": 0.0,
+                "mean_prob": 0.2260410617078271,
+                "emerging_ap": 0.016164423449488294,
+                "emerging_recall_at_2pct_fpr": 0.0
+              }
+            }
+          },
+          "mule_network": {
+            "fedavg": {
+              "HDFC": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.3662900427977244
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.45133860409259796
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.41261669248342514
+              },
+              "SBI": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.3803941309452057
+              }
+            },
+            "boost": {
+              "HDFC": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.6225908597310384
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.5228689387440681
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.5403640419244766
+              },
+              "SBI": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.6302674412727356
+              }
+            },
+            "withheld": {
+              "HDFC": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.48284899195035297
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.33414440229535103
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4056520462036133
+              },
+              "SBI": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4254978100458781
+              }
+            }
+          },
+          "seconds": 56.3643321999989
+        },
+        "43": {
+          "arms": {
+            "fedavg": {
+              "macro_emerging": 0.019230769230769232,
+              "pooled_emerging": 0.017543859649122806,
+              "worst_emerging": 0.0,
+              "recipient_ap": 0.293940513377881,
+              "known_recall": 0.3006507771458752,
+              "macro_fpr": 0.018176922010961848,
+              "pooled_fpr": 0.01612569774653711,
+              "fp": 312,
+              "genuine": 19348,
+              "emerging_tp": 1,
+              "emerging_n": 57,
+              "tp": 73,
+              "positive": 217
+            },
+            "boost": {
+              "macro_emerging": 0.12040598290598291,
+              "pooled_emerging": 0.12280701754385964,
+              "worst_emerging": 0.06666666666666667,
+              "recipient_ap": 0.3194955631607142,
+              "known_recall": 0.3094190150807798,
+              "macro_fpr": 0.016550158031206203,
+              "pooled_fpr": 0.015608848459789125,
+              "fp": 302,
+              "genuine": 19348,
+              "emerging_tp": 7,
+              "emerging_n": 57,
+              "tp": 81,
+              "positive": 217
+            },
+            "withheld": {
+              "macro_emerging": 0.0125,
+              "pooled_emerging": 0.017543859649122806,
+              "worst_emerging": 0.0,
+              "recipient_ap": 0.2981392363836537,
+              "known_recall": 0.31617713078497395,
+              "macro_fpr": 0.017709533024126818,
+              "pooled_fpr": 0.017521190820756666,
+              "fp": 339,
+              "genuine": 19348,
+              "emerging_tp": 1,
+              "emerging_n": 57,
+              "tp": 77,
+              "positive": 217
+            }
+          },
+          "contrasts": {
+            "fedavg": {
+              "deltas": {
+                "macro_emerging": 0.10117521367521368,
+                "pooled_emerging": 0.10526315789473684,
+                "worst_emerging": 0.06666666666666667,
+                "recipient_ap": 0.025555049782833184,
+                "known_recall": 0.00876823793490461,
+                "macro_fpr": -0.0016267639797556445,
+                "pooled_fpr": -0.0005168492867479862,
+                "fp": -10,
+                "genuine": 0,
+                "emerging_tp": 6,
+                "emerging_n": 0,
+                "tp": 8,
+                "positive": 0
+              },
+              "campaign_bootstrap": {
+                "campaigns": 38,
+                "per_bank": {
+                  "HDFC": 5,
+                  "ICICI": 10,
+                  "Kotak": 14,
+                  "SBI": 9
+                },
+                "macro_valid_draws": 994,
+                "pooled_draws": 1000,
+                "macro_ci95": [
+                  0.0034915697048050064,
+                  0.1973128714848662
+                ],
+                "pooled_ci95": [
+                  0.018518518518518517,
+                  0.18867924528301888
+                ]
+              }
+            },
+            "withheld": {
+              "deltas": {
+                "macro_emerging": 0.10790598290598291,
+                "pooled_emerging": 0.10526315789473684,
+                "worst_emerging": 0.06666666666666667,
+                "recipient_ap": 0.021356326777060508,
+                "known_recall": -0.006758115704194156,
+                "macro_fpr": -0.001159374992920615,
+                "pooled_fpr": -0.0019123423609675415,
+                "fp": -37,
+                "genuine": 0,
+                "emerging_tp": 6,
+                "emerging_n": 0,
+                "tp": 4,
+                "positive": 0
+              },
+              "campaign_bootstrap": {
+                "campaigns": 38,
+                "per_bank": {
+                  "HDFC": 5,
+                  "ICICI": 10,
+                  "Kotak": 14,
+                  "SBI": 9
+                },
+                "macro_valid_draws": 994,
+                "pooled_draws": 1000,
+                "macro_ci95": [
+                  0.01675712719298246,
+                  0.19483237350884397
+                ],
+                "pooled_ci95": [
+                  0.017857142857142856,
+                  0.1864406779661017
+                ]
+              }
+            }
+          },
+          "guards": {
+            "fpr": {
+              "value": 0.016550158031206203,
+              "passed": true,
+              "legacy_rounded_passed": true
+            },
+            "known": {
+              "HDFC": {
+                "known_r8_minus_own_r4": 0.022727272727272707,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "ICICI": {
+                "known_r8_minus_own_r4": 0.0,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "Kotak": {
+                "known_r8_minus_own_r4": 0.0,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "SBI": {
+                "known_r8_minus_own_r4": 0.012345679012345678,
+                "passed": true,
+                "legacy_rounded_passed": true
+              }
+            },
+            "directional": {
+              "gain": 0.10117521367521368,
+              "passed": true
+            }
+          },
+          "bank_delta": {
+            "HDFC": {
+              "fedavg": {
+                "emerging": 0.1111111111111111,
+                "known": 0.022727272727272707,
+                "ap": 0.018103038656754333,
+                "fp": -4
+              },
+              "withheld": {
+                "emerging": 0.1111111111111111,
+                "known": 0.011363636363636354,
+                "ap": 0.007909334742330687,
+                "fp": -7
+              }
+            },
+            "ICICI": {
+              "fedavg": {
+                "emerging": 0.07692307692307693,
+                "known": 0.0,
+                "ap": 0.034168730840936634,
+                "fp": -12
+              },
+              "withheld": {
+                "emerging": 0.15384615384615385,
+                "known": -0.01428571428571429,
+                "ap": 0.01901936724881781,
+                "fp": -6
+              }
+            },
+            "Kotak": {
+              "fedavg": {
+                "emerging": 0.15,
+                "known": 0.0,
+                "ap": 0.043542037328431094,
+                "fp": -6
+              },
+              "withheld": {
+                "emerging": 0.09999999999999999,
+                "known": -0.0117647058823529,
+                "ap": 0.051955397569221184,
+                "fp": 2
+              }
+            },
+            "SBI": {
+              "fedavg": {
+                "emerging": 0.06666666666666667,
+                "known": 0.012345679012345678,
+                "ap": 0.006406392305210645,
+                "fp": 12
+              },
+              "withheld": {
+                "emerging": 0.06666666666666667,
+                "known": -0.012345679012345678,
+                "ap": 0.006541207547872296,
+                "fp": -26
+              }
+            }
+          },
+          "source_recalls": {
+            "fedavg": {
+              "Axis": {
+                "target_pattern": "possible_account_takeover",
+                "count": 17,
+                "detected": 0,
+                "recall_at_op": 0.0,
+                "mean_prob": 0.22647881902316036,
+                "emerging_ap": 0.022111763864919788,
+                "emerging_recall_at_2pct_fpr": 0.0
+              }
+            },
+            "boost": {
+              "Axis": {
+                "target_pattern": "possible_account_takeover",
+                "count": 17,
+                "detected": 3,
+                "recall_at_op": 0.17647058823529413,
+                "mean_prob": 0.5899531999055077,
+                "emerging_ap": 0.0676063280676011,
+                "emerging_recall_at_2pct_fpr": 0.23529411764705882
+              }
+            },
+            "withheld": {
+              "Axis": {
+                "target_pattern": "possible_account_takeover",
+                "count": 17,
+                "detected": 0,
+                "recall_at_op": 0.0,
+                "mean_prob": 0.23977397493196323,
+                "emerging_ap": 0.01779308832165345,
+                "emerging_recall_at_2pct_fpr": 0.0
+              }
+            }
+          },
+          "mule_network": {
+            "fedavg": {
+              "HDFC": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.36573917667071026
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4180179238319397
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.38049644231796265
+              },
+              "SBI": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.34765349825223285
+              }
+            },
+            "boost": {
+              "HDFC": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.5617795487244924
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.3967585191130638
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4631418511271477
+              },
+              "SBI": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.5632094343503317
+              }
+            },
+            "withheld": {
+              "HDFC": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4854487478733063
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.3039137162268162
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.40457984805107117
+              },
+              "SBI": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.405689815680186
+              }
+            }
+          },
+          "seconds": 29.490950400002475
+        },
+        "44": {
+          "arms": {
+            "fedavg": {
+              "macro_emerging": 0.0,
+              "pooled_emerging": 0.0,
+              "worst_emerging": 0.0,
+              "recipient_ap": 0.29244824615545306,
+              "known_recall": 0.3103950452234766,
+              "macro_fpr": 0.018189246360249607,
+              "pooled_fpr": 0.01746950589208187,
+              "fp": 338,
+              "genuine": 19348,
+              "emerging_tp": 0,
+              "emerging_n": 57,
+              "tp": 75,
+              "positive": 217
+            },
+            "boost": {
+              "macro_emerging": 0.0733974358974359,
+              "pooled_emerging": 0.08771929824561403,
+              "worst_emerging": 0.0,
+              "recipient_ap": 0.31225795579145993,
+              "known_recall": 0.30755413613256755,
+              "macro_fpr": 0.01485683196832601,
+              "pooled_fpr": 0.01379987595617118,
+              "fp": 267,
+              "genuine": 19348,
+              "emerging_tp": 5,
+              "emerging_n": 57,
+              "tp": 79,
+              "positive": 217
+            },
+            "withheld": {
+              "macro_emerging": 0.0,
+              "pooled_emerging": 0.0,
+              "worst_emerging": 0.0,
+              "recipient_ap": 0.3009866991179336,
+              "known_recall": 0.31035006932065756,
+              "macro_fpr": 0.016592311281767868,
+              "pooled_fpr": 0.014885259458341947,
+              "fp": 288,
+              "genuine": 19348,
+              "emerging_tp": 0,
+              "emerging_n": 57,
+              "tp": 75,
+              "positive": 217
+            }
+          },
+          "contrasts": {
+            "fedavg": {
+              "deltas": {
+                "macro_emerging": 0.0733974358974359,
+                "pooled_emerging": 0.08771929824561403,
+                "worst_emerging": 0.0,
+                "recipient_ap": 0.019809709636006867,
+                "known_recall": -0.0028409090909090606,
+                "macro_fpr": -0.0033324143919235966,
+                "pooled_fpr": -0.00366962993591069,
+                "fp": -71,
+                "genuine": 0,
+                "emerging_tp": 5,
+                "emerging_n": 0,
+                "tp": 4,
+                "positive": 0
+              },
+              "campaign_bootstrap": {
+                "campaigns": 38,
+                "per_bank": {
+                  "HDFC": 5,
+                  "ICICI": 10,
+                  "Kotak": 14,
+                  "SBI": 9
+                },
+                "macro_valid_draws": 994,
+                "pooled_draws": 1000,
+                "macro_ci95": [
+                  0.017857142857142856,
+                  0.13125
+                ],
+                "pooled_ci95": [
+                  0.01959841628959276,
+                  0.15877976190476184
+                ]
+              }
+            },
+            "withheld": {
+              "deltas": {
+                "macro_emerging": 0.0733974358974359,
+                "pooled_emerging": 0.08771929824561403,
+                "worst_emerging": 0.0,
+                "recipient_ap": 0.011271256673526353,
+                "known_recall": -0.0027959331880900162,
+                "macro_fpr": -0.0017354793134418574,
+                "pooled_fpr": -0.0010853835021707673,
+                "fp": -21,
+                "genuine": 0,
+                "emerging_tp": 5,
+                "emerging_n": 0,
+                "tp": 4,
+                "positive": 0
+              },
+              "campaign_bootstrap": {
+                "campaigns": 38,
+                "per_bank": {
+                  "HDFC": 5,
+                  "ICICI": 10,
+                  "Kotak": 14,
+                  "SBI": 9
+                },
+                "macro_valid_draws": 994,
+                "pooled_draws": 1000,
+                "macro_ci95": [
+                  0.017857142857142856,
+                  0.13125
+                ],
+                "pooled_ci95": [
+                  0.01959841628959276,
+                  0.15877976190476184
+                ]
+              }
+            }
+          },
+          "guards": {
+            "fpr": {
+              "value": 0.01485683196832601,
+              "passed": true,
+              "legacy_rounded_passed": true
+            },
+            "known": {
+              "HDFC": {
+                "known_r8_minus_own_r4": -0.011363636363636409,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "ICICI": {
+                "known_r8_minus_own_r4": 0.01428571428571429,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "Kotak": {
+                "known_r8_minus_own_r4": 0.0,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "SBI": {
+                "known_r8_minus_own_r4": 0.024691358024691357,
+                "passed": true,
+                "legacy_rounded_passed": true
+              }
+            },
+            "directional": {
+              "gain": 0.0733974358974359,
+              "passed": true
+            }
+          },
+          "bank_delta": {
+            "HDFC": {
+              "fedavg": {
+                "emerging": 0.0,
+                "known": -0.011363636363636409,
+                "ap": 0.01282926247886046,
+                "fp": -59
+              },
+              "withheld": {
+                "emerging": 0.0,
+                "known": 0.0,
+                "ap": -0.0066948655930462175,
+                "fp": -14
+              }
+            },
+            "ICICI": {
+              "fedavg": {
+                "emerging": 0.07692307692307693,
+                "known": 0.0,
+                "ap": 0.027776721314247466,
+                "fp": -23
+              },
+              "withheld": {
+                "emerging": 0.07692307692307693,
+                "known": 0.0,
+                "ap": 0.009031745388046852,
+                "fp": -7
+              }
+            },
+            "Kotak": {
+              "fedavg": {
+                "emerging": 0.15,
+                "known": 0.0,
+                "ap": 0.03310530508364262,
+                "fp": -2
+              },
+              "withheld": {
+                "emerging": 0.15,
+                "known": -0.02352941176470591,
+                "ap": 0.0378949465275889,
+                "fp": -5
+              }
+            },
+            "SBI": {
+              "fedavg": {
+                "emerging": 0.06666666666666667,
+                "known": 0.0,
+                "ap": 0.005527549667276893,
+                "fp": 13
+              },
+              "withheld": {
+                "emerging": 0.06666666666666667,
+                "known": 0.012345679012345678,
+                "ap": 0.00485320037151591,
+                "fp": 5
+              }
+            }
+          },
+          "source_recalls": {
+            "fedavg": {
+              "Axis": {
+                "target_pattern": "possible_account_takeover",
+                "count": 17,
+                "detected": 0,
+                "recall_at_op": 0.0,
+                "mean_prob": 0.24098130359369166,
+                "emerging_ap": 0.020798094458608217,
+                "emerging_recall_at_2pct_fpr": 0.0
+              }
+            },
+            "boost": {
+              "Axis": {
+                "target_pattern": "possible_account_takeover",
+                "count": 17,
+                "detected": 2,
+                "recall_at_op": 0.11764705882352941,
+                "mean_prob": 0.6014526872073903,
+                "emerging_ap": 0.05384121841129502,
+                "emerging_recall_at_2pct_fpr": 0.17647058823529413
+              }
+            },
+            "withheld": {
+              "Axis": {
+                "target_pattern": "possible_account_takeover",
+                "count": 17,
+                "detected": 0,
+                "recall_at_op": 0.0,
+                "mean_prob": 0.26371096340281996,
+                "emerging_ap": 0.017237704921013057,
+                "emerging_recall_at_2pct_fpr": 0.0
+              }
+            }
+          },
+          "mule_network": {
+            "fedavg": {
+              "HDFC": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.3691403567790985
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.45017168670892715
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.41762975603342056
+              },
+              "SBI": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.40277813871701557
+              }
+            },
+            "boost": {
+              "HDFC": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.6032279233137766
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4990779310464859
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.5238618329167366
+              },
+              "SBI": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.6167363623778025
+              }
+            },
+            "withheld": {
+              "HDFC": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.5343113243579865
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.39746133983135223
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4533722996711731
+              },
+              "SBI": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.48357142011324566
+              }
+            }
+          },
+          "seconds": 30.115636899998208
+        }
+      },
+      "final_seed_variation": {
+        "fedavg": {
+          "macro_emerging": {
+            "mean": 0.006410256410256411,
+            "sample_sd": 0.011102889792108188
+          },
+          "pooled_emerging": {
+            "mean": 0.005847953216374269,
+            "sample_sd": 0.010128952091046065
+          },
+          "worst_emerging": {
+            "mean": 0.0,
+            "sample_sd": 0.0
+          },
+          "recipient_ap": {
+            "mean": 0.29449930643868477,
+            "sample_sd": 0.002380171469414101
+          },
+          "known_recall": {
+            "mean": 0.3049276730894378,
+            "sample_sd": 0.004980021612614604
+          },
+          "macro_fpr": {
+            "mean": 0.017162500746131334,
+            "sample_sd": 0.0017677131111083835
+          },
+          "pooled_fpr": {
+            "mean": 0.01609124112742058,
+            "sample_sd": 0.001395812080527124
+          }
+        },
+        "boost": {
+          "macro_emerging": {
+            "mean": 0.0646011396011396,
+            "sample_sd": 0.0606830396510272
+          },
+          "pooled_emerging": {
+            "mean": 0.07017543859649122,
+            "sample_sd": 0.06325528553445595
+          },
+          "worst_emerging": {
+            "mean": 0.022222222222222223,
+            "sample_sd": 0.03849001794597505
+          },
+          "recipient_ap": {
+            "mean": 0.31331938725922764,
+            "sample_sd": 0.005719807520761897
+          },
+          "known_recall": {
+            "mean": 0.30801409284252423,
+            "sample_sd": 0.0012406301866898825
+          },
+          "macro_fpr": {
+            "mean": 0.014979185572071245,
+            "sample_sd": 0.0015135094086097729
+          },
+          "pooled_fpr": {
+            "mean": 0.0141961270760113,
+            "sample_sd": 0.0012621427129344885
+          }
+        },
+        "withheld": {
+          "macro_emerging": {
+            "mean": 0.004166666666666667,
+            "sample_sd": 0.007216878364870323
+          },
+          "pooled_emerging": {
+            "mean": 0.005847953216374269,
+            "sample_sd": 0.010128952091046065
+          },
+          "worst_emerging": {
+            "mean": 0.0,
+            "sample_sd": 0.0
+          },
+          "recipient_ap": {
+            "mean": 0.2991534987179038,
+            "sample_sd": 0.001590599155181879
+          },
+          "known_recall": {
+            "mean": 0.31131203098523363,
+            "sample_sd": 0.004462569529302654
+          },
+          "macro_fpr": {
+            "mean": 0.016906782160052234,
+            "sample_sd": 0.0007006133839660528
+          },
+          "pooled_fpr": {
+            "mean": 0.01603955619874578,
+            "sample_sd": 0.0013481083426014492
+          }
+        }
+      },
+      "final_minus_development": {
+        "101": {
+          "fedavg": {
+            "macro_emerging": -0.012108262108262106,
+            "pooled_emerging": -0.00649772579597141,
+            "worst_emerging": 0.0,
+            "recipient_ap": -0.1076880719776942,
+            "known_recall": -0.08950013970234555,
+            "macro_fpr": 0.006752256513098626,
+            "pooled_fpr": 0.005655551067415363
+          },
+          "boost": {
+            "macro_emerging": -0.0572908572908573,
+            "pooled_emerging": -0.07179987004548408,
+            "worst_emerging": 0.022222222222222223,
+            "recipient_ap": -0.12184443240461768,
+            "known_recall": -0.10578925488545587,
+            "macro_fpr": 0.0022434423202227494,
+            "pooled_fpr": 0.0006819084483045447
+          },
+          "withheld": {
+            "macro_emerging": -0.02361111111111111,
+            "pooled_emerging": -0.012670565302144249,
+            "worst_emerging": 0.0,
+            "recipient_ap": -0.1035326407445491,
+            "known_recall": -0.09445560245703216,
+            "macro_fpr": 0.005527619746082409,
+            "pooled_fpr": 0.005221224169873704
+          }
+        },
+        "102": {
+          "fedavg": {
+            "macro_emerging": -0.025335775335775333,
+            "pooled_emerging": -0.018394471026049974,
+            "worst_emerging": 0.0,
+            "recipient_ap": -0.040114663794946936,
+            "known_recall": -0.03167446997822254,
+            "macro_fpr": 0.004675249900230886,
+            "pooled_fpr": 0.0059053216631506
+          },
+          "boost": {
+            "macro_emerging": -0.1974358974358974,
+            "pooled_emerging": -0.21467304625199363,
+            "worst_emerging": -0.07777777777777778,
+            "recipient_ap": -0.05118414549054762,
+            "known_recall": -0.05024479625688211,
+            "macro_fpr": 0.0006399561882981849,
+            "pooled_fpr": 0.002177447016094127
+          },
+          "withheld": {
+            "macro_emerging": -0.014351851851851852,
+            "pooled_emerging": -0.0062732589048378525,
+            "worst_emerging": 0.0,
+            "recipient_ap": -0.03867924136654122,
+            "known_recall": -0.03144945800470367,
+            "macro_fpr": 0.0036714808911235425,
+            "pooled_fpr": 0.006558544655878566
+          }
+        }
+      }
+    },
+    "emerging_ato_sbi_hdfc_allbanks_v2": {
+      "seeds": {
+        "42": {
+          "arms": {
+            "fedavg": {
+              "macro_emerging": 0.13152337858220212,
+              "pooled_emerging": 0.14,
+              "worst_emerging": 0.07692307692307693,
+              "recipient_ap": 0.4223558367830516,
+              "known_recall": 0.36261029411764706,
+              "macro_fpr": 0.01564806608177876,
+              "pooled_fpr": 0.015267175572519083,
+              "fp": 114,
+              "genuine": 7467,
+              "emerging_tp": 7,
+              "emerging_n": 50,
+              "tp": 67,
+              "positive": 161
+            },
+            "boost": {
+              "macro_emerging": 0.2779034690799397,
+              "pooled_emerging": 0.28,
+              "worst_emerging": 0.23076923076923078,
+              "recipient_ap": 0.43509779128237075,
+              "known_recall": 0.347530929038282,
+              "macro_fpr": 0.012076043332934454,
+              "pooled_fpr": 0.01245480112494978,
+              "fp": 93,
+              "genuine": 7467,
+              "emerging_tp": 14,
+              "emerging_n": 50,
+              "tp": 72,
+              "positive": 161
+            },
+            "withheld": {
+              "macro_emerging": 0.0,
+              "pooled_emerging": 0.0,
+              "worst_emerging": 0.0,
+              "recipient_ap": 0.38574662244401103,
+              "known_recall": 0.36261029411764706,
+              "macro_fpr": 0.018864779826544543,
+              "pooled_fpr": 0.018749162983795368,
+              "fp": 140,
+              "genuine": 7467,
+              "emerging_tp": 0,
+              "emerging_n": 50,
+              "tp": 60,
+              "positive": 161
+            }
+          },
+          "contrasts": {
+            "fedavg": {
+              "deltas": {
+                "macro_emerging": 0.14638009049773756,
+                "pooled_emerging": 0.14,
+                "worst_emerging": 0.15384615384615385,
+                "recipient_ap": 0.012741954499319141,
+                "known_recall": -0.015079365079365081,
+                "macro_fpr": -0.0035720227488443054,
+                "pooled_fpr": -0.002812374447569304,
+                "fp": -21,
+                "genuine": 0,
+                "emerging_tp": 7,
+                "emerging_n": 0,
+                "tp": 5,
+                "positive": 0
+              },
+              "campaign_bootstrap": {
+                "campaigns": 34,
+                "per_bank": {
+                  "Axis": 10,
+                  "ICICI": 10,
+                  "Kotak": 14
+                },
+                "macro_valid_draws": 1000,
+                "pooled_draws": 1000,
+                "macro_ci95": [
+                  0.06126645658263306,
+                  0.2317055640437993
+                ],
+                "pooled_ci95": [
+                  0.061224489795918366,
+                  0.22227011494252868
+                ]
+              }
+            },
+            "withheld": {
+              "deltas": {
+                "macro_emerging": 0.2779034690799397,
+                "pooled_emerging": 0.28,
+                "worst_emerging": 0.23076923076923078,
+                "recipient_ap": 0.049351168838359716,
+                "known_recall": -0.015079365079365081,
+                "macro_fpr": -0.006788736493610089,
+                "pooled_fpr": -0.0062943618588455885,
+                "fp": -47,
+                "genuine": 0,
+                "emerging_tp": 14,
+                "emerging_n": 0,
+                "tp": 12,
+                "positive": 0
+              },
+              "campaign_bootstrap": {
+                "campaigns": 34,
+                "per_bank": {
+                  "Axis": 10,
+                  "ICICI": 10,
+                  "Kotak": 14
+                },
+                "macro_valid_draws": 1000,
+                "pooled_draws": 1000,
+                "macro_ci95": [
+                  0.17673389355742297,
+                  0.3588557692307692
+                ],
+                "pooled_ci95": [
+                  0.1859871855719032,
+                  0.3621081504702194
+                ]
+              }
+            }
+          },
+          "guards": {
+            "fpr": {
+              "value": 0.012076043332934454,
+              "passed": true,
+              "legacy_rounded_passed": true
+            },
+            "known": {
+              "Axis": {
+                "known_r8_minus_own_r4": 0.0825892857142857,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "ICICI": {
+                "known_r8_minus_own_r4": 0.0,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "Kotak": {
+                "known_r8_minus_own_r4": 0.0,
+                "passed": true,
+                "legacy_rounded_passed": true
+              }
+            },
+            "directional": {
+              "gain": 0.14638009049773756,
+              "passed": true
+            }
+          },
+          "bank_delta": {
+            "Axis": {
+              "fedavg": {
+                "emerging": 0.23529411764705885,
+                "known": -0.0357142857142857,
+                "ap": 0.031161416421408628,
+                "fp": -2
+              },
+              "withheld": {
+                "emerging": 0.35294117647058826,
+                "known": -0.0357142857142857,
+                "ap": 0.07743376910918354,
+                "fp": -11
+              }
+            },
+            "ICICI": {
+              "fedavg": {
+                "emerging": 0.15384615384615385,
+                "known": -0.00952380952380949,
+                "ap": 0.002843912388293013,
+                "fp": -10
+              },
+              "withheld": {
+                "emerging": 0.23076923076923078,
+                "known": -0.00952380952380949,
+                "ap": 0.008109272482446583,
+                "fp": -25
+              }
+            },
+            "Kotak": {
+              "fedavg": {
+                "emerging": 0.04999999999999999,
+                "known": 0.0,
+                "ap": 0.004220534688255784,
+                "fp": -9
+              },
+              "withheld": {
+                "emerging": 0.25,
+                "known": 0.0,
+                "ap": 0.06251046492344897,
+                "fp": -11
+              }
+            }
+          },
+          "source_recalls": {
+            "fedavg": {
+              "SBI": {
+                "target_pattern": "possible_account_takeover",
+                "count": 15,
+                "detected": 3,
+                "recall_at_op": 0.2,
+                "mean_prob": 0.48406268457571666,
+                "emerging_ap": 0.016063020039666354,
+                "emerging_recall_at_2pct_fpr": 0.2
+              },
+              "HDFC": {
+                "target_pattern": "possible_account_takeover",
+                "count": 9,
+                "detected": 1,
+                "recall_at_op": 0.1111111111111111,
+                "mean_prob": 0.36935492356618244,
+                "emerging_ap": 0.00920941410302287,
+                "emerging_recall_at_2pct_fpr": 0.1111111111111111
+              }
+            },
+            "boost": {
+              "SBI": {
+                "target_pattern": "possible_account_takeover",
+                "count": 15,
+                "detected": 0,
+                "recall_at_op": 0.0,
+                "mean_prob": 0.5195437336961428,
+                "emerging_ap": 0.02737384719625598,
+                "emerging_recall_at_2pct_fpr": 0.4
+              },
+              "HDFC": {
+                "target_pattern": "possible_account_takeover",
+                "count": 9,
+                "detected": 3,
+                "recall_at_op": 0.3333333333333333,
+                "mean_prob": 0.4555019194053279,
+                "emerging_ap": 0.021989416199169283,
+                "emerging_recall_at_2pct_fpr": 0.3333333333333333
+              }
+            },
+            "withheld": {
+              "SBI": {
+                "target_pattern": "possible_account_takeover",
+                "count": 15,
+                "detected": 0,
+                "recall_at_op": 0.0,
+                "mean_prob": 0.2188444402689735,
+                "emerging_ap": 0.005192229243183017,
+                "emerging_recall_at_2pct_fpr": 0.0
+              },
+              "HDFC": {
+                "target_pattern": "possible_account_takeover",
+                "count": 9,
+                "detected": 0,
+                "recall_at_op": 0.0,
+                "mean_prob": 0.12545439353885335,
+                "emerging_ap": 0.0028676922851023656,
+                "emerging_recall_at_2pct_fpr": 0.0
+              }
+            }
+          },
+          "mule_network": {
+            "fedavg": {
+              "Axis": {
+                "count": 1,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4861204922199249
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4312134236097336
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.44413819164037704
+              }
+            },
+            "boost": {
+              "Axis": {
+                "count": 1,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.504325270652771
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.44287125021219254
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4291045218706131
+              }
+            },
+            "withheld": {
+              "Axis": {
+                "count": 1,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4482070803642273
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.3693213202059269
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.360720619559288
+              }
+            }
+          },
+          "seconds": 40.9833037999997
+        },
+        "43": {
+          "arms": {
+            "fedavg": {
+              "macro_emerging": 0.17073906485671192,
+              "pooled_emerging": 0.18,
+              "worst_emerging": 0.07692307692307693,
+              "recipient_ap": 0.41717835495707345,
+              "known_recall": 0.36086426237161534,
+              "macro_fpr": 0.015026948037562295,
+              "pooled_fpr": 0.013258336681398152,
+              "fp": 99,
+              "genuine": 7467,
+              "emerging_tp": 9,
+              "emerging_n": 50,
+              "tp": 68,
+              "positive": 161
+            },
+            "boost": {
+              "macro_emerging": 0.29751131221719457,
+              "pooled_emerging": 0.3,
+              "worst_emerging": 0.23076923076923078,
+              "recipient_ap": 0.4296962399897969,
+              "known_recall": 0.347530929038282,
+              "macro_fpr": 0.013755996670057283,
+              "pooled_fpr": 0.014061872237846525,
+              "fp": 105,
+              "genuine": 7467,
+              "emerging_tp": 15,
+              "emerging_n": 50,
+              "tp": 73,
+              "positive": 161
+            },
+            "withheld": {
+              "macro_emerging": 0.0,
+              "pooled_emerging": 0.0,
+              "worst_emerging": 0.0,
+              "recipient_ap": 0.3778025413842549,
+              "known_recall": 0.374515056022409,
+              "macro_fpr": 0.022381129766486253,
+              "pooled_fpr": 0.021561537431364672,
+              "fp": 161,
+              "genuine": 7467,
+              "emerging_tp": 0,
+              "emerging_n": 50,
+              "tp": 61,
+              "positive": 161
+            }
+          },
+          "contrasts": {
+            "fedavg": {
+              "deltas": {
+                "macro_emerging": 0.12677224736048265,
+                "pooled_emerging": 0.12,
+                "worst_emerging": 0.15384615384615385,
+                "recipient_ap": 0.012517885032723441,
+                "known_recall": -0.013333333333333364,
+                "macro_fpr": -0.0012709513675050119,
+                "pooled_fpr": 0.0008035355564483728,
+                "fp": 6,
+                "genuine": 0,
+                "emerging_tp": 6,
+                "emerging_n": 0,
+                "tp": 5,
+                "positive": 0
+              },
+              "campaign_bootstrap": {
+                "campaigns": 34,
+                "per_bank": {
+                  "Axis": 10,
+                  "ICICI": 10,
+                  "Kotak": 14
+                },
+                "macro_valid_draws": 1000,
+                "pooled_draws": 1000,
+                "macro_ci95": [
+                  0.04761321195144724,
+                  0.21118055555555548
+                ],
+                "pooled_ci95": [
+                  0.04253102836879433,
+                  0.20408163265306123
+                ]
+              }
+            },
+            "withheld": {
+              "deltas": {
+                "macro_emerging": 0.29751131221719457,
+                "pooled_emerging": 0.3,
+                "worst_emerging": 0.23076923076923078,
+                "recipient_ap": 0.051893698605541994,
+                "known_recall": -0.026984126984127,
+                "macro_fpr": -0.008625133096428969,
+                "pooled_fpr": -0.007499665193518147,
+                "fp": -56,
+                "genuine": 0,
+                "emerging_tp": 15,
+                "emerging_n": 0,
+                "tp": 12,
+                "positive": 0
+              },
+              "campaign_bootstrap": {
+                "campaigns": 34,
+                "per_bank": {
+                  "Axis": 10,
+                  "ICICI": 10,
+                  "Kotak": 14
+                },
+                "macro_valid_draws": 1000,
+                "pooled_draws": 1000,
+                "macro_ci95": [
+                  0.20785317460317462,
+                  0.3703703703703703
+                ],
+                "pooled_ci95": [
+                  0.21727567067530065,
+                  0.379373040752351
+                ]
+              }
+            }
+          },
+          "guards": {
+            "fpr": {
+              "value": 0.013755996670057283,
+              "passed": true,
+              "legacy_rounded_passed": true
+            },
+            "known": {
+              "Axis": {
+                "known_r8_minus_own_r4": 0.0825892857142857,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "ICICI": {
+                "known_r8_minus_own_r4": 0.0,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "Kotak": {
+                "known_r8_minus_own_r4": 0.0,
+                "passed": true,
+                "legacy_rounded_passed": true
+              }
+            },
+            "directional": {
+              "gain": 0.12677224736048265,
+              "passed": true
+            }
+          },
+          "bank_delta": {
+            "Axis": {
+              "fedavg": {
+                "emerging": 0.1764705882352941,
+                "known": 0.0,
+                "ap": 0.021171184344394745,
+                "fp": 0
+              },
+              "withheld": {
+                "emerging": 0.4117647058823529,
+                "known": -0.07142857142857145,
+                "ap": 0.06996356184380914,
+                "fp": -24
+              }
+            },
+            "ICICI": {
+              "fedavg": {
+                "emerging": 0.15384615384615385,
+                "known": 0.0,
+                "ap": 0.010902643254747268,
+                "fp": 15
+              },
+              "withheld": {
+                "emerging": 0.23076923076923078,
+                "known": -0.00952380952380949,
+                "ap": 0.01874791775301926,
+                "fp": -21
+              }
+            },
+            "Kotak": {
+              "fedavg": {
+                "emerging": 0.04999999999999999,
+                "known": -0.03999999999999998,
+                "ap": 0.005479827499028311,
+                "fp": -9
+              },
+              "withheld": {
+                "emerging": 0.25,
+                "known": 0.0,
+                "ap": 0.06696961621979752,
+                "fp": -11
+              }
+            }
+          },
+          "source_recalls": {
+            "fedavg": {
+              "SBI": {
+                "target_pattern": "possible_account_takeover",
+                "count": 15,
+                "detected": 0,
+                "recall_at_op": 0.0,
+                "mean_prob": 0.5134868711233139,
+                "emerging_ap": 0.015225248006962,
+                "emerging_recall_at_2pct_fpr": 0.13333333333333333
+              },
+              "HDFC": {
+                "target_pattern": "possible_account_takeover",
+                "count": 9,
+                "detected": 1,
+                "recall_at_op": 0.1111111111111111,
+                "mean_prob": 0.4070834219455719,
+                "emerging_ap": 0.010602018191874368,
+                "emerging_recall_at_2pct_fpr": 0.2222222222222222
+              }
+            },
+            "boost": {
+              "SBI": {
+                "target_pattern": "possible_account_takeover",
+                "count": 15,
+                "detected": 6,
+                "recall_at_op": 0.4,
+                "mean_prob": 0.556655549009641,
+                "emerging_ap": 0.0252745626401548,
+                "emerging_recall_at_2pct_fpr": 0.4
+              },
+              "HDFC": {
+                "target_pattern": "possible_account_takeover",
+                "count": 9,
+                "detected": 3,
+                "recall_at_op": 0.3333333333333333,
+                "mean_prob": 0.5059381243255403,
+                "emerging_ap": 0.019943330011657812,
+                "emerging_recall_at_2pct_fpr": 0.3333333333333333
+              }
+            },
+            "withheld": {
+              "SBI": {
+                "target_pattern": "possible_account_takeover",
+                "count": 15,
+                "detected": 0,
+                "recall_at_op": 0.0,
+                "mean_prob": 0.22589956764131786,
+                "emerging_ap": 0.00479812765541215,
+                "emerging_recall_at_2pct_fpr": 0.0
+              },
+              "HDFC": {
+                "target_pattern": "possible_account_takeover",
+                "count": 9,
+                "detected": 0,
+                "recall_at_op": 0.0,
+                "mean_prob": 0.15051819038732597,
+                "emerging_ap": 0.00299451491228992,
+                "emerging_recall_at_2pct_fpr": 0.0
+              }
+            }
+          },
+          "mule_network": {
+            "fedavg": {
+              "Axis": {
+                "count": 1,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.5064088702201843
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.48115719109773636
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4745124354958534
+              }
+            },
+            "boost": {
+              "Axis": {
+                "count": 1,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.5195232033729553
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4776693284511566
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.46927718818187714
+              }
+            },
+            "withheld": {
+              "Axis": {
+                "count": 1,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.46347856521606445
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.41591261327266693
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.3775458037853241
+              }
+            }
+          },
+          "seconds": 23.485131799996452
+        },
+        "44": {
+          "arms": {
+            "fedavg": {
+              "macro_emerging": 0.15113122171945703,
+              "pooled_emerging": 0.16,
+              "worst_emerging": 0.07692307692307693,
+              "recipient_ap": 0.4222345423658266,
+              "known_recall": 0.35070553221288514,
+              "macro_fpr": 0.017601969158786854,
+              "pooled_fpr": 0.016204633721708852,
+              "fp": 121,
+              "genuine": 7467,
+              "emerging_tp": 8,
+              "emerging_n": 50,
+              "tp": 67,
+              "positive": 161
+            },
+            "boost": {
+              "macro_emerging": 0.29751131221719457,
+              "pooled_emerging": 0.3,
+              "worst_emerging": 0.23076923076923078,
+              "recipient_ap": 0.4205843853833282,
+              "known_recall": 0.347530929038282,
+              "macro_fpr": 0.018426952650542304,
+              "pooled_fpr": 0.017008169278157226,
+              "fp": 127,
+              "genuine": 7467,
+              "emerging_tp": 15,
+              "emerging_n": 50,
+              "tp": 73,
+              "positive": 161
+            },
+            "withheld": {
+              "macro_emerging": 0.016666666666666666,
+              "pooled_emerging": 0.02,
+              "worst_emerging": 0.0,
+              "recipient_ap": 0.37286723799168464,
+              "known_recall": 0.347530929038282,
+              "macro_fpr": 0.017873361840940644,
+              "pooled_fpr": 0.01566894335074327,
+              "fp": 117,
+              "genuine": 7467,
+              "emerging_tp": 1,
+              "emerging_n": 50,
+              "tp": 59,
+              "positive": 161
+            }
+          },
+          "contrasts": {
+            "fedavg": {
+              "deltas": {
+                "macro_emerging": 0.14638009049773754,
+                "pooled_emerging": 0.13999999999999999,
+                "worst_emerging": 0.15384615384615385,
+                "recipient_ap": -0.0016501569824983742,
+                "known_recall": -0.0031746031746031633,
+                "macro_fpr": 0.0008249834917554502,
+                "pooled_fpr": 0.0008035355564483745,
+                "fp": 6,
+                "genuine": 0,
+                "emerging_tp": 7,
+                "emerging_n": 0,
+                "tp": 6,
+                "positive": 0
+              },
+              "campaign_bootstrap": {
+                "campaigns": 34,
+                "per_bank": {
+                  "Axis": 10,
+                  "ICICI": 10,
+                  "Kotak": 14
+                },
+                "macro_valid_draws": 1000,
+                "pooled_draws": 1000,
+                "macro_ci95": [
+                  0.06577146042363434,
+                  0.22686838624338623
+                ],
+                "pooled_ci95": [
+                  0.06382978723404255,
+                  0.22227011494252868
+                ]
+              }
+            },
+            "withheld": {
+              "deltas": {
+                "macro_emerging": 0.2808446455505279,
+                "pooled_emerging": 0.27999999999999997,
+                "worst_emerging": 0.23076923076923078,
+                "recipient_ap": 0.047717147391643566,
+                "known_recall": 0.0,
+                "macro_fpr": 0.0005535908096016597,
+                "pooled_fpr": 0.0013392259274139576,
+                "fp": 10,
+                "genuine": 0,
+                "emerging_tp": 14,
+                "emerging_n": 0,
+                "tp": 14,
+                "positive": 0
+              },
+              "campaign_bootstrap": {
+                "campaigns": 34,
+                "per_bank": {
+                  "Axis": 10,
+                  "ICICI": 10,
+                  "Kotak": 14
+                },
+                "macro_valid_draws": 1000,
+                "pooled_draws": 1000,
+                "macro_ci95": [
+                  0.1901948535926864,
+                  0.35678210678210676
+                ],
+                "pooled_ci95": [
+                  0.1859871855719032,
+                  0.3621081504702194
+                ]
+              }
+            }
+          },
+          "guards": {
+            "fpr": {
+              "value": 0.018426952650542304,
+              "passed": true,
+              "legacy_rounded_passed": true
+            },
+            "known": {
+              "Axis": {
+                "known_r8_minus_own_r4": 0.0,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "ICICI": {
+                "known_r8_minus_own_r4": 0.0,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "Kotak": {
+                "known_r8_minus_own_r4": 0.0,
+                "passed": true,
+                "legacy_rounded_passed": true
+              }
+            },
+            "directional": {
+              "gain": 0.14638009049773754,
+              "passed": true
+            }
+          },
+          "bank_delta": {
+            "Axis": {
+              "fedavg": {
+                "emerging": 0.2352941176470588,
+                "known": 0.0,
+                "ap": 0.01830394322470852,
+                "fp": 13
+              },
+              "withheld": {
+                "emerging": 0.4117647058823529,
+                "known": 0.0,
+                "ap": 0.09575819814153397,
+                "fp": 4
+              }
+            },
+            "ICICI": {
+              "fedavg": {
+                "emerging": 0.15384615384615385,
+                "known": -0.00952380952380949,
+                "ap": -0.01140240508041579,
+                "fp": -3
+              },
+              "withheld": {
+                "emerging": 0.23076923076923078,
+                "known": 0.0,
+                "ap": 0.0026871242606876233,
+                "fp": 9
+              }
+            },
+            "Kotak": {
+              "fedavg": {
+                "emerging": 0.04999999999999999,
+                "known": 0.0,
+                "ap": -0.01185200909178774,
+                "fp": -4
+              },
+              "withheld": {
+                "emerging": 0.2,
+                "known": 0.0,
+                "ap": 0.04470611977270911,
+                "fp": -3
+              }
+            }
+          },
+          "source_recalls": {
+            "fedavg": {
+              "SBI": {
+                "target_pattern": "possible_account_takeover",
+                "count": 15,
+                "detected": 3,
+                "recall_at_op": 0.2,
+                "mean_prob": 0.4788727144400279,
+                "emerging_ap": 0.014481397946045464,
+                "emerging_recall_at_2pct_fpr": 0.2
+              },
+              "HDFC": {
+                "target_pattern": "possible_account_takeover",
+                "count": 9,
+                "detected": 1,
+                "recall_at_op": 0.1111111111111111,
+                "mean_prob": 0.35201291739940643,
+                "emerging_ap": 0.008687429892692673,
+                "emerging_recall_at_2pct_fpr": 0.1111111111111111
+              }
+            },
+            "boost": {
+              "SBI": {
+                "target_pattern": "possible_account_takeover",
+                "count": 15,
+                "detected": 0,
+                "recall_at_op": 0.0,
+                "mean_prob": 0.5267243186632792,
+                "emerging_ap": 0.02292690013988993,
+                "emerging_recall_at_2pct_fpr": 0.4
+              },
+              "HDFC": {
+                "target_pattern": "possible_account_takeover",
+                "count": 9,
+                "detected": 3,
+                "recall_at_op": 0.3333333333333333,
+                "mean_prob": 0.4538920207156075,
+                "emerging_ap": 0.017404579530218147,
+                "emerging_recall_at_2pct_fpr": 0.3333333333333333
+              }
+            },
+            "withheld": {
+              "SBI": {
+                "target_pattern": "possible_account_takeover",
+                "count": 15,
+                "detected": 0,
+                "recall_at_op": 0.0,
+                "mean_prob": 0.2855496604616443,
+                "emerging_ap": 0.00649635538095421,
+                "emerging_recall_at_2pct_fpr": 0.0
+              },
+              "HDFC": {
+                "target_pattern": "possible_account_takeover",
+                "count": 9,
+                "detected": 0,
+                "recall_at_op": 0.0,
+                "mean_prob": 0.1794831968533496,
+                "emerging_ap": 0.002658474003987417,
+                "emerging_recall_at_2pct_fpr": 0.0
+              }
+            }
+          },
+          "mule_network": {
+            "fedavg": {
+              "Axis": {
+                "count": 1,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.46452000737190247
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.40868860483169556
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.42911460995674133
+              }
+            },
+            "boost": {
+              "Axis": {
+                "count": 1,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4753897786140442
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.46203751862049103
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.44040559977293015
+              }
+            },
+            "withheld": {
+              "Axis": {
+                "count": 1,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.5332403182983398
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.5286659076809883
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.42147422581911087
+              }
+            }
+          },
+          "seconds": 23.4521464999998
+        }
+      },
+      "final_seed_variation": {
+        "fedavg": {
+          "macro_emerging": {
+            "mean": 0.15113122171945703,
+            "sample_sd": 0.0196078431372549
+          },
+          "pooled_emerging": {
+            "mean": 0.16,
+            "sample_sd": 0.01999999999999999
+          },
+          "worst_emerging": {
+            "mean": 0.07692307692307693,
+            "sample_sd": 0.0
+          },
+          "recipient_ap": {
+            "mean": 0.4205895780353172,
+            "sample_sd": 0.0029548282946847576
+          },
+          "known_recall": {
+            "mean": 0.35806002956738253,
+            "sample_sd": 0.006428734729129775
+          },
+          "macro_fpr": {
+            "mean": 0.01609232775937597,
+            "sample_sd": 0.0013437670081990632
+          },
+          "pooled_fpr": {
+            "mean": 0.014910048658542029,
+            "sample_sd": 0.0015052645239129825
+          }
+        },
+        "boost": {
+          "macro_emerging": {
+            "mean": 0.2909753645047763,
+            "sample_sd": 0.011320593513522065
+          },
+          "pooled_emerging": {
+            "mean": 0.29333333333333333,
+            "sample_sd": 0.011547005383792493
+          },
+          "worst_emerging": {
+            "mean": 0.23076923076923078,
+            "sample_sd": 0.0
+          },
+          "recipient_ap": {
+            "mean": 0.4284594722184986,
+            "sample_sd": 0.007335320960099994
+          },
+          "known_recall": {
+            "mean": 0.347530929038282,
+            "sample_sd": 0.0
+          },
+          "macro_fpr": {
+            "mean": 0.014752997551178013,
+            "sample_sd": 0.003290747689786652
+          },
+          "pooled_fpr": {
+            "mean": 0.014508280880317843,
+            "sample_sd": 0.002309274971006217
+          }
+        },
+        "withheld": {
+          "macro_emerging": {
+            "mean": 0.005555555555555556,
+            "sample_sd": 0.009622504486493762
+          },
+          "pooled_emerging": {
+            "mean": 0.006666666666666667,
+            "sample_sd": 0.011547005383792516
+          },
+          "worst_emerging": {
+            "mean": 0.0,
+            "sample_sd": 0.0
+          },
+          "recipient_ap": {
+            "mean": 0.3788054672733169,
+            "sample_sd": 0.006498002094637993
+          },
+          "known_recall": {
+            "mean": 0.361552093059446,
+            "sample_sd": 0.013523151237176788
+          },
+          "macro_fpr": {
+            "mean": 0.019706423811323814,
+            "sample_sd": 0.0023688111713432935
+          },
+          "pooled_fpr": {
+            "mean": 0.018659881255301103,
+            "sample_sd": 0.002947311430783281
+          }
+        }
+      },
+      "final_minus_development": {
+        "101": {
+          "fedavg": {
+            "macro_emerging": -0.08027187810469541,
+            "pooled_emerging": -0.06839506172839505,
+            "worst_emerging": -0.10728744939271254,
+            "recipient_ap": -0.038146154160462686,
+            "known_recall": -0.04801898537192656,
+            "macro_fpr": 0.004649858620608823,
+            "pooled_fpr": 0.003990663379491071
+          },
+          "boost": {
+            "macro_emerging": 0.016428274168212298,
+            "pooled_emerging": 0.02172839506172841,
+            "worst_emerging": 0.0026990553306343035,
+            "recipient_ap": -0.04633444748178239,
+            "known_recall": -0.04799253034547152,
+            "macro_fpr": 0.005845450679384405,
+            "pooled_fpr": 0.0058806184376109134
+          },
+          "withheld": {
+            "macro_emerging": -0.020535312640575797,
+            "pooled_emerging": -0.01802469135802469,
+            "worst_emerging": 0.0,
+            "recipient_ap": -0.014006202092124831,
+            "known_recall": -0.048971366324307486,
+            "macro_fpr": 0.009206418413665261,
+            "pooled_fpr": 0.008099981911362936
+          }
+        },
+        "102": {
+          "fedavg": {
+            "macro_emerging": -0.017611147022911722,
+            "pooled_emerging": -0.017419354838709683,
+            "worst_emerging": 0.012820512820512817,
+            "recipient_ap": -0.009739534447372966,
+            "known_recall": -0.09924215898480604,
+            "macro_fpr": -0.0001414067407236909,
+            "pooled_fpr": 0.0004446398535105818
+          },
+          "boost": {
+            "macro_emerging": 0.038187411716823494,
+            "pooled_emerging": 0.029892473118279583,
+            "worst_emerging": 0.052991452991453,
+            "recipient_ap": -0.022013841795746503,
+            "known_recall": -0.1187990372916844,
+            "macro_fpr": 0.001191641775689643,
+            "pooled_fpr": 0.0032773734229952917
+          },
+          "withheld": {
+            "macro_emerging": -0.007264957264957266,
+            "pooled_emerging": -0.009462365591397848,
+            "worst_emerging": 0.0,
+            "recipient_ap": -0.000976812171186947,
+            "known_recall": -0.12005565104829813,
+            "macro_fpr": 0.00854464479100145,
+            "pooled_fpr": 0.007923133726100744
+          }
+        }
+      }
+    },
+    "emerging_rapid_burst_hdfc_allbanks_v2": {
+      "seeds": {
+        "42": {
+          "arms": {
+            "fedavg": {
+              "macro_emerging": 0.34879785247432304,
+              "pooled_emerging": 0.35185185185185186,
+              "worst_emerging": 0.3125,
+              "recipient_ap": 0.24940911426781964,
+              "known_recall": 0.16654725992961286,
+              "macro_fpr": 0.010529394203536966,
+              "pooled_fpr": 0.011789622308506883,
+              "fp": 167,
+              "genuine": 14165,
+              "emerging_tp": 19,
+              "emerging_n": 54,
+              "tp": 61,
+              "positive": 211
+            },
+            "boost": {
+              "macro_emerging": 0.6841736694677871,
+              "pooled_emerging": 0.6851851851851852,
+              "worst_emerging": 0.5882352941176471,
+              "recipient_ap": 0.2856619099891744,
+              "known_recall": 0.16208297421532714,
+              "macro_fpr": 0.014433614729634957,
+              "pooled_fpr": 0.013483939286974939,
+              "fp": 191,
+              "genuine": 14165,
+              "emerging_tp": 37,
+              "emerging_n": 54,
+              "tp": 79,
+              "positive": 211
+            },
+            "withheld": {
+              "macro_emerging": 0.20564892623716152,
+              "pooled_emerging": 0.2037037037037037,
+              "worst_emerging": 0.17647058823529413,
+              "recipient_ap": 0.21149800395257928,
+              "known_recall": 0.16654725992961286,
+              "macro_fpr": 0.008525013679554607,
+              "pooled_fpr": 0.009812919166960818,
+              "fp": 139,
+              "genuine": 14165,
+              "emerging_tp": 11,
+              "emerging_n": 54,
+              "tp": 50,
+              "positive": 211
+            }
+          },
+          "contrasts": {
+            "fedavg": {
+              "deltas": {
+                "macro_emerging": 0.3353758169934641,
+                "pooled_emerging": 0.33333333333333337,
+                "worst_emerging": 0.2757352941176471,
+                "recipient_ap": 0.03625279572135476,
+                "known_recall": -0.004464285714285726,
+                "macro_fpr": 0.0039042205260979915,
+                "pooled_fpr": 0.0016943169784680561,
+                "fp": 24,
+                "genuine": 0,
+                "emerging_tp": 18,
+                "emerging_n": 0,
+                "tp": 18,
+                "positive": 0
+              },
+              "campaign_bootstrap": {
+                "campaigns": 10,
+                "per_bank": {
+                  "Axis": 3,
+                  "ICICI": 4,
+                  "Kotak": 3,
+                  "SBI": 0
+                },
+                "intervals": null
+              }
+            },
+            "withheld": {
+              "deltas": {
+                "macro_emerging": 0.4785247432306256,
+                "pooled_emerging": 0.4814814814814815,
+                "worst_emerging": 0.4117647058823529,
+                "recipient_ap": 0.07416390603659512,
+                "known_recall": -0.004464285714285726,
+                "macro_fpr": 0.005908601050080351,
+                "pooled_fpr": 0.0036710201200141207,
+                "fp": 52,
+                "genuine": 0,
+                "emerging_tp": 26,
+                "emerging_n": 0,
+                "tp": 29,
+                "positive": 0
+              },
+              "campaign_bootstrap": {
+                "campaigns": 10,
+                "per_bank": {
+                  "Axis": 3,
+                  "ICICI": 4,
+                  "Kotak": 3,
+                  "SBI": 0
+                },
+                "intervals": null
+              }
+            }
+          },
+          "guards": {
+            "fpr": {
+              "value": 0.014433614729634957,
+              "passed": true,
+              "legacy_rounded_passed": true
+            },
+            "known": {
+              "Axis": {
+                "known_r8_minus_own_r4": 0.0,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "ICICI": {
+                "known_r8_minus_own_r4": 0.01785714285714285,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "Kotak": {
+                "known_r8_minus_own_r4": 0.04999999999999999,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "SBI": {
+                "known_r8_minus_own_r4": 0.009259259259259245,
+                "passed": true,
+                "legacy_rounded_passed": true
+              }
+            },
+            "directional": {
+              "gain": 0.3353758169934641,
+              "passed": true
+            }
+          },
+          "bank_delta": {
+            "Axis": {
+              "fedavg": {
+                "emerging": 0.4375,
+                "known": 0.0,
+                "ap": 0.05847813159540993,
+                "fp": 17
+              },
+              "withheld": {
+                "emerging": 0.5,
+                "known": 0.0,
+                "ap": 0.10958906810849461,
+                "fp": 16
+              }
+            },
+            "ICICI": {
+              "fedavg": {
+                "emerging": 0.33333333333333337,
+                "known": -0.017857142857142877,
+                "ap": 0.04484307740542426,
+                "fp": 9
+              },
+              "withheld": {
+                "emerging": 0.5238095238095238,
+                "known": -0.017857142857142877,
+                "ap": 0.0769516709864762,
+                "fp": 11
+              }
+            },
+            "Kotak": {
+              "fedavg": {
+                "emerging": 0.23529411764705882,
+                "known": 0.0,
+                "ap": 0.06617203209484329,
+                "fp": 8
+              },
+              "withheld": {
+                "emerging": 0.4117647058823529,
+                "known": 0.0,
+                "ap": 0.15280710343520798,
+                "fp": 14
+              }
+            },
+            "SBI": {
+              "fedavg": {
+                "emerging": null,
+                "known": 0.0,
+                "ap": -0.024482058210258464,
+                "fp": -10
+              },
+              "withheld": {
+                "emerging": null,
+                "known": 0.0,
+                "ap": -0.042692218383798386,
+                "fp": 11
+              }
+            }
+          },
+          "source_recalls": {
+            "fedavg": {
+              "HDFC": {
+                "target_pattern": "rapid_burst",
+                "count": 22,
+                "detected": 8,
+                "recall_at_op": 0.36363636363636365,
+                "mean_prob": 0.4616268022324551,
+                "emerging_ap": 0.08814423955314397,
+                "emerging_recall_at_2pct_fpr": 0.4090909090909091
+              }
+            },
+            "boost": {
+              "HDFC": {
+                "target_pattern": "rapid_burst",
+                "count": 22,
+                "detected": 17,
+                "recall_at_op": 0.7727272727272727,
+                "mean_prob": 0.7810998047617349,
+                "emerging_ap": 0.22448179721916411,
+                "emerging_recall_at_2pct_fpr": 0.7727272727272727
+              }
+            },
+            "withheld": {
+              "HDFC": {
+                "target_pattern": "rapid_burst",
+                "count": 22,
+                "detected": 5,
+                "recall_at_op": 0.22727272727272727,
+                "mean_prob": 0.3222610333316218,
+                "emerging_ap": 0.06288823885444891,
+                "emerging_recall_at_2pct_fpr": 0.2727272727272727
+              }
+            }
+          },
+          "mule_network": {
+            "fedavg": {
+              "Axis": {
+                "count": 1,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.467597633600235
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.48998984694480896
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.45114947110414505
+              },
+              "SBI": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.43813257416089374
+              }
+            },
+            "boost": {
+              "Axis": {
+                "count": 1,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.5793404579162598
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.5503355786204338
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.43730100244283676
+              },
+              "SBI": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.5206816295782725
+              }
+            },
+            "withheld": {
+              "Axis": {
+                "count": 1,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.5086311101913452
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.47457458078861237
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4157430976629257
+              },
+              "SBI": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4473203718662262
+              }
+            }
+          },
+          "seconds": 23.517108299998654
+        },
+        "43": {
+          "arms": {
+            "fedavg": {
+              "macro_emerging": 0.3696311858076564,
+              "pooled_emerging": 0.37037037037037035,
+              "worst_emerging": 0.35294117647058826,
+              "recipient_ap": 0.2342552774282801,
+              "known_recall": 0.16208297421532714,
+              "macro_fpr": 0.012016429555112944,
+              "pooled_fpr": 0.01291916696081892,
+              "fp": 183,
+              "genuine": 14165,
+              "emerging_tp": 20,
+              "emerging_n": 54,
+              "tp": 60,
+              "positive": 211
+            },
+            "boost": {
+              "macro_emerging": 0.5568977591036415,
+              "pooled_emerging": 0.5555555555555556,
+              "worst_emerging": 0.4117647058823529,
+              "recipient_ap": 0.27015563707606244,
+              "known_recall": 0.15895797421532715,
+              "macro_fpr": 0.014181029910925956,
+              "pooled_fpr": 0.014331097776208966,
+              "fp": 203,
+              "genuine": 14165,
+              "emerging_tp": 30,
+              "emerging_n": 54,
+              "tp": 71,
+              "positive": 211
+            },
+            "withheld": {
+              "macro_emerging": 0.1848155929038282,
+              "pooled_emerging": 0.18518518518518517,
+              "worst_emerging": 0.17647058823529413,
+              "recipient_ap": 0.2068839400477064,
+              "known_recall": 0.16208297421532714,
+              "macro_fpr": 0.007571977906005973,
+              "pooled_fpr": 0.008542181433109778,
+              "fp": 121,
+              "genuine": 14165,
+              "emerging_tp": 10,
+              "emerging_n": 54,
+              "tp": 48,
+              "positive": 211
+            }
+          },
+          "contrasts": {
+            "fedavg": {
+              "deltas": {
+                "macro_emerging": 0.18726657329598506,
+                "pooled_emerging": 0.18518518518518523,
+                "worst_emerging": 0.05882352941176466,
+                "recipient_ap": 0.03590035964778235,
+                "known_recall": -0.003124999999999989,
+                "macro_fpr": 0.002164600355813012,
+                "pooled_fpr": 0.0014119308153900459,
+                "fp": 20,
+                "genuine": 0,
+                "emerging_tp": 10,
+                "emerging_n": 0,
+                "tp": 11,
+                "positive": 0
+              },
+              "campaign_bootstrap": {
+                "campaigns": 10,
+                "per_bank": {
+                  "Axis": 3,
+                  "ICICI": 4,
+                  "Kotak": 3,
+                  "SBI": 0
+                },
+                "intervals": null
+              }
+            },
+            "withheld": {
+              "deltas": {
+                "macro_emerging": 0.37208216619981327,
+                "pooled_emerging": 0.3703703703703704,
+                "worst_emerging": 0.2352941176470588,
+                "recipient_ap": 0.06327169702835603,
+                "known_recall": -0.003124999999999989,
+                "macro_fpr": 0.006609052004919983,
+                "pooled_fpr": 0.005788916343099188,
+                "fp": 82,
+                "genuine": 0,
+                "emerging_tp": 20,
+                "emerging_n": 0,
+                "tp": 23,
+                "positive": 0
+              },
+              "campaign_bootstrap": {
+                "campaigns": 10,
+                "per_bank": {
+                  "Axis": 3,
+                  "ICICI": 4,
+                  "Kotak": 3,
+                  "SBI": 0
+                },
+                "intervals": null
+              }
+            }
+          },
+          "guards": {
+            "fpr": {
+              "value": 0.014181029910925956,
+              "passed": true,
+              "legacy_rounded_passed": true
+            },
+            "known": {
+              "Axis": {
+                "known_r8_minus_own_r4": 0.0,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "ICICI": {
+                "known_r8_minus_own_r4": 0.03708791208791207,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "Kotak": {
+                "known_r8_minus_own_r4": 0.03750000000000003,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "SBI": {
+                "known_r8_minus_own_r4": 0.025925925925925936,
+                "passed": true,
+                "legacy_rounded_passed": true
+              }
+            },
+            "directional": {
+              "gain": 0.18726657329598506,
+              "passed": true
+            }
+          },
+          "bank_delta": {
+            "Axis": {
+              "fedavg": {
+                "emerging": 0.3125,
+                "known": 0.0,
+                "ap": 0.05807379706919469,
+                "fp": 15
+              },
+              "withheld": {
+                "emerging": 0.5,
+                "known": 0.0,
+                "ap": 0.08598719735298788,
+                "fp": 29
+              }
+            },
+            "ICICI": {
+              "fedavg": {
+                "emerging": 0.19047619047619047,
+                "known": 0.0,
+                "ap": 0.0381755655471612,
+                "fp": 13
+              },
+              "withheld": {
+                "emerging": 0.38095238095238093,
+                "known": 0.0,
+                "ap": 0.07614249482122415,
+                "fp": 32
+              }
+            },
+            "Kotak": {
+              "fedavg": {
+                "emerging": 0.05882352941176466,
+                "known": -0.012499999999999956,
+                "ap": 0.06827746381926586,
+                "fp": -1
+              },
+              "withheld": {
+                "emerging": 0.2352941176470588,
+                "known": -0.012499999999999956,
+                "ap": 0.1352250188094749,
+                "fp": 2
+              }
+            },
+            "SBI": {
+              "fedavg": {
+                "emerging": null,
+                "known": 0.0,
+                "ap": -0.02092538784449227,
+                "fp": -7
+              },
+              "withheld": {
+                "emerging": null,
+                "known": 0.0,
+                "ap": -0.044267922870262724,
+                "fp": 19
+              }
+            }
+          },
+          "source_recalls": {
+            "fedavg": {
+              "HDFC": {
+                "target_pattern": "rapid_burst",
+                "count": 22,
+                "detected": 8,
+                "recall_at_op": 0.36363636363636365,
+                "mean_prob": 0.4219173612178896,
+                "emerging_ap": 0.08420778834192837,
+                "emerging_recall_at_2pct_fpr": 0.36363636363636365
+              }
+            },
+            "boost": {
+              "HDFC": {
+                "target_pattern": "rapid_burst",
+                "count": 22,
+                "detected": 12,
+                "recall_at_op": 0.5454545454545454,
+                "mean_prob": 0.6500604565848004,
+                "emerging_ap": 0.133810209195719,
+                "emerging_recall_at_2pct_fpr": 0.5454545454545454
+              }
+            },
+            "withheld": {
+              "HDFC": {
+                "target_pattern": "rapid_burst",
+                "count": 22,
+                "detected": 4,
+                "recall_at_op": 0.18181818181818182,
+                "mean_prob": 0.2763678201094431,
+                "emerging_ap": 0.039317623652629,
+                "emerging_recall_at_2pct_fpr": 0.22727272727272727
+              }
+            }
+          },
+          "mule_network": {
+            "fedavg": {
+              "Axis": {
+                "count": 1,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.5053092241287231
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.5270712301135063
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.46548113226890564
+              },
+              "SBI": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4732867081960042
+              }
+            },
+            "boost": {
+              "Axis": {
+                "count": 1,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.48366743326187134
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.492831252515316
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4139855280518532
+              },
+              "SBI": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.47111785411834717
+              }
+            },
+            "withheld": {
+              "Axis": {
+                "count": 1,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.5407208204269409
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.5147729814052582
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4410021975636482
+              },
+              "SBI": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4854199488957723
+              }
+            }
+          },
+          "seconds": 23.464369699999224
+        },
+        "44": {
+          "arms": {
+            "fedavg": {
+              "macro_emerging": 0.34879785247432304,
+              "pooled_emerging": 0.35185185185185186,
+              "worst_emerging": 0.3125,
+              "recipient_ap": 0.25437638054880995,
+              "known_recall": 0.16208297421532714,
+              "macro_fpr": 0.010083682190917629,
+              "pooled_fpr": 0.011154253441581363,
+              "fp": 158,
+              "genuine": 14165,
+              "emerging_tp": 19,
+              "emerging_n": 54,
+              "tp": 60,
+              "positive": 211
+            },
+            "boost": {
+              "macro_emerging": 0.5164565826330532,
+              "pooled_emerging": 0.5185185185185185,
+              "worst_emerging": 0.35294117647058826,
+              "recipient_ap": 0.26931446732692316,
+              "known_recall": 0.16208297421532714,
+              "macro_fpr": 0.014756464385268326,
+              "pooled_fpr": 0.015319449346981998,
+              "fp": 217,
+              "genuine": 14165,
+              "emerging_tp": 28,
+              "emerging_n": 54,
+              "tp": 70,
+              "positive": 211
+            },
+            "withheld": {
+              "macro_emerging": 0.20068860877684408,
+              "pooled_emerging": 0.2037037037037037,
+              "worst_emerging": 0.17647058823529413,
+              "recipient_ap": 0.21495106873033076,
+              "known_recall": 0.16116976705212,
+              "macro_fpr": 0.010111140131979115,
+              "pooled_fpr": 0.013483939286974939,
+              "fp": 191,
+              "genuine": 14165,
+              "emerging_tp": 11,
+              "emerging_n": 54,
+              "tp": 51,
+              "positive": 211
+            }
+          },
+          "contrasts": {
+            "fedavg": {
+              "deltas": {
+                "macro_emerging": 0.16765873015873012,
+                "pooled_emerging": 0.16666666666666663,
+                "worst_emerging": 0.04044117647058826,
+                "recipient_ap": 0.014938086778113202,
+                "known_recall": 0.0,
+                "macro_fpr": 0.004672782194350697,
+                "pooled_fpr": 0.004165195905400635,
+                "fp": 59,
+                "genuine": 0,
+                "emerging_tp": 9,
+                "emerging_n": 0,
+                "tp": 10,
+                "positive": 0
+              },
+              "campaign_bootstrap": {
+                "campaigns": 10,
+                "per_bank": {
+                  "Axis": 3,
+                  "ICICI": 4,
+                  "Kotak": 3,
+                  "SBI": 0
+                },
+                "intervals": null
+              }
+            },
+            "withheld": {
+              "deltas": {
+                "macro_emerging": 0.3157679738562091,
+                "pooled_emerging": 0.31481481481481477,
+                "worst_emerging": 0.17647058823529413,
+                "recipient_ap": 0.054363398596592394,
+                "known_recall": 0.0009132071632071415,
+                "macro_fpr": 0.004645324253289212,
+                "pooled_fpr": 0.0018355100600070586,
+                "fp": 26,
+                "genuine": 0,
+                "emerging_tp": 17,
+                "emerging_n": 0,
+                "tp": 19,
+                "positive": 0
+              },
+              "campaign_bootstrap": {
+                "campaigns": 10,
+                "per_bank": {
+                  "Axis": 3,
+                  "ICICI": 4,
+                  "Kotak": 3,
+                  "SBI": 0
+                },
+                "intervals": null
+              }
+            }
+          },
+          "guards": {
+            "fpr": {
+              "value": 0.014756464385268326,
+              "passed": true,
+              "legacy_rounded_passed": true
+            },
+            "known": {
+              "Axis": {
+                "known_r8_minus_own_r4": 0.0,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "ICICI": {
+                "known_r8_minus_own_r4": 0.01785714285714285,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "Kotak": {
+                "known_r8_minus_own_r4": 0.04999999999999999,
+                "passed": true,
+                "legacy_rounded_passed": true
+              },
+              "SBI": {
+                "known_r8_minus_own_r4": 0.025925925925925936,
+                "passed": true,
+                "legacy_rounded_passed": true
+              }
+            },
+            "directional": {
+              "gain": 0.16765873015873012,
+              "passed": true
+            }
+          },
+          "bank_delta": {
+            "Axis": {
+              "fedavg": {
+                "emerging": 0.3125,
+                "known": 0.0,
+                "ap": 0.026349275079774193,
+                "fp": 16
+              },
+              "withheld": {
+                "emerging": 0.4375,
+                "known": 0.0,
+                "ap": 0.06727214037232798,
+                "fp": 22
+              }
+            },
+            "ICICI": {
+              "fedavg": {
+                "emerging": 0.19047619047619047,
+                "known": 0.0,
+                "ap": 0.03776511045843145,
+                "fp": 42
+              },
+              "withheld": {
+                "emerging": 0.3333333333333333,
+                "known": -0.03708791208791212,
+                "ap": 0.07415418259651721,
+                "fp": 12
+              }
+            },
+            "Kotak": {
+              "fedavg": {
+                "emerging": 0.0,
+                "known": 0.0,
+                "ap": 0.0322363241895115,
+                "fp": 1
+              },
+              "withheld": {
+                "emerging": 0.17647058823529413,
+                "known": 0.04999999999999999,
+                "ap": 0.12771646410074922,
+                "fp": 9
+              }
+            },
+            "SBI": {
+              "fedavg": {
+                "emerging": null,
+                "known": 0.0,
+                "ap": -0.03659836261526417,
+                "fp": 0
+              },
+              "withheld": {
+                "emerging": null,
+                "known": -0.009259259259259245,
+                "ap": -0.05168919268322468,
+                "fp": -17
+              }
+            }
+          },
+          "source_recalls": {
+            "fedavg": {
+              "HDFC": {
+                "target_pattern": "rapid_burst",
+                "count": 22,
+                "detected": 7,
+                "recall_at_op": 0.3181818181818182,
+                "mean_prob": 0.4252652169141749,
+                "emerging_ap": 0.08965627469631585,
+                "emerging_recall_at_2pct_fpr": 0.36363636363636365
+              }
+            },
+            "boost": {
+              "HDFC": {
+                "target_pattern": "rapid_burst",
+                "count": 22,
+                "detected": 13,
+                "recall_at_op": 0.5909090909090909,
+                "mean_prob": 0.6920232349498705,
+                "emerging_ap": 0.13728923620072772,
+                "emerging_recall_at_2pct_fpr": 0.5909090909090909
+              }
+            },
+            "withheld": {
+              "HDFC": {
+                "target_pattern": "rapid_burst",
+                "count": 22,
+                "detected": 4,
+                "recall_at_op": 0.18181818181818182,
+                "mean_prob": 0.28400448212636964,
+                "emerging_ap": 0.03890016962129642,
+                "emerging_recall_at_2pct_fpr": 0.18181818181818182
+              }
+            }
+          },
+          "mule_network": {
+            "fedavg": {
+              "Axis": {
+                "count": 1,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4427090287208557
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.41484370827674866
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4205910712480545
+              },
+              "SBI": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.39235547184944153
+              }
+            },
+            "boost": {
+              "Axis": {
+                "count": 1,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.5483686327934265
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.6214183568954468
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4961385875940323
+              },
+              "SBI": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.5523740847905477
+              }
+            },
+            "withheld": {
+              "Axis": {
+                "count": 1,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.48690077662467957
+              },
+              "ICICI": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.4531002640724182
+              },
+              "Kotak": {
+                "count": 4,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.3966098353266716
+              },
+              "SBI": {
+                "count": 3,
+                "detected": 0,
+                "recall": 0.0,
+                "mean_prob": 0.46729177236557007
+              }
+            }
+          },
+          "seconds": 23.24157909999849
+        }
+      },
+      "final_seed_variation": {
+        "fedavg": {
+          "macro_emerging": {
+            "mean": 0.3557422969187675,
+            "sample_sd": 0.012028130608117225
+          },
+          "pooled_emerging": {
+            "mean": 0.35802469135802467,
+            "sample_sd": 0.010691671651659719
+          },
+          "worst_emerging": {
+            "mean": 0.32598039215686275,
+            "sample_sd": 0.02334872412163929
+          },
+          "recipient_ap": {
+            "mean": 0.24601359074830323,
+            "sample_sd": 0.010481501928418513
+          },
+          "known_recall": {
+            "mean": 0.16357106945342237,
+            "sample_sd": 0.002577456558882265
+          },
+          "macro_fpr": {
+            "mean": 0.01087650198318918,
+            "sample_sd": 0.0010120478997914582
+          },
+          "pooled_fpr": {
+            "mean": 0.01195434757030239,
+            "sample_sd": 0.0008939131621707297
+          }
+        },
+        "boost": {
+          "macro_emerging": {
+            "mean": 0.585842670401494,
+            "sample_sd": 0.08752491771840082
+          },
+          "pooled_emerging": {
+            "mean": 0.5864197530864198,
+            "sample_sd": 0.08751510418986315
+          },
+          "worst_emerging": {
+            "mean": 0.45098039215686275,
+            "sample_sd": 0.12245094114506663
+          },
+          "recipient_ap": {
+            "mean": 0.27504400479738667,
+            "sample_sd": 0.009204989116401033
+          },
+          "known_recall": {
+            "mean": 0.16104130754866047,
+            "sample_sd": 0.0018042195912175742
+          },
+          "macro_fpr": {
+            "mean": 0.01445703634194308,
+            "sample_sd": 0.0002884313393300979
+          },
+          "pooled_fpr": {
+            "mean": 0.014378162136721967,
+            "sample_sd": 0.0009186596680053241
+          }
+        },
+        "withheld": {
+          "macro_emerging": {
+            "mean": 0.19705104263927795,
+            "sample_sd": 0.010882594359725082
+          },
+          "pooled_emerging": {
+            "mean": 0.19753086419753085,
+            "sample_sd": 0.010691671651659736
+          },
+          "worst_emerging": {
+            "mean": 0.17647058823529413,
+            "sample_sd": 0.0
+          },
+          "recipient_ap": {
+            "mean": 0.21111100424353882,
+            "sample_sd": 0.004047464376199399
+          },
+          "known_recall": {
+            "mean": 0.16326666706568665,
+            "sample_sd": 0.002877534358589977
+          },
+          "macro_fpr": {
+            "mean": 0.008736043905846565,
+            "sample_sd": 0.0012826677355257854
+          },
+          "pooled_fpr": {
+            "mean": 0.010613013295681845,
+            "sample_sd": 0.002566194776837856
+          }
+        }
+      },
+      "final_minus_development": {
+        "101": {
+          "fedavg": {
+            "macro_emerging": -0.24425770308123246,
+            "pooled_emerging": -0.24614197530864207,
+            "worst_emerging": -0.15318627450980393,
+            "recipient_ap": -0.1252950834529166,
+            "known_recall": -0.07372976717984461,
+            "macro_fpr": -0.0009443437797378926,
+            "pooled_fpr": 0.00017679141320498665
+          },
+          "boost": {
+            "macro_emerging": -0.18811566293183934,
+            "pooled_emerging": -0.1983024691358024,
+            "worst_emerging": -0.29901960784313725,
+            "recipient_ap": -0.13924357478162097,
+            "known_recall": -0.08312866506558458,
+            "macro_fpr": 0.0006021574244903117,
+            "pooled_fpr": 0.000178608544092438
+          },
+          "withheld": {
+            "macro_emerging": -0.02482395736072207,
+            "pooled_emerging": -0.03858024691358025,
+            "worst_emerging": 0.05147058823529413,
+            "recipient_ap": -0.046694870020766194,
+            "known_recall": -0.0938494237578345,
+            "macro_fpr": -0.005176879729567964,
+            "pooled_fpr": -0.003372834640871321
+          }
+        },
+        "102": {
+          "fedavg": {
+            "macro_emerging": -0.044931103754633106,
+            "pooled_emerging": -0.05223171889838557,
+            "worst_emerging": -0.007352941176470562,
+            "recipient_ap": -0.059379097905060824,
+            "known_recall": -0.07586345435610142,
+            "macro_fpr": -0.0011614198363710925,
+            "pooled_fpr": 0.0005844681961234815
+          },
+          "boost": {
+            "macro_emerging": -0.15321456865574512,
+            "pooled_emerging": -0.13152896486229815,
+            "worst_emerging": -0.15508021390374332,
+            "recipient_ap": -0.07771534583578249,
+            "known_recall": -0.08855614361129069,
+            "macro_fpr": 0.0007172569988366205,
+            "pooled_fpr": -0.00031191310512683305
+          },
+          "withheld": {
+            "macro_emerging": 0.0068153524035877155,
+            "pooled_emerging": 0.005223171889838535,
+            "worst_emerging": 0.009803921568627472,
+            "recipient_ap": -0.06065564593368347,
+            "known_recall": -0.07921718010566053,
+            "macro_fpr": -0.001998840706946883,
+            "pooled_fpr": -0.0012823647050347452
+          }
+        }
+      }
+    }
+  },
+  "secure": {
+    "trials": [
+      {
+        "event": "bfv_started",
+        "scenario": "emerging_ato_axis_allbanks_v2",
+        "seed": 42,
+        "arm": "fedavg",
+        "context_id": "d924a35b6ed6108b84646321650f2c6079fff7a987c0bb8e7f225f594c4c304d",
+        "seconds": 1.896278500000335,
+        "context_broadcast_bytes": 3794357
+      },
+      {
+        "event": "bfv_started",
+        "scenario": "emerging_ato_axis_allbanks_v2",
+        "seed": 42,
+        "arm": "boost",
+        "context_id": "281ad66c7f820838aa5df2fdf498b1b4c1600cb3b97c39e4e97aea51dd4e63cf",
+        "seconds": 1.5592169999981706,
+        "context_broadcast_bytes": 3793510
+      },
+      {
+        "event": "bfv_started",
+        "scenario": "emerging_ato_sbi_hdfc_allbanks_v2",
+        "seed": 42,
+        "arm": "boost",
+        "context_id": "23387f3c279ff77b0bf3281204f2d313a228b1e852c65b7d1af798f2c8c76d40",
+        "seconds": 1.791875799997797,
+        "context_broadcast_bytes": 3793489
+      }
+    ],
+    "rounds": [
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_axis_allbanks_v2",
+        "seed": 42,
+        "arm": "fedavg",
+        "round": 1,
+        "denominator": 58514,
+        "bitwise_words": 4289,
+        "numerator_sha256": "cfe27190159c837515f6b6eb2ca2c4b9219cb93fadc180769a3a0dfe78826849",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19460609,
+        "aggregate_bytes": 3892457,
+        "modeled_routing_bytes": 46791912,
+        "seconds": 0.9877425999984553
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_axis_allbanks_v2",
+        "seed": 42,
+        "arm": "fedavg",
+        "round": 2,
+        "denominator": 58514,
+        "bitwise_words": 4289,
+        "numerator_sha256": "cf088dc16be0dd9d92330d5f7da618ea6ce75f2d44cca1f1716e62a0b4b34574",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19460548,
+        "aggregate_bytes": 3892044,
+        "modeled_routing_bytes": 46790964,
+        "seconds": 0.894369600002392
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_axis_allbanks_v2",
+        "seed": 42,
+        "arm": "fedavg",
+        "round": 3,
+        "denominator": 58514,
+        "bitwise_words": 4289,
+        "numerator_sha256": "955ccd6995bb96e48793eeccf0fa588bdc66b388ca33af6df197747d1461ac9f",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19460809,
+        "aggregate_bytes": 3892425,
+        "modeled_routing_bytes": 46792248,
+        "seconds": 0.9625435000016296
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_axis_allbanks_v2",
+        "seed": 42,
+        "arm": "fedavg",
+        "round": 4,
+        "denominator": 60601,
+        "bitwise_words": 4289,
+        "numerator_sha256": "8cb3972785fcae39bd59995b71d41bda04145321a0ad34579c1d2f532bdb673c",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 140,
+        "upload_bytes": 19461379,
+        "aggregate_bytes": 3892099,
+        "modeled_routing_bytes": 46792736,
+        "seconds": 1.1748735000001034
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_axis_allbanks_v2",
+        "seed": 42,
+        "arm": "fedavg",
+        "round": 5,
+        "denominator": 78664,
+        "bitwise_words": 4289,
+        "numerator_sha256": "d0e2339ce170a872b55bbf15818218f1f0d12acf0eb8b1bb68dbdb3737b440c0",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19461233,
+        "aggregate_bytes": 3892035,
+        "modeled_routing_bytes": 46792316,
+        "seconds": 0.9934873000020161
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_axis_allbanks_v2",
+        "seed": 42,
+        "arm": "fedavg",
+        "round": 6,
+        "denominator": 95637,
+        "bitwise_words": 4289,
+        "numerator_sha256": "4565775db95811e6227bb2f9d6910c73bb35ce967accfb37c6160206ce3df8d4",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19460967,
+        "aggregate_bytes": 3891608,
+        "modeled_routing_bytes": 46790930,
+        "seconds": 1.039449899999454
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_axis_allbanks_v2",
+        "seed": 42,
+        "arm": "fedavg",
+        "round": 7,
+        "denominator": 112613,
+        "bitwise_words": 4289,
+        "numerator_sha256": "5a807c2a2e5dfeadbde10a10fe4b6f76dbd0173b6aeb687f22f99a028343cbf4",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19460918,
+        "aggregate_bytes": 3891736,
+        "modeled_routing_bytes": 46791088,
+        "seconds": 1.1824108000000706
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_axis_allbanks_v2",
+        "seed": 42,
+        "arm": "fedavg",
+        "round": 8,
+        "denominator": 127219,
+        "bitwise_words": 4289,
+        "numerator_sha256": "d55fd7716d386392a43a668797ed9e4e2bc0b0a80f78e439ffe4a12a0380f38b",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19460935,
+        "aggregate_bytes": 3892241,
+        "modeled_routing_bytes": 46792132,
+        "seconds": 1.2613429999983055
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_axis_allbanks_v2",
+        "seed": 42,
+        "arm": "boost",
+        "round": 1,
+        "denominator": 5,
+        "bitwise_words": 4289,
+        "numerator_sha256": "3dffeb2d3aaec90705485e5b21c213bc270fceba6d2cee165b073ee7408c2b93",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19460760,
+        "aggregate_bytes": 3892257,
+        "modeled_routing_bytes": 46791814,
+        "seconds": 1.1448520999983884
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_axis_allbanks_v2",
+        "seed": 42,
+        "arm": "boost",
+        "round": 2,
+        "denominator": 5,
+        "bitwise_words": 4289,
+        "numerator_sha256": "ee0e75d55cc7c1461e0216b590bd44ed0cdcc988ea0d8ee3997ccb5db4b27e15",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19461388,
+        "aggregate_bytes": 3891849,
+        "modeled_routing_bytes": 46792254,
+        "seconds": 1.2665075000004435
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_axis_allbanks_v2",
+        "seed": 42,
+        "arm": "boost",
+        "round": 3,
+        "denominator": 5,
+        "bitwise_words": 4289,
+        "numerator_sha256": "3c1ccb2820d78a6d346134b7a87800225096b0df464cf7f58f6ede28606c54c1",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19460720,
+        "aggregate_bytes": 3891940,
+        "modeled_routing_bytes": 46791100,
+        "seconds": 1.3675021000017296
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_axis_allbanks_v2",
+        "seed": 42,
+        "arm": "boost",
+        "round": 4,
+        "denominator": 5,
+        "bitwise_words": 4289,
+        "numerator_sha256": "50f56f8f9f1f0f34913e3fe4f642e6f8934a7ce77e14e50eab16993a91833f90",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19460668,
+        "aggregate_bytes": 3891877,
+        "modeled_routing_bytes": 46790870,
+        "seconds": 1.3017997999995714
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_axis_allbanks_v2",
+        "seed": 42,
+        "arm": "boost",
+        "round": 5,
+        "denominator": 12,
+        "bitwise_words": 4289,
+        "numerator_sha256": "4deca4c756ac1fd6def782ace8a7e127212e42ad5533dc1c32e320ab01674466",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19461894,
+        "aggregate_bytes": 3892020,
+        "modeled_routing_bytes": 46793608,
+        "seconds": 1.47231809999721
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_axis_allbanks_v2",
+        "seed": 42,
+        "arm": "boost",
+        "round": 6,
+        "denominator": 12,
+        "bitwise_words": 4289,
+        "numerator_sha256": "a8821d573507787a2b255cce31d04f1550aca500fa903107906a1f9361d211f0",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19460181,
+        "aggregate_bytes": 3891881,
+        "modeled_routing_bytes": 46789904,
+        "seconds": 1.81938430000082
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_axis_allbanks_v2",
+        "seed": 42,
+        "arm": "boost",
+        "round": 7,
+        "denominator": 12,
+        "bitwise_words": 4289,
+        "numerator_sha256": "bcd4e941fa24006eb6184eee561ece02a1865c89b5cdba95dcd2a05a362509fe",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19460669,
+        "aggregate_bytes": 3892003,
+        "modeled_routing_bytes": 46791124,
+        "seconds": 1.7240949000006367
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_axis_allbanks_v2",
+        "seed": 42,
+        "arm": "boost",
+        "round": 8,
+        "denominator": 12,
+        "bitwise_words": 4289,
+        "numerator_sha256": "55baefed7edd8159ffa6ca18370df43ce5c36df23d1d35c314a94a0c585c7b90",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19461159,
+        "aggregate_bytes": 3892575,
+        "modeled_routing_bytes": 46793248,
+        "seconds": 2.0397707000010996
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_sbi_hdfc_allbanks_v2",
+        "seed": 42,
+        "arm": "boost",
+        "round": 1,
+        "denominator": 5,
+        "bitwise_words": 4289,
+        "numerator_sha256": "3dffeb2d3aaec90705485e5b21c213bc270fceba6d2cee165b073ee7408c2b93",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19460649,
+        "aggregate_bytes": 3892329,
+        "modeled_routing_bytes": 46791736,
+        "seconds": 1.5087167999990925
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_sbi_hdfc_allbanks_v2",
+        "seed": 42,
+        "arm": "boost",
+        "round": 2,
+        "denominator": 5,
+        "bitwise_words": 4289,
+        "numerator_sha256": "ee0e75d55cc7c1461e0216b590bd44ed0cdcc988ea0d8ee3997ccb5db4b27e15",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19461355,
+        "aggregate_bytes": 3892278,
+        "modeled_routing_bytes": 46793046,
+        "seconds": 1.2466256999978214
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_sbi_hdfc_allbanks_v2",
+        "seed": 42,
+        "arm": "boost",
+        "round": 3,
+        "denominator": 5,
+        "bitwise_words": 4289,
+        "numerator_sha256": "3c1ccb2820d78a6d346134b7a87800225096b0df464cf7f58f6ede28606c54c1",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19461207,
+        "aggregate_bytes": 3892256,
+        "modeled_routing_bytes": 46792706,
+        "seconds": 1.321653700000752
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_sbi_hdfc_allbanks_v2",
+        "seed": 42,
+        "arm": "boost",
+        "round": 4,
+        "denominator": 5,
+        "bitwise_words": 4289,
+        "numerator_sha256": "a8dda2d2f77355dc069b7628d472aebe224e80bb3fad8e4c45d5f6743600d86a",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19460968,
+        "aggregate_bytes": 3892162,
+        "modeled_routing_bytes": 46792040,
+        "seconds": 1.2362544999996317
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_sbi_hdfc_allbanks_v2",
+        "seed": 42,
+        "arm": "boost",
+        "round": 5,
+        "denominator": 19,
+        "bitwise_words": 4289,
+        "numerator_sha256": "ea0b22bda40713a090817d66fb5398aba92b37de6b4b115746b437466ea8c210",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19461002,
+        "aggregate_bytes": 3892215,
+        "modeled_routing_bytes": 46792214,
+        "seconds": 1.6357248999993317
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_sbi_hdfc_allbanks_v2",
+        "seed": 42,
+        "arm": "boost",
+        "round": 6,
+        "denominator": 19,
+        "bitwise_words": 4289,
+        "numerator_sha256": "018419e6d131a8920932306e3700edc53304e71c4dc97b4ac6d9745062fe8516",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19460385,
+        "aggregate_bytes": 3891997,
+        "modeled_routing_bytes": 46790544,
+        "seconds": 1.814132299998164
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_sbi_hdfc_allbanks_v2",
+        "seed": 42,
+        "arm": "boost",
+        "round": 7,
+        "denominator": 19,
+        "bitwise_words": 4289,
+        "numerator_sha256": "1f850b2a3dc5e7a529ab0d9d3d8b60607b44838f2b531806b4986bdf0f15f6ce",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19460005,
+        "aggregate_bytes": 3892390,
+        "modeled_routing_bytes": 46790570,
+        "seconds": 1.8602389000006951
+      },
+      {
+        "event": "bfv_round_passed",
+        "scenario": "emerging_ato_sbi_hdfc_allbanks_v2",
+        "seed": 42,
+        "arm": "boost",
+        "round": 8,
+        "denominator": 19,
+        "bitwise_words": 4289,
+        "numerator_sha256": "bab9b1b04b6205d694cf1e23c9b670b1044f342b37fd4a5c7feb4f00e28219a9",
+        "exact_scores": true,
+        "decision_disagreements": 0,
+        "authorized": true,
+        "recipient_authenticated": true,
+        "replay_rejected": true,
+        "noise_bits": 141,
+        "upload_bytes": 19461049,
+        "aggregate_bytes": 3892252,
+        "modeled_routing_bytes": 46792382,
+        "seconds": 1.797936100003426
+      }
+    ],
+    "words": 102936,
+    "min_noise_bits": 140,
+    "mean_upload_bytes": 19460894.041666668,
+    "mean_modeled_routing_bytes": 46791811.916666664,
+    "mean_round_seconds": 1.377238858333385
+  },
+  "total_group_seconds": 274.1145586999919
+}

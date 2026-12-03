@@ -1,0 +1,28 @@
+{
+  "posted_one_ns_before": 50.0,
+  "availability_one_ns_later": 0.0,
+  "availability_equal": 0.0,
+  "missing_availability_value": 0.0,
+  "external_non_depositor": 0.0,
+  "pending": 0.0,
+  "failed": 0.0,
+  "reversed": 0.0,
+  "later_reversal_rewrites_earlier_enabled_view": true,
+  "fallback_mode_accepts_varying_credit": 50.0,
+  "unscoped_batch_accepts_foreign_credit": 50.0,
+  "default_credit_fields": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    14.767940722256697
+  ],
+  "ledger_audit_statuses": [
+    "UNAVAILABLE_NO_LEDGER",
+    "UNAVAILABLE_MISSING_SETTLEMENT_SCHEMA",
+    "CONFIRMED_EMPTY"
+  ],
+  "strict_history_invariant_to_row_and_id_order": true,
+  "same_second_later_credit_excluded": true,
+  "pending_future_credit_excluded": true
+}

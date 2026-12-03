@@ -1,0 +1,20 @@
+{
+  "fixture": "v2_47_rev2",
+  "reference": 0.6745808124542236,
+  "atol": 1e-06,
+  "pinned": {
+    "torch": "2.5.1+cpu",
+    "cpu_threads": 1,
+    "loss": 0.6744943857192993,
+    "error": 8.64267349243164e-05,
+    "passed": false
+  },
+  "archive_read_only": {
+    "torch": "2.15.0+cpu",
+    "cpu_threads": 1,
+    "loss": 0.6745808124542236,
+    "error": 0.0,
+    "passed": true
+  },
+  "step": "training-mode dropout, seed 42, exporter initialization/reload RNG sequence, CPU AdamW, evaluation after one step"
+}

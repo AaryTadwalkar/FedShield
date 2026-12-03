@@ -1,0 +1,51 @@
+{
+  "model_version": "fedshield_v1_dev101_axis_r8_demo_v1",
+  "threshold_set_id": "dev101-axis-42-boost-r8-may01-15-v1",
+  "comparison": ">=",
+  "banks": {
+    "Axis": 0.7362709641456604,
+    "HDFC": 0.7441266179084778,
+    "ICICI": 0.7590333819389343,
+    "Kotak": 0.7610292434692383,
+    "SBI": 0.7864221930503845
+  },
+  "calibration_split": "DEV101 May 1\u201315",
+  "empirical_fpr_cap": 0.02,
+  "calibration_details": {
+    "Axis": {
+      "threshold": 0.7362709641456604,
+      "val_recall": 0.41935483870967744,
+      "val_fpr": 0.019514767932489453,
+      "val_precision": 0.4126984126984127,
+      "target_max_fpr": 0.02
+    },
+    "HDFC": {
+      "threshold": 0.7441266179084778,
+      "val_recall": 0.4146341463414634,
+      "val_fpr": 0.01673258290234256,
+      "val_precision": 0.13385826771653545,
+      "target_max_fpr": 0.02
+    },
+    "ICICI": {
+      "threshold": 0.7590333819389343,
+      "val_recall": 0.4520547945205479,
+      "val_fpr": 0.017583521728208994,
+      "val_precision": 0.32038834951456313,
+      "target_max_fpr": 0.02
+    },
+    "Kotak": {
+      "threshold": 0.7610292434692383,
+      "val_recall": 0.32727272727272727,
+      "val_fpr": 0.016143497757847534,
+      "val_precision": 0.5,
+      "target_max_fpr": 0.02
+    },
+    "SBI": {
+      "threshold": 0.7864221930503845,
+      "val_recall": 0.359375,
+      "val_fpr": 0.019083969465648856,
+      "val_precision": 0.16083916083916083,
+      "target_max_fpr": 0.02
+    }
+  }
+}

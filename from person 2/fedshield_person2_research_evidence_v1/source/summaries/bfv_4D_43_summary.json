@@ -1,0 +1,18 @@
+{
+  "seconds": 92.84250089997659,
+  "statuses": {
+    "fedavg_baseline": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "fedavg_tuned": [
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "process_peak_working_set_bytes": 915914752
+}

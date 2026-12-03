@@ -1,0 +1,109 @@
+population,scenario,seed,comparator,metric,recipient_campaigns,per_bank_campaigns,valid_draws,ci95_low,ci95_high,availability
+101,emerging_ato_axis_allbanks_v2,42,fedavg,macro,36,"{""HDFC"": 7, ""ICICI"": 9, ""Kotak"": 14, ""SBI"": 6}",998,0.08459054834054833,0.2581463868760064,reported
+101,emerging_ato_axis_allbanks_v2,42,fedavg,pooled,36,"{""HDFC"": 7, ""ICICI"": 9, ""Kotak"": 14, ""SBI"": 6}",1000,0.1111111111111111,0.29096394984326013,reported
+101,emerging_ato_axis_allbanks_v2,42,withheld,macro,36,"{""HDFC"": 7, ""ICICI"": 9, ""Kotak"": 14, ""SBI"": 6}",998,0.0768603678929766,0.18709571678321676,reported
+101,emerging_ato_axis_allbanks_v2,42,withheld,pooled,36,"{""HDFC"": 7, ""ICICI"": 9, ""Kotak"": 14, ""SBI"": 6}",1000,0.1,0.2641509433962264,reported
+101,emerging_ato_axis_allbanks_v2,43,fedavg,macro,36,"{""HDFC"": 7, ""ICICI"": 9, ""Kotak"": 14, ""SBI"": 6}",998,0.015625,0.12562042297979792,reported
+101,emerging_ato_axis_allbanks_v2,43,fedavg,pooled,36,"{""HDFC"": 7, ""ICICI"": 9, ""Kotak"": 14, ""SBI"": 6}",1000,0.019990196078431374,0.16364381520119226,reported
+101,emerging_ato_axis_allbanks_v2,43,withheld,macro,36,"{""HDFC"": 7, ""ICICI"": 9, ""Kotak"": 14, ""SBI"": 6}",998,0.015625,0.12562042297979792,reported
+101,emerging_ato_axis_allbanks_v2,43,withheld,pooled,36,"{""HDFC"": 7, ""ICICI"": 9, ""Kotak"": 14, ""SBI"": 6}",1000,0.019990196078431374,0.16364381520119226,reported
+101,emerging_ato_axis_allbanks_v2,44,fedavg,macro,36,"{""HDFC"": 7, ""ICICI"": 9, ""Kotak"": 14, ""SBI"": 6}",998,0.014705882352941176,0.12831450228832947,reported
+101,emerging_ato_axis_allbanks_v2,44,fedavg,pooled,36,"{""HDFC"": 7, ""ICICI"": 9, ""Kotak"": 14, ""SBI"": 6}",1000,0.02040816326530612,0.16666666666666666,reported
+101,emerging_ato_axis_allbanks_v2,44,withheld,macro,36,"{""HDFC"": 7, ""ICICI"": 9, ""Kotak"": 14, ""SBI"": 6}",998,0.014705882352941176,0.12831450228832947,reported
+101,emerging_ato_axis_allbanks_v2,44,withheld,pooled,36,"{""HDFC"": 7, ""ICICI"": 9, ""Kotak"": 14, ""SBI"": 6}",1000,0.02040816326530612,0.16666666666666666,reported
+101,emerging_ato_sbi_hdfc_allbanks_v2,42,fedavg,macro,,,,,,Historical FedAvg trace has no campaign-level predictions
+101,emerging_ato_sbi_hdfc_allbanks_v2,42,fedavg,pooled,,,,,,Historical FedAvg trace has no campaign-level predictions
+101,emerging_ato_sbi_hdfc_allbanks_v2,42,withheld,macro,37,"{""Axis"": 14, ""ICICI"": 9, ""Kotak"": 14}",1000,0.1577598905723906,0.3589068156502367,reported
+101,emerging_ato_sbi_hdfc_allbanks_v2,42,withheld,pooled,37,"{""Axis"": 14, ""ICICI"": 9, ""Kotak"": 14}",1000,0.1702127659574468,0.3559322033898305,reported
+101,emerging_ato_sbi_hdfc_allbanks_v2,43,fedavg,macro,,,,,,Historical FedAvg trace has no campaign-level predictions
+101,emerging_ato_sbi_hdfc_allbanks_v2,43,fedavg,pooled,,,,,,Historical FedAvg trace has no campaign-level predictions
+101,emerging_ato_sbi_hdfc_allbanks_v2,43,withheld,macro,37,"{""Axis"": 14, ""ICICI"": 9, ""Kotak"": 14}",1000,0.1421215997696261,0.34519422549933604,reported
+101,emerging_ato_sbi_hdfc_allbanks_v2,43,withheld,pooled,37,"{""Axis"": 14, ""ICICI"": 9, ""Kotak"": 14}",1000,0.15089321557607385,0.34427642736009045,reported
+101,emerging_ato_sbi_hdfc_allbanks_v2,44,fedavg,macro,,,,,,Historical FedAvg trace has no campaign-level predictions
+101,emerging_ato_sbi_hdfc_allbanks_v2,44,fedavg,pooled,,,,,,Historical FedAvg trace has no campaign-level predictions
+101,emerging_ato_sbi_hdfc_allbanks_v2,44,withheld,macro,37,"{""Axis"": 14, ""ICICI"": 9, ""Kotak"": 14}",1000,0.09292385057471265,0.29016037568669145,reported
+101,emerging_ato_sbi_hdfc_allbanks_v2,44,withheld,pooled,37,"{""Axis"": 14, ""ICICI"": 9, ""Kotak"": 14}",1000,0.10204081632653061,0.29310344827586204,reported
+101,emerging_rapid_burst_hdfc_allbanks_v2,42,fedavg,macro,11,"{""Axis"": 2, ""ICICI"": 5, ""Kotak"": 3, ""SBI"": 1}",,,,insufficient campaign support
+101,emerging_rapid_burst_hdfc_allbanks_v2,42,fedavg,pooled,11,"{""Axis"": 2, ""ICICI"": 5, ""Kotak"": 3, ""SBI"": 1}",,,,insufficient campaign support
+101,emerging_rapid_burst_hdfc_allbanks_v2,42,withheld,macro,11,"{""Axis"": 2, ""ICICI"": 5, ""Kotak"": 3, ""SBI"": 1}",,,,insufficient campaign support
+101,emerging_rapid_burst_hdfc_allbanks_v2,42,withheld,pooled,11,"{""Axis"": 2, ""ICICI"": 5, ""Kotak"": 3, ""SBI"": 1}",,,,insufficient campaign support
+101,emerging_rapid_burst_hdfc_allbanks_v2,43,fedavg,macro,11,"{""Axis"": 2, ""ICICI"": 5, ""Kotak"": 3, ""SBI"": 1}",,,,insufficient campaign support
+101,emerging_rapid_burst_hdfc_allbanks_v2,43,fedavg,pooled,11,"{""Axis"": 2, ""ICICI"": 5, ""Kotak"": 3, ""SBI"": 1}",,,,insufficient campaign support
+101,emerging_rapid_burst_hdfc_allbanks_v2,43,withheld,macro,11,"{""Axis"": 2, ""ICICI"": 5, ""Kotak"": 3, ""SBI"": 1}",,,,insufficient campaign support
+101,emerging_rapid_burst_hdfc_allbanks_v2,43,withheld,pooled,11,"{""Axis"": 2, ""ICICI"": 5, ""Kotak"": 3, ""SBI"": 1}",,,,insufficient campaign support
+101,emerging_rapid_burst_hdfc_allbanks_v2,44,fedavg,macro,11,"{""Axis"": 2, ""ICICI"": 5, ""Kotak"": 3, ""SBI"": 1}",,,,insufficient campaign support
+101,emerging_rapid_burst_hdfc_allbanks_v2,44,fedavg,pooled,11,"{""Axis"": 2, ""ICICI"": 5, ""Kotak"": 3, ""SBI"": 1}",,,,insufficient campaign support
+101,emerging_rapid_burst_hdfc_allbanks_v2,44,withheld,macro,11,"{""Axis"": 2, ""ICICI"": 5, ""Kotak"": 3, ""SBI"": 1}",,,,insufficient campaign support
+101,emerging_rapid_burst_hdfc_allbanks_v2,44,withheld,pooled,11,"{""Axis"": 2, ""ICICI"": 5, ""Kotak"": 3, ""SBI"": 1}",,,,insufficient campaign support
+102,emerging_ato_axis_allbanks_v2,42,fedavg,macro,37,"{""HDFC"": 7, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 6}",998,0.12971497252747252,0.3148110483266732,reported
+102,emerging_ato_axis_allbanks_v2,42,fedavg,pooled,37,"{""HDFC"": 7, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 6}",1000,0.1509433962264151,0.3500219298245614,reported
+102,emerging_ato_axis_allbanks_v2,42,withheld,macro,37,"{""HDFC"": 7, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 6}",998,0.16704423436041085,0.3567193223443223,reported
+102,emerging_ato_axis_allbanks_v2,42,withheld,pooled,37,"{""HDFC"": 7, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 6}",1000,0.2036111111111111,0.37735849056603776,reported
+102,emerging_ato_axis_allbanks_v2,43,fedavg,macro,37,"{""HDFC"": 7, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 6}",998,0.1360245743034056,0.301793946941805,reported
+102,emerging_ato_axis_allbanks_v2,43,fedavg,pooled,37,"{""HDFC"": 7, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 6}",1000,0.16326530612244897,0.3389830508474576,reported
+102,emerging_ato_axis_allbanks_v2,43,withheld,macro,37,"{""HDFC"": 7, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 6}",998,0.1360245743034056,0.301793946941805,reported
+102,emerging_ato_axis_allbanks_v2,43,withheld,pooled,37,"{""HDFC"": 7, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 6}",1000,0.16326530612244897,0.3389830508474576,reported
+102,emerging_ato_axis_allbanks_v2,44,fedavg,macro,37,"{""HDFC"": 7, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 6}",998,0.15590831135239028,0.331845238095238,reported
+102,emerging_ato_axis_allbanks_v2,44,fedavg,pooled,37,"{""HDFC"": 7, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 6}",1000,0.1875,0.3559322033898305,reported
+102,emerging_ato_axis_allbanks_v2,44,withheld,macro,37,"{""HDFC"": 7, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 6}",998,0.15590831135239028,0.331845238095238,reported
+102,emerging_ato_axis_allbanks_v2,44,withheld,pooled,37,"{""HDFC"": 7, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 6}",1000,0.1875,0.3559322033898305,reported
+102,emerging_ato_sbi_hdfc_allbanks_v2,42,fedavg,macro,,,,,,Historical FedAvg trace has no campaign-level predictions
+102,emerging_ato_sbi_hdfc_allbanks_v2,42,fedavg,pooled,,,,,,Historical FedAvg trace has no campaign-level predictions
+102,emerging_ato_sbi_hdfc_allbanks_v2,42,withheld,macro,41,"{""Axis"": 17, ""ICICI"": 10, ""Kotak"": 14}",1000,0.1544687828511358,0.3388923576423576,reported
+102,emerging_ato_sbi_hdfc_allbanks_v2,42,withheld,pooled,41,"{""Axis"": 17, ""ICICI"": 10, ""Kotak"": 14}",1000,0.1499537037037037,0.3334615384615383,reported
+102,emerging_ato_sbi_hdfc_allbanks_v2,43,fedavg,macro,,,,,,Historical FedAvg trace has no campaign-level predictions
+102,emerging_ato_sbi_hdfc_allbanks_v2,43,fedavg,pooled,,,,,,Historical FedAvg trace has no campaign-level predictions
+102,emerging_ato_sbi_hdfc_allbanks_v2,43,withheld,macro,41,"{""Axis"": 17, ""ICICI"": 10, ""Kotak"": 14}",1000,0.15658858062468833,0.32964199002485006,reported
+102,emerging_ato_sbi_hdfc_allbanks_v2,43,withheld,pooled,41,"{""Axis"": 17, ""ICICI"": 10, ""Kotak"": 14}",1000,0.16363636363636364,0.3333333333333333,reported
+102,emerging_ato_sbi_hdfc_allbanks_v2,44,fedavg,macro,,,,,,Historical FedAvg trace has no campaign-level predictions
+102,emerging_ato_sbi_hdfc_allbanks_v2,44,fedavg,pooled,,,,,,Historical FedAvg trace has no campaign-level predictions
+102,emerging_ato_sbi_hdfc_allbanks_v2,44,withheld,macro,41,"{""Axis"": 17, ""ICICI"": 10, ""Kotak"": 14}",1000,0.1111111111111111,0.28332887700534753,reported
+102,emerging_ato_sbi_hdfc_allbanks_v2,44,withheld,pooled,41,"{""Axis"": 17, ""ICICI"": 10, ""Kotak"": 14}",1000,0.11475409836065574,0.3125,reported
+102,emerging_rapid_burst_hdfc_allbanks_v2,42,fedavg,macro,5,"{""Axis"": 2, ""ICICI"": 2, ""Kotak"": 1, ""SBI"": 0}",,,,insufficient campaign support
+102,emerging_rapid_burst_hdfc_allbanks_v2,42,fedavg,pooled,5,"{""Axis"": 2, ""ICICI"": 2, ""Kotak"": 1, ""SBI"": 0}",,,,insufficient campaign support
+102,emerging_rapid_burst_hdfc_allbanks_v2,42,withheld,macro,5,"{""Axis"": 2, ""ICICI"": 2, ""Kotak"": 1, ""SBI"": 0}",,,,insufficient campaign support
+102,emerging_rapid_burst_hdfc_allbanks_v2,42,withheld,pooled,5,"{""Axis"": 2, ""ICICI"": 2, ""Kotak"": 1, ""SBI"": 0}",,,,insufficient campaign support
+102,emerging_rapid_burst_hdfc_allbanks_v2,43,fedavg,macro,5,"{""Axis"": 2, ""ICICI"": 2, ""Kotak"": 1, ""SBI"": 0}",,,,insufficient campaign support
+102,emerging_rapid_burst_hdfc_allbanks_v2,43,fedavg,pooled,5,"{""Axis"": 2, ""ICICI"": 2, ""Kotak"": 1, ""SBI"": 0}",,,,insufficient campaign support
+102,emerging_rapid_burst_hdfc_allbanks_v2,43,withheld,macro,5,"{""Axis"": 2, ""ICICI"": 2, ""Kotak"": 1, ""SBI"": 0}",,,,insufficient campaign support
+102,emerging_rapid_burst_hdfc_allbanks_v2,43,withheld,pooled,5,"{""Axis"": 2, ""ICICI"": 2, ""Kotak"": 1, ""SBI"": 0}",,,,insufficient campaign support
+102,emerging_rapid_burst_hdfc_allbanks_v2,44,fedavg,macro,5,"{""Axis"": 2, ""ICICI"": 2, ""Kotak"": 1, ""SBI"": 0}",,,,insufficient campaign support
+102,emerging_rapid_burst_hdfc_allbanks_v2,44,fedavg,pooled,5,"{""Axis"": 2, ""ICICI"": 2, ""Kotak"": 1, ""SBI"": 0}",,,,insufficient campaign support
+102,emerging_rapid_burst_hdfc_allbanks_v2,44,withheld,macro,5,"{""Axis"": 2, ""ICICI"": 2, ""Kotak"": 1, ""SBI"": 0}",,,,insufficient campaign support
+102,emerging_rapid_burst_hdfc_allbanks_v2,44,withheld,pooled,5,"{""Axis"": 2, ""ICICI"": 2, ""Kotak"": 1, ""SBI"": 0}",,,,insufficient campaign support
+999,emerging_ato_axis_allbanks_v2,42,fedavg,macro,38,"{""HDFC"": 5, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 9}",994,0.0,0.0,reported
+999,emerging_ato_axis_allbanks_v2,42,fedavg,pooled,38,"{""HDFC"": 5, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 9}",1000,0.0,0.0,reported
+999,emerging_ato_axis_allbanks_v2,42,withheld,macro,38,"{""HDFC"": 5, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 9}",994,0.0,0.0,reported
+999,emerging_ato_axis_allbanks_v2,42,withheld,pooled,38,"{""HDFC"": 5, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 9}",1000,0.0,0.0,reported
+999,emerging_ato_axis_allbanks_v2,43,fedavg,macro,38,"{""HDFC"": 5, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 9}",994,0.0034915697048050064,0.1973128714848662,reported
+999,emerging_ato_axis_allbanks_v2,43,fedavg,pooled,38,"{""HDFC"": 5, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 9}",1000,0.018518518518518517,0.18867924528301888,reported
+999,emerging_ato_axis_allbanks_v2,43,withheld,macro,38,"{""HDFC"": 5, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 9}",994,0.01675712719298246,0.19483237350884397,reported
+999,emerging_ato_axis_allbanks_v2,43,withheld,pooled,38,"{""HDFC"": 5, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 9}",1000,0.017857142857142856,0.1864406779661017,reported
+999,emerging_ato_axis_allbanks_v2,44,fedavg,macro,38,"{""HDFC"": 5, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 9}",994,0.017857142857142856,0.13125,reported
+999,emerging_ato_axis_allbanks_v2,44,fedavg,pooled,38,"{""HDFC"": 5, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 9}",1000,0.01959841628959276,0.15877976190476184,reported
+999,emerging_ato_axis_allbanks_v2,44,withheld,macro,38,"{""HDFC"": 5, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 9}",994,0.017857142857142856,0.13125,reported
+999,emerging_ato_axis_allbanks_v2,44,withheld,pooled,38,"{""HDFC"": 5, ""ICICI"": 10, ""Kotak"": 14, ""SBI"": 9}",1000,0.01959841628959276,0.15877976190476184,reported
+999,emerging_ato_sbi_hdfc_allbanks_v2,42,fedavg,macro,34,"{""Axis"": 10, ""ICICI"": 10, ""Kotak"": 14}",1000,0.06126645658263306,0.2317055640437993,reported
+999,emerging_ato_sbi_hdfc_allbanks_v2,42,fedavg,pooled,34,"{""Axis"": 10, ""ICICI"": 10, ""Kotak"": 14}",1000,0.061224489795918366,0.22227011494252868,reported
+999,emerging_ato_sbi_hdfc_allbanks_v2,42,withheld,macro,34,"{""Axis"": 10, ""ICICI"": 10, ""Kotak"": 14}",1000,0.17673389355742297,0.3588557692307692,reported
+999,emerging_ato_sbi_hdfc_allbanks_v2,42,withheld,pooled,34,"{""Axis"": 10, ""ICICI"": 10, ""Kotak"": 14}",1000,0.1859871855719032,0.3621081504702194,reported
+999,emerging_ato_sbi_hdfc_allbanks_v2,43,fedavg,macro,34,"{""Axis"": 10, ""ICICI"": 10, ""Kotak"": 14}",1000,0.04761321195144724,0.21118055555555548,reported
+999,emerging_ato_sbi_hdfc_allbanks_v2,43,fedavg,pooled,34,"{""Axis"": 10, ""ICICI"": 10, ""Kotak"": 14}",1000,0.04253102836879433,0.20408163265306123,reported
+999,emerging_ato_sbi_hdfc_allbanks_v2,43,withheld,macro,34,"{""Axis"": 10, ""ICICI"": 10, ""Kotak"": 14}",1000,0.20785317460317462,0.3703703703703703,reported
+999,emerging_ato_sbi_hdfc_allbanks_v2,43,withheld,pooled,34,"{""Axis"": 10, ""ICICI"": 10, ""Kotak"": 14}",1000,0.21727567067530065,0.379373040752351,reported
+999,emerging_ato_sbi_hdfc_allbanks_v2,44,fedavg,macro,34,"{""Axis"": 10, ""ICICI"": 10, ""Kotak"": 14}",1000,0.06577146042363434,0.22686838624338623,reported
+999,emerging_ato_sbi_hdfc_allbanks_v2,44,fedavg,pooled,34,"{""Axis"": 10, ""ICICI"": 10, ""Kotak"": 14}",1000,0.06382978723404255,0.22227011494252868,reported
+999,emerging_ato_sbi_hdfc_allbanks_v2,44,withheld,macro,34,"{""Axis"": 10, ""ICICI"": 10, ""Kotak"": 14}",1000,0.1901948535926864,0.35678210678210676,reported
+999,emerging_ato_sbi_hdfc_allbanks_v2,44,withheld,pooled,34,"{""Axis"": 10, ""ICICI"": 10, ""Kotak"": 14}",1000,0.1859871855719032,0.3621081504702194,reported
+999,emerging_rapid_burst_hdfc_allbanks_v2,42,fedavg,macro,10,"{""Axis"": 3, ""ICICI"": 4, ""Kotak"": 3, ""SBI"": 0}",,,,insufficient campaign support
+999,emerging_rapid_burst_hdfc_allbanks_v2,42,fedavg,pooled,10,"{""Axis"": 3, ""ICICI"": 4, ""Kotak"": 3, ""SBI"": 0}",,,,insufficient campaign support
+999,emerging_rapid_burst_hdfc_allbanks_v2,42,withheld,macro,10,"{""Axis"": 3, ""ICICI"": 4, ""Kotak"": 3, ""SBI"": 0}",,,,insufficient campaign support
+999,emerging_rapid_burst_hdfc_allbanks_v2,42,withheld,pooled,10,"{""Axis"": 3, ""ICICI"": 4, ""Kotak"": 3, ""SBI"": 0}",,,,insufficient campaign support
+999,emerging_rapid_burst_hdfc_allbanks_v2,43,fedavg,macro,10,"{""Axis"": 3, ""ICICI"": 4, ""Kotak"": 3, ""SBI"": 0}",,,,insufficient campaign support
+999,emerging_rapid_burst_hdfc_allbanks_v2,43,fedavg,pooled,10,"{""Axis"": 3, ""ICICI"": 4, ""Kotak"": 3, ""SBI"": 0}",,,,insufficient campaign support
+999,emerging_rapid_burst_hdfc_allbanks_v2,43,withheld,macro,10,"{""Axis"": 3, ""ICICI"": 4, ""Kotak"": 3, ""SBI"": 0}",,,,insufficient campaign support
+999,emerging_rapid_burst_hdfc_allbanks_v2,43,withheld,pooled,10,"{""Axis"": 3, ""ICICI"": 4, ""Kotak"": 3, ""SBI"": 0}",,,,insufficient campaign support
+999,emerging_rapid_burst_hdfc_allbanks_v2,44,fedavg,macro,10,"{""Axis"": 3, ""ICICI"": 4, ""Kotak"": 3, ""SBI"": 0}",,,,insufficient campaign support
+999,emerging_rapid_burst_hdfc_allbanks_v2,44,fedavg,pooled,10,"{""Axis"": 3, ""ICICI"": 4, ""Kotak"": 3, ""SBI"": 0}",,,,insufficient campaign support
+999,emerging_rapid_burst_hdfc_allbanks_v2,44,withheld,macro,10,"{""Axis"": 3, ""ICICI"": 4, ""Kotak"": 3, ""SBI"": 0}",,,,insufficient campaign support
+999,emerging_rapid_burst_hdfc_allbanks_v2,44,withheld,pooled,10,"{""Axis"": 3, ""ICICI"": 4, ""Kotak"": 3, ""SBI"": 0}",,,,insufficient campaign support

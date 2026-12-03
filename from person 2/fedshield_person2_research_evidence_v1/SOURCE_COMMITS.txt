@@ -1,0 +1,31 @@
+f6ecb723d3336792a8e2e72e4acd27bdb9145c0e Package frozen DEV101 CPU release and document Person 1 and Person 3 handoffs
+95df283270fa3cec95de3d0990eda0dd593eddad Record EVAL999 final results and stage development-only CPU release plan
+aca1bea9fd6083128f5e55da798e8289f217439d Freeze v1, EVAL999 single-access protocol and development release selection
+2aa7471854762ab63eef1552b93dc482b10092c1 Verify rev2 artifacts and preserve decision-time candidate blockers
+c18410683d1b9d7624a085cd6844d501576ae575 Freeze Stage 5B.2 revised candidate comparison and disabled mode
+96d384f577a17eb0d63af2dde5189fecaadfa4ee Complete v1 development matrix and record v2 observability blocker
+0dcd7cfdbbdef7899888cfb37064c896c937751d Freeze Stage 5B comparison and approved multi-source policy
+b213d8f18ff8c03715b3f51958bd7e7b99d8e21a Verify Stage 5A independent development populations and transfer
+461f6bb0565c36d000f420134bbdee22e749bd14 Freeze Stage 5A independent development experiment design
+7d020739181a899af19686851ffc1cd163311437 Close Stage 4E and document independent evaluation readiness
+f82f0e6ff51ba348caa092c8585ea74dc940b7c1 Verify Stage 4D predictive gates and exact BFV on seeds 43 and 44
+b55e9ccfdfc8d054d74bc6d6edcd93a91014d5b4 Record owner approval of Stage 4D predictive gates
+3a2cbcfb66080477672528a8243c57108dc0092f Record preapproval artifact and regression checks
+5687dc7ad5b6d40bc56245543f0d6419b6dab793 Freeze proposed independent verification plan pending owner approval
+0233bd991e2d086e7e014d74f850e3c0e170735a Verify authenticated signed-limb BFV across seed-42 fresh keys
+1eb2b575052135f40c5a2afeb65557dcda40b140 Specify canonical rational aggregation and benchmark exact BFV
+e02e72da6f46f88e56a48a7a35cb73b2d7a3de86 Measure CKKS reconstruction limits at float32 rounding boundaries
+1c20c2032041abf0c2238cbdc38fc33a7ab5b458 Identify ReLU gradient switch in boosted CKKS feedback
+f2b693ad98e20029f7ab0b1baf5088eec404848e Diagnose fresh-key CKKS training feedback under fixed parity gates
+f536a28136bffdc4221ffe44f67b63e83b539f05 Integrate addition-only CKKS and verify seed 42 encrypted parity
+1423cb071e9c5e3660250c027424049402fe4b34 Diagnose source weighting and test difficulty scoring and replay
+86fadf99b667eac367f0d0d621290a3d26774024 Evaluate bounded local evidence weights and matched step control
+9080d6bbececcc01dabe1b57c40f619a65e7292d Verify plaintext Flower and matched source exposure across three seeds
+88f4c2a7d77368bbdf9bffa20d52ed811288d0d3 Verify Person 2 Stage 1 against rebuilt Person 1 handoff
+16fe7820ad3a878956223f6d9e7304b145264a3a Establish isolated Person 2 handoff and CPU parity workspace
+279a65978da233212f22bbafa968fef1c93d6fdc stage 4 done
+242dfce290ae03bb49cb1452aff9ae067dae91f7 stasge 3 done, now 1-3 audit
+8577738e552cb66b5464c8b8c47236d2cadcd332 stage 2 done, to be verified
+1eea6bcda13199ab7303022e4cf00739881388e3 starting stage 1
+08785e7d651e94bcc741497f3c4c15aa3e9b7985 feat: implement P3 synthetic payment dataset generator
+5d7d75779847e02adf3bff14602f47006251ca25 chore: initialize project structure

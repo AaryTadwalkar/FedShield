@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320">
+<rect width="760" height="320" rx="10" fill="#0f172a"/>
+<text x="28" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#f1f5f9">FedShield Six Behavioural Patterns Breakdown</text>
+<text x="28" y="54" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#94a3b8">Counts across all 6 scenario categories in dataset_v1</text>
+<text x="28" y="101" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#f1f5f9">possible_account_takeover</text>
+<rect x="230" y="87" width="390.0" height="20" rx="4" fill="#38bdf8"/>
+<text x="630.0" y="101" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#f1f5f9">391 rows</text>
+<text x="28" y="137" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#f1f5f9">rapid_burst</text>
+<rect x="230" y="123" width="383.0" height="20" rx="4" fill="#2dd4bf"/>
+<text x="623.0" y="137" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#f1f5f9">384 rows</text>
+<text x="28" y="173" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#f1f5f9">abnormal_spending</text>
+<rect x="230" y="159" width="336.1" height="20" rx="4" fill="#a78bfa"/>
+<text x="576.1" y="173" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#f1f5f9">337 rows</text>
+<text x="28" y="209" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#f1f5f9">fan_in</text>
+<rect x="230" y="195" width="131.7" height="20" rx="4" fill="#fbbf24"/>
+<text x="371.7" y="209" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#f1f5f9">132 rows</text>
+<text x="28" y="245" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#f1f5f9">fan_out</text>
+<rect x="230" y="231" width="90.8" height="20" rx="4" fill="#fb7185"/>
+<text x="330.8" y="245" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#f1f5f9">91 rows</text>
+<text x="28" y="281" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#f1f5f9">possible_mule_network</text>
+<rect x="230" y="267" width="44.9" height="20" rx="4" fill="#34d399"/>
+<text x="284.9" y="281" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#f1f5f9">45 rows</text>
+</svg>

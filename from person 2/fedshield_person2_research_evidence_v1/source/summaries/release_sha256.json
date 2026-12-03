@@ -1,0 +1,14 @@
+{
+  "development_only": true,
+  "person2_code": "aca1bea9fd6083128f5e55da798e8289f217439d",
+  "protocol": "canonical-rational-f32-v1",
+  "files": {
+    "model.pt": "6c3bff0a79d6405c625cf0e6d33a34732a780008c410fa7ad1f4ebeccef60803",
+    "preprocessor.json": "a5b6191fbcb9b19fc5231d56bdeb1d4a6428cb38b9bae192494dbd53aeea6dad",
+    "bank_thresholds.json": "82eaade94b80e8f53446374f7b37e0ee81cba3a799918c5e4ab78d0479a6692a"
+  },
+  "frozen_contracts": {
+    "feature_contract_v1.json": "1a40eb40cdbbcca22d898065f30b18a90f7898248d0e7d73012d00870d294698",
+    "model_contract_v1.json": "dcb1cb1f09df184592bc4f7b8a470f21d17dc73440d85beff1726719077e65e3"
+  }
+}

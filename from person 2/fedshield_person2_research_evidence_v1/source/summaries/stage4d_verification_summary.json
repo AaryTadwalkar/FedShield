@@ -1,0 +1,961 @@
+{
+  "independent": {
+    "43": {
+      "seconds": 37.22458609996829,
+      "arms": {
+        "fedavg_baseline": {
+          "legacy": {
+            "ap": 0.3407104037602849,
+            "emerging": 0.0,
+            "pooled_emerging": 0.0,
+            "worst": 0.0,
+            "known": 0.30590969079939667,
+            "fpr": 0.011467963299994976,
+            "pooled_fpr": 0.009163682325679377
+          },
+          "canonical": {
+            "ap": 0.3407104037602849,
+            "emerging": 0.0,
+            "pooled_emerging": 0.0,
+            "worst": 0.0,
+            "known": 0.30590969079939667,
+            "fpr": 0.011467963299994976,
+            "pooled_fpr": 0.009163682325679377
+          },
+          "delta": {
+            "ap": 0.0,
+            "emerging": 0.0,
+            "pooled_emerging": 0.0,
+            "worst": 0.0,
+            "known": 0.0,
+            "fpr": 0.0,
+            "pooled_fpr": 0.0
+          },
+          "accepted": {
+            "ap": {
+              "observed": 0.0,
+              "comparison": ">=",
+              "required": -0.005,
+              "passed": true
+            },
+            "emerging": {
+              "observed": 0.0,
+              "comparison": ">=",
+              "required": -0.02,
+              "passed": true
+            },
+            "known": {
+              "observed": 0.0,
+              "comparison": ">=",
+              "required": -0.02,
+              "passed": true
+            },
+            "worst": {
+              "observed": 0.0,
+              "comparison": ">=",
+              "required": -0.02,
+              "passed": true
+            },
+            "fpr": {
+              "observed": 0.0,
+              "comparison": "<=",
+              "required": 0.001,
+              "passed": true
+            }
+          },
+          "max_parameter_difference": 0.0,
+          "max_probability_difference": 0.0,
+          "disagreements": {
+            "canonical_own": 0,
+            "shared": 0
+          }
+        },
+        "fedavg_tuned": {
+          "legacy": {
+            "ap": 0.38100879218281636,
+            "emerging": 0.48392857142857143,
+            "pooled_emerging": 0.36363636363636365,
+            "worst": 0.25,
+            "known": 0.30153469079939665,
+            "fpr": 0.012140698307194657,
+            "pooled_fpr": 0.014008847693279966
+          },
+          "canonical": {
+            "ap": 0.38100879218281636,
+            "emerging": 0.48392857142857143,
+            "pooled_emerging": 0.36363636363636365,
+            "worst": 0.25,
+            "known": 0.30153469079939665,
+            "fpr": 0.012140698307194657,
+            "pooled_fpr": 0.014008847693279966
+          },
+          "delta": {
+            "ap": 0.0,
+            "emerging": 0.0,
+            "pooled_emerging": 0.0,
+            "worst": 0.0,
+            "known": 0.0,
+            "fpr": 0.0,
+            "pooled_fpr": 0.0
+          },
+          "accepted": {
+            "ap": {
+              "observed": 0.0,
+              "comparison": ">=",
+              "required": -0.005,
+              "passed": true
+            },
+            "emerging": {
+              "observed": 0.0,
+              "comparison": ">=",
+              "required": -0.02,
+              "passed": true
+            },
+            "known": {
+              "observed": 0.0,
+              "comparison": ">=",
+              "required": -0.02,
+              "passed": true
+            },
+            "worst": {
+              "observed": 0.0,
+              "comparison": ">=",
+              "required": -0.02,
+              "passed": true
+            },
+            "fpr": {
+              "observed": 0.0,
+              "comparison": "<=",
+              "required": 0.001,
+              "passed": true
+            }
+          },
+          "max_parameter_difference": 7.450580596923828e-08,
+          "max_probability_difference": 2.980232238769531e-07,
+          "disagreements": {
+            "canonical_own": 0,
+            "shared": 0
+          }
+        }
+      },
+      "comparator": {
+        "fpr": {
+          "observed": 0.012140698307194657,
+          "comparison": "<=",
+          "required": 0.02,
+          "passed": true
+        },
+        "emerging_gain": {
+          "observed": 0.48392857142857143,
+          "comparison": ">",
+          "required": 0,
+          "passed": true
+        },
+        "forgetting": {
+          "HDFC": {
+            "observed": 0.0,
+            "comparison": ">=",
+            "required": -0.05,
+            "passed": true
+          },
+          "ICICI": {
+            "observed": 0.05882352941176469,
+            "comparison": ">=",
+            "required": -0.05,
+            "passed": true
+          },
+          "Kotak": {
+            "observed": 0.0,
+            "comparison": ">=",
+            "required": -0.05,
+            "passed": true
+          },
+          "SBI": {
+            "observed": 0.0625,
+            "comparison": ">=",
+            "required": -0.05,
+            "passed": true
+          }
+        }
+      },
+      "delta": {
+        "ap": 0.04029838842253147,
+        "emerging": 0.48392857142857143,
+        "pooled_emerging": 0.36363636363636365,
+        "worst": 0.25,
+        "known": -0.004375000000000018,
+        "fpr": 0.0006727350071996808,
+        "pooled_fpr": 0.004845165367600589
+      },
+      "relative_ap_gain": 0.11827754003920699,
+      "banks": {
+        "Axis": {
+          "fedavg_baseline": {
+            "ap": 0.07522103927624056,
+            "fpr": 0.0029615004935834156,
+            "atod": 0,
+            "aton": 10,
+            "known": 0.1111111111111111,
+            "fp": 3,
+            "tp": 1
+          },
+          "fedavg_tuned": {
+            "ap": 0.16033863721035646,
+            "fpr": 0.01085883514313919,
+            "atod": 1,
+            "aton": 10,
+            "known": 0.1111111111111111,
+            "fp": 11,
+            "tp": 2
+          },
+          "negative_transfer": []
+        },
+        "HDFC": {
+          "fedavg_baseline": {
+            "ap": 0.13984797126670512,
+            "fpr": 0.002306805074971165,
+            "atod": 0,
+            "aton": 5,
+            "known": 0.2708333333333333,
+            "fp": 8,
+            "tp": 4
+          },
+          "fedavg_tuned": {
+            "ap": 0.18328721007784252,
+            "fpr": 0.013552479815455595,
+            "atod": 2,
+            "aton": 5,
+            "known": 0.2708333333333333,
+            "fp": 47,
+            "tp": 6
+          },
+          "negative_transfer": []
+        },
+        "ICICI": {
+          "fedavg_baseline": {
+            "ap": 0.466790739798751,
+            "fpr": 0.018086625416468348,
+            "atod": 0,
+            "aton": 8,
+            "known": 0.26838235294117646,
+            "fp": 38,
+            "tp": 16
+          },
+          "fedavg_tuned": {
+            "ap": 0.5252450420113239,
+            "fpr": 0.013326987148976678,
+            "atod": 2,
+            "aton": 8,
+            "known": 0.26838235294117646,
+            "fp": 28,
+            "tp": 18
+          },
+          "negative_transfer": []
+        },
+        "Kotak": {
+          "fedavg_baseline": {
+            "ap": 0.5122542192057281,
+            "fpr": 0.015957446808510637,
+            "atod": 0,
+            "aton": 7,
+            "known": 0.42000000000000004,
+            "fp": 9,
+            "tp": 12
+          },
+          "fedavg_tuned": {
+            "ap": 0.5674542112864007,
+            "fpr": 0.005319148936170213,
+            "atod": 2,
+            "aton": 7,
+            "known": 0.33999999999999997,
+            "fp": 3,
+            "tp": 12
+          },
+          "negative_transfer": [
+            "known"
+          ]
+        },
+        "SBI": {
+          "fedavg_baseline": {
+            "ap": 0.2439486847699553,
+            "fpr": 0.009520975900029753,
+            "atod": 0,
+            "aton": 2,
+            "known": 0.2644230769230769,
+            "fp": 32,
+            "tp": 7
+          },
+          "fedavg_tuned": {
+            "ap": 0.24804870535569815,
+            "fpr": 0.01636417732817614,
+            "atod": 2,
+            "aton": 2,
+            "known": 0.3269230769230769,
+            "fp": 55,
+            "tp": 10
+          },
+          "negative_transfer": []
+        }
+      },
+      "confirmed_source_rows": [
+        0,
+        0,
+        0,
+        0,
+        4,
+        21,
+        34,
+        46
+      ]
+    },
+    "44": {
+      "seconds": 38.19646109995665,
+      "arms": {
+        "fedavg_baseline": {
+          "legacy": {
+            "ap": 0.3409835537168341,
+            "emerging": 0.0,
+            "pooled_emerging": 0.0,
+            "worst": 0.0,
+            "known": 0.29071738310708894,
+            "fpr": 0.008115975958461353,
+            "pooled_fpr": 0.009058352643775016
+          },
+          "canonical": {
+            "ap": 0.3409835537168341,
+            "emerging": 0.0,
+            "pooled_emerging": 0.0,
+            "worst": 0.0,
+            "known": 0.29071738310708894,
+            "fpr": 0.008115975958461353,
+            "pooled_fpr": 0.009058352643775016
+          },
+          "delta": {
+            "ap": 0.0,
+            "emerging": 0.0,
+            "pooled_emerging": 0.0,
+            "worst": 0.0,
+            "known": 0.0,
+            "fpr": 0.0,
+            "pooled_fpr": 0.0
+          },
+          "accepted": {
+            "ap": {
+              "observed": 0.0,
+              "comparison": ">=",
+              "required": -0.005,
+              "passed": true
+            },
+            "emerging": {
+              "observed": 0.0,
+              "comparison": ">=",
+              "required": -0.02,
+              "passed": true
+            },
+            "known": {
+              "observed": 0.0,
+              "comparison": ">=",
+              "required": -0.02,
+              "passed": true
+            },
+            "worst": {
+              "observed": 0.0,
+              "comparison": ">=",
+              "required": -0.02,
+              "passed": true
+            },
+            "fpr": {
+              "observed": 0.0,
+              "comparison": "<=",
+              "required": 0.001,
+              "passed": true
+            }
+          },
+          "max_parameter_difference": 0.0,
+          "max_probability_difference": 0.0,
+          "disagreements": {
+            "canonical_own": 0,
+            "shared": 0
+          }
+        },
+        "fedavg_tuned": {
+          "legacy": {
+            "ap": 0.372314947782429,
+            "emerging": 0.5151785714285715,
+            "pooled_emerging": 0.4090909090909091,
+            "worst": 0.2857142857142857,
+            "known": 0.30521116138763194,
+            "fpr": 0.012705878798880441,
+            "pooled_fpr": 0.014430166420897408
+          },
+          "canonical": {
+            "ap": 0.372314947782429,
+            "emerging": 0.5151785714285715,
+            "pooled_emerging": 0.4090909090909091,
+            "worst": 0.2857142857142857,
+            "known": 0.30521116138763194,
+            "fpr": 0.012705878798880441,
+            "pooled_fpr": 0.014430166420897408
+          },
+          "delta": {
+            "ap": 0.0,
+            "emerging": 0.0,
+            "pooled_emerging": 0.0,
+            "worst": 0.0,
+            "known": 0.0,
+            "fpr": 0.0,
+            "pooled_fpr": 0.0
+          },
+          "accepted": {
+            "ap": {
+              "observed": 0.0,
+              "comparison": ">=",
+              "required": -0.005,
+              "passed": true
+            },
+            "emerging": {
+              "observed": 0.0,
+              "comparison": ">=",
+              "required": -0.02,
+              "passed": true
+            },
+            "known": {
+              "observed": 0.0,
+              "comparison": ">=",
+              "required": -0.02,
+              "passed": true
+            },
+            "worst": {
+              "observed": 0.0,
+              "comparison": ">=",
+              "required": -0.02,
+              "passed": true
+            },
+            "fpr": {
+              "observed": 0.0,
+              "comparison": "<=",
+              "required": 0.001,
+              "passed": true
+            }
+          },
+          "max_parameter_difference": 8.828938007354736e-07,
+          "max_probability_difference": 2.384185791015625e-07,
+          "disagreements": {
+            "canonical_own": 0,
+            "shared": 0
+          }
+        }
+      },
+      "comparator": {
+        "fpr": {
+          "observed": 0.012705878798880441,
+          "comparison": "<=",
+          "required": 0.02,
+          "passed": true
+        },
+        "emerging_gain": {
+          "observed": 0.5151785714285715,
+          "comparison": ">",
+          "required": 0,
+          "passed": true
+        },
+        "forgetting": {
+          "HDFC": {
+            "observed": 0.0,
+            "comparison": ">=",
+            "required": -0.05,
+            "passed": true
+          },
+          "ICICI": {
+            "observed": 0.07352941176470587,
+            "comparison": ">=",
+            "required": -0.05,
+            "passed": true
+          },
+          "Kotak": {
+            "observed": 0.0,
+            "comparison": ">=",
+            "required": -0.05,
+            "passed": true
+          },
+          "SBI": {
+            "observed": 0.0625,
+            "comparison": ">=",
+            "required": -0.05,
+            "passed": true
+          }
+        }
+      },
+      "delta": {
+        "ap": 0.03133139406559493,
+        "emerging": 0.5151785714285715,
+        "pooled_emerging": 0.4090909090909091,
+        "worst": 0.2857142857142857,
+        "known": 0.01449377828054299,
+        "fpr": 0.004589902840419088,
+        "pooled_fpr": 0.005371813777122392
+      },
+      "relative_ap_gain": 0.09188535260446529,
+      "banks": {
+        "Axis": {
+          "fedavg_baseline": {
+            "ap": 0.10740772244343309,
+            "fpr": 0.0029615004935834156,
+            "atod": 0,
+            "aton": 10,
+            "known": 0.1111111111111111,
+            "fp": 3,
+            "tp": 1
+          },
+          "fedavg_tuned": {
+            "ap": 0.14657250309848535,
+            "fpr": 0.018756169792694965,
+            "atod": 2,
+            "aton": 10,
+            "known": 0.1111111111111111,
+            "fp": 19,
+            "tp": 3
+          },
+          "negative_transfer": []
+        },
+        "HDFC": {
+          "fedavg_baseline": {
+            "ap": 0.1395893448493324,
+            "fpr": 0.0025951557093425604,
+            "atod": 0,
+            "aton": 5,
+            "known": 0.2708333333333333,
+            "fp": 9,
+            "tp": 4
+          },
+          "fedavg_tuned": {
+            "ap": 0.163127075375888,
+            "fpr": 0.013552479815455595,
+            "atod": 2,
+            "aton": 5,
+            "known": 0.2708333333333333,
+            "fp": 47,
+            "tp": 6
+          },
+          "negative_transfer": []
+        },
+        "ICICI": {
+          "fedavg_baseline": {
+            "ap": 0.4624999235636376,
+            "fpr": 0.018562589243217516,
+            "atod": 0,
+            "aton": 8,
+            "known": 0.26838235294117646,
+            "fp": 39,
+            "tp": 16
+          },
+          "fedavg_tuned": {
+            "ap": 0.5302788715326976,
+            "fpr": 0.01618277010947168,
+            "atod": 3,
+            "aton": 8,
+            "known": 0.28308823529411764,
+            "fp": 34,
+            "tp": 20
+          },
+          "negative_transfer": []
+        },
+        "Kotak": {
+          "fedavg_baseline": {
+            "ap": 0.5021029382245707,
+            "fpr": 0.0,
+            "atod": 0,
+            "aton": 7,
+            "known": 0.33999999999999997,
+            "fp": 0,
+            "tp": 10
+          },
+          "fedavg_tuned": {
+            "ap": 0.5601962378035369,
+            "fpr": 0.005319148936170213,
+            "atod": 2,
+            "aton": 7,
+            "known": 0.33999999999999997,
+            "fp": 3,
+            "tp": 12
+          },
+          "negative_transfer": []
+        },
+        "SBI": {
+          "fedavg_baseline": {
+            "ap": 0.2597420082297955,
+            "fpr": 0.011306158881285331,
+            "atod": 0,
+            "aton": 2,
+            "known": 0.28365384615384615,
+            "fp": 38,
+            "tp": 8
+          },
+          "fedavg_tuned": {
+            "ap": 0.23565760641759353,
+            "fpr": 0.01576911633442428,
+            "atod": 2,
+            "aton": 2,
+            "known": 0.3269230769230769,
+            "fp": 53,
+            "tp": 10
+          },
+          "negative_transfer": [
+            "ap"
+          ]
+        }
+      },
+      "confirmed_source_rows": [
+        0,
+        0,
+        0,
+        0,
+        4,
+        21,
+        35,
+        46
+      ]
+    }
+  },
+  "canonical_by_seed": {
+    "42": {
+      "fedavg_baseline": {
+        "ap": 0.35063759573578945,
+        "emerging": 0.0,
+        "pooled_emerging": 0.0,
+        "worst": 0.0,
+        "known": 0.2734096907993967,
+        "fpr": 0.007138757734149211,
+        "pooled_fpr": 0.007794396460922688
+      },
+      "fedavg_tuned": {
+        "ap": 0.3706420688369226,
+        "emerging": 0.5151785714285715,
+        "pooled_emerging": 0.4090909090909091,
+        "worst": 0.2857142857142857,
+        "known": 0.30153469079939665,
+        "fpr": 0.013448474322404967,
+        "pooled_fpr": 0.015378133558036656
+      }
+    },
+    "43": {
+      "fedavg_baseline": {
+        "ap": 0.3407104037602849,
+        "emerging": 0.0,
+        "pooled_emerging": 0.0,
+        "worst": 0.0,
+        "known": 0.30590969079939667,
+        "fpr": 0.011467963299994976,
+        "pooled_fpr": 0.009163682325679377
+      },
+      "fedavg_tuned": {
+        "ap": 0.38100879218281636,
+        "emerging": 0.48392857142857143,
+        "pooled_emerging": 0.36363636363636365,
+        "worst": 0.25,
+        "known": 0.30153469079939665,
+        "fpr": 0.012140698307194657,
+        "pooled_fpr": 0.014008847693279966
+      }
+    },
+    "44": {
+      "fedavg_baseline": {
+        "ap": 0.3409835537168341,
+        "emerging": 0.0,
+        "pooled_emerging": 0.0,
+        "worst": 0.0,
+        "known": 0.29071738310708894,
+        "fpr": 0.008115975958461353,
+        "pooled_fpr": 0.009058352643775016
+      },
+      "fedavg_tuned": {
+        "ap": 0.372314947782429,
+        "emerging": 0.5151785714285715,
+        "pooled_emerging": 0.4090909090909091,
+        "worst": 0.2857142857142857,
+        "known": 0.30521116138763194,
+        "fpr": 0.012705878798880441,
+        "pooled_fpr": 0.014430166420897408
+      }
+    }
+  },
+  "descriptive": {
+    "fedavg_baseline": {
+      "ap": {
+        "mean": 0.3441105177376361,
+        "sample_sd": 0.0056542650380198385,
+        "minimum": 0.3407104037602849,
+        "maximum": 0.35063759573578945
+      },
+      "emerging": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "pooled_emerging": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "worst": {
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "known": {
+        "mean": 0.29001225490196075,
+        "sample_sd": 0.016261469931689757,
+        "minimum": 0.2734096907993967,
+        "maximum": 0.30590969079939667
+      },
+      "fpr": {
+        "mean": 0.008907565664201847,
+        "sample_sd": 0.0022705651068650793,
+        "minimum": 0.007138757734149211,
+        "maximum": 0.011467963299994976
+      },
+      "pooled_fpr": {
+        "mean": 0.008672143810125694,
+        "sample_sd": 0.000761973682122418,
+        "minimum": 0.007794396460922688,
+        "maximum": 0.009163682325679377
+      }
+    },
+    "fedavg_tuned": {
+      "ap": {
+        "mean": 0.37465526960072265,
+        "sample_sd": 0.005565524943117289,
+        "minimum": 0.3706420688369226,
+        "maximum": 0.38100879218281636
+      },
+      "emerging": {
+        "mean": 0.5047619047619047,
+        "sample_sd": 0.01804219591217584,
+        "minimum": 0.48392857142857143,
+        "maximum": 0.5151785714285715
+      },
+      "pooled_emerging": {
+        "mean": 0.393939393939394,
+        "sample_sd": 0.026243194054073906,
+        "minimum": 0.36363636363636365,
+        "maximum": 0.4090909090909091
+      },
+      "worst": {
+        "mean": 0.2738095238095238,
+        "sample_sd": 0.020619652471058052,
+        "minimum": 0.25,
+        "maximum": 0.2857142857142857
+      },
+      "known": {
+        "mean": 0.3027601809954751,
+        "sample_sd": 0.0021226112837853814,
+        "minimum": 0.30153469079939665,
+        "maximum": 0.30521116138763194
+      },
+      "fpr": {
+        "mean": 0.012765017142826688,
+        "sample_sd": 0.0006558906420153958,
+        "minimum": 0.012140698307194657,
+        "maximum": 0.013448474322404967
+      },
+      "pooled_fpr": {
+        "mean": 0.01460571589073801,
+        "sample_sd": 0.0007013195827342952,
+        "minimum": 0.014008847693279966,
+        "maximum": 0.015378133558036656
+      }
+    }
+  },
+  "paired_differences": {
+    "ap": {
+      "mean": 0.03054475186308651,
+      "sample_sd": 0.010169801091176617,
+      "minimum": 0.020004473101133124,
+      "maximum": 0.04029838842253147
+    },
+    "emerging": {
+      "mean": 0.5047619047619047,
+      "sample_sd": 0.01804219591217584,
+      "minimum": 0.48392857142857143,
+      "maximum": 0.5151785714285715
+    },
+    "pooled_emerging": {
+      "mean": 0.393939393939394,
+      "sample_sd": 0.026243194054073906,
+      "minimum": 0.36363636363636365,
+      "maximum": 0.4090909090909091
+    },
+    "worst": {
+      "mean": 0.2738095238095238,
+      "sample_sd": 0.020619652471058052,
+      "minimum": 0.25,
+      "maximum": 0.2857142857142857
+    },
+    "known": {
+      "mean": 0.012747926093514309,
+      "sample_sd": 0.016320186882943902,
+      "minimum": -0.004375000000000018,
+      "maximum": 0.028124999999999956
+    },
+    "fpr": {
+      "mean": 0.003857451478624842,
+      "sample_sd": 0.0028889884188651655,
+      "minimum": 0.0006727350071996808,
+      "maximum": 0.0063097165882557565
+    },
+    "pooled_fpr": {
+      "mean": 0.005933572080612316,
+      "sample_sd": 0.0014531424820289928,
+      "minimum": 0.004845165367600589,
+      "maximum": 0.007583737097113967
+    }
+  },
+  "secure": {
+    "trials": 16,
+    "rounds": 128,
+    "mean_setup_seconds": 1.6786390375127667,
+    "mean_context_distribution_bytes": 3793716.9375,
+    "mean_round_costs": {
+      "protocol_s": 0.8639348554647768,
+      "round_s": 0.9514971976568631,
+      "coordinator_auth_s": 0.010353207812840992,
+      "coordinator_sum_s": 0.04737989921477492,
+      "verifier_auth_s": 0.010387614843693882,
+      "verifier_recompute_s": 0.046850020309193496,
+      "custodian_auth_s": 0.002148981249320059,
+      "decrypt_and_noise_s": 0.02784365547086054,
+      "reconstruct_s": 0.020491223435783468,
+      "replay_check_s": 1.1923435522476211e-05,
+      "bank_ciphertext_upload_bytes": 19460927.296875,
+      "verifier_bank_copy_bytes": 19460927.296875,
+      "aggregate_proposal_to_verifier_bytes": 3892184.0859375,
+      "aggregate_to_custodian_bytes": 3892184.0859375,
+      "global_download_float32_tensor_bytes": 86420,
+      "train_s": 0.3932758351538723,
+      "pack_s": 0.04517330937005681,
+      "encrypt_serialize_s": 0.24682621874990218,
+      "sign_s": 0.010329692967388837
+    },
+    "modeled_wire_bytes": 46792642.765625,
+    "minimum_noise_bits": 140,
+    "peak_bytes": 924254208,
+    "runs": [
+      {
+        "seed": 43,
+        "arm": "fedavg_baseline",
+        "trial": 1,
+        "seconds": 8.3529841999989,
+        "minimum_noise_bits": 141
+      },
+      {
+        "seed": 43,
+        "arm": "fedavg_baseline",
+        "trial": 2,
+        "seconds": 9.79557009995915,
+        "minimum_noise_bits": 141
+      },
+      {
+        "seed": 43,
+        "arm": "fedavg_baseline",
+        "trial": 3,
+        "seconds": 7.4610113999806345,
+        "minimum_noise_bits": 141
+      },
+      {
+        "seed": 43,
+        "arm": "fedavg_baseline",
+        "trial": 4,
+        "seconds": 9.258480700023938,
+        "minimum_noise_bits": 141
+      },
+      {
+        "seed": 43,
+        "arm": "fedavg_tuned",
+        "trial": 1,
+        "seconds": 11.449538200045936,
+        "minimum_noise_bits": 141
+      },
+      {
+        "seed": 43,
+        "arm": "fedavg_tuned",
+        "trial": 2,
+        "seconds": 10.353073800040875,
+        "minimum_noise_bits": 141
+      },
+      {
+        "seed": 43,
+        "arm": "fedavg_tuned",
+        "trial": 3,
+        "seconds": 10.001164199959021,
+        "minimum_noise_bits": 141
+      },
+      {
+        "seed": 43,
+        "arm": "fedavg_tuned",
+        "trial": 4,
+        "seconds": 10.089079299999867,
+        "minimum_noise_bits": 141
+      },
+      {
+        "seed": 44,
+        "arm": "fedavg_baseline",
+        "trial": 1,
+        "seconds": 7.845288400014397,
+        "minimum_noise_bits": 141
+      },
+      {
+        "seed": 44,
+        "arm": "fedavg_baseline",
+        "trial": 2,
+        "seconds": 7.801949999993667,
+        "minimum_noise_bits": 141
+      },
+      {
+        "seed": 44,
+        "arm": "fedavg_baseline",
+        "trial": 3,
+        "seconds": 8.287613800028339,
+        "minimum_noise_bits": 141
+      },
+      {
+        "seed": 44,
+        "arm": "fedavg_baseline",
+        "trial": 4,
+        "seconds": 8.405097899958491,
+        "minimum_noise_bits": 141
+      },
+      {
+        "seed": 44,
+        "arm": "fedavg_tuned",
+        "trial": 1,
+        "seconds": 10.162012599990703,
+        "minimum_noise_bits": 141
+      },
+      {
+        "seed": 44,
+        "arm": "fedavg_tuned",
+        "trial": 2,
+        "seconds": 10.207725200045388,
+        "minimum_noise_bits": 141
+      },
+      {
+        "seed": 44,
+        "arm": "fedavg_tuned",
+        "trial": 3,
+        "seconds": 10.080091500014532,
+        "minimum_noise_bits": 141
+      },
+      {
+        "seed": 44,
+        "arm": "fedavg_tuned",
+        "trial": 4,
+        "seconds": 10.057714900001884,
+        "minimum_noise_bits": 140
+      }
+    ],
+    "wall_seconds": 179.05653100000927
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "pre_access_commit": "aca1bea9fd6083128f5e55da798e8289f217439d",
+  "verified": {
+    "verified_opaque_files": 151,
+    "lock_sha256": "35cd622a4a60b8711969f61b0520915542dd73320c3090476e687d90bc74f154",
+    "outer_index_sha256": "15b921252905761257d653fe05f145b0a5b01890a0858f61b8f2af9ee8a3f5ef",
+    "identity": "EVAL999",
+    "seed": 999,
+    "independently_authenticated": false,
+    "declared_prior_evaluations": 0,
+    "declared_prior_calibrations": 0,
+    "declared_untouched_by_tuning": true
+  },
+  "authorization": "Owner Stage 5C, Tasks 1\u20133 committed; one final synthetic learning-procedure campaign",
+  "utc": "2026-12-02T15:00:14.891292+00:00",
+  "interpreting_payload_from_this_point": true
+}

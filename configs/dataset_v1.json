@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "dataset_v1",
+  "generator_version": "1.1.0",
+  "generation_date": "2026-11-30",
+  "seed": 42,
+  "currency": "INR",
+  "time_window": {
+    "start": "2026-01-01 00:00:00",
+    "end": "2026-06-30 23:59:59",
+    "periods": [
+      {"label": "Jan-Feb", "start": "2026-01-01 00:00:00", "end": "2026-02-28 23:59:59", "volume_weight": 0.28, "amount_scale": 1.00},
+      {"label": "Mar-Apr", "start": "2026-03-01 00:00:00", "end": "2026-04-30 23:59:59", "volume_weight": 0.33, "amount_scale": 1.05},
+      {"label": "May-Jun", "start": "2026-05-01 00:00:00", "end": "2026-06-30 23:59:59", "volume_weight": 0.39, "amount_scale": 1.10}
+    ],
+    "upi_drift_per_period": 0.04
+  },
+  "target_accounts": 10000,
+  "transaction_types": ["UPI", "NEFT", "RTGS", "IMPS", "credit_card", "debit_card"],
+  "merchant_categories": [
+    "p2p_transfer",
+    "retail_merchant",
+    "utilities_bills",
+    "ecommerce",
+    "travel_dining",
+    "corporate_settlement"
+  ],
+  "customer_segments": {
+    "retail_salaried":    {"amount_mu_offset":  0.00, "tx_rate_mult": 1.00},
+    "micro_merchant":     {"amount_mu_offset": -0.35, "tx_rate_mult": 1.45},
+    "affluent_corporate": {"amount_mu_offset":  0.65, "tx_rate_mult": 0.85},
+    "casual_digital":     {"amount_mu_offset": -0.60, "tx_rate_mult": 0.65}
+  },
+  "fraud_prevalence": {
+    "min": 0.001,
+    "max": 0.015,
+    "target": 0.013
+  },
+  "genuine_hard_negatives": {
+    "cross_bank_rate": 0.15,
+    "unusual_hour_rate": 0.05,
+    "burst_prob": 0.04,
+    "large_tx_prob": 0.02,
+    "new_beneficiary_rate": 0.20,
+    "legit_fanout_events": 10,
+    "legit_fanin_events": 12
+  },
+  "overlap_contract_j": {
+    "min_overlap": 0.95,
+    "amount_bins": 20,
+    "hour_bins": 24
+  },
+  "structural_patterns": {
+    "fanout_window_seconds": 300,
+    "fanout_min_receivers": 3,
+    "fanout_min_amount": 10000.0,
+    "fanout_events": 25,
+    "fanin_window_seconds": 600,
+    "fanin_min_senders": 4,
+    "fanin_events": 25,
+    "mule_max_hops": 3,
+    "mule_min_retention": 0.80,
+    "mule_hop_window_seconds": 300,
+    "mule_events": 15
+  },
+  "fraud_pattern_names": [
+    "abnormal_spending",
+    "rapid_burst",
+    "possible_account_takeover",
+    "fan_out",
+    "fan_in",
+    "possible_mule_network"
+  ],
+  "banks": {
+    "SBI": {
+      "share": 0.35,
+      "amount_mu": 10.5,
+      "amount_sigma": 1.2,
+      "type_weights": [0.10, 0.30, 0.25, 0.10, 0.15, 0.10],
+      "tx_lambda": 9,
+      "peak_hour_mu": 13.0,
+      "peak_hour_sigma": 3.0,
+      "segment_weights": [0.40, 0.20, 0.28, 0.12],
+      "fraud_scenario_weights": [0.35, 0.10, 0.15, 0.15, 0.10, 0.15]
+    },
+    "HDFC": {
+      "share": 0.25,
+      "amount_mu": 9.5,
+      "amount_sigma": 1.5,
+      "type_weights": [0.35, 0.10, 0.05, 0.15, 0.25, 0.10],
+      "tx_lambda": 13,
+      "peak_hour_mu": 15.0,
+      "peak_hour_sigma": 4.5,
+      "segment_weights": [0.45, 0.25, 0.18, 0.12],
+      "fraud_scenario_weights": [0.15, 0.30, 0.15, 0.15, 0.15, 0.10]
+    },
+    "ICICI": {
+      "share": 0.20,
+      "amount_mu": 9.0,
+      "amount_sigma": 1.4,
+      "type_weights": [0.20, 0.15, 0.15, 0.20, 0.15, 0.15],
+      "tx_lambda": 10,
+      "peak_hour_mu": 15.0,
+      "peak_hour_sigma": 4.0,
+      "segment_weights": [0.40, 0.25, 0.15, 0.20],
+      "fraud_scenario_weights": [0.18, 0.20, 0.18, 0.14, 0.16, 0.14]
+    },
+    "Axis": {
+      "share": 0.12,
+      "amount_mu": 8.8,
+      "amount_sigma": 1.3,
+      "type_weights": [0.35, 0.05, 0.05, 0.15, 0.10, 0.30],
+      "tx_lambda": 8,
+      "peak_hour_mu": 14.0,
+      "peak_hour_sigma": 5.0,
+      "segment_weights": [0.35, 0.25, 0.10, 0.30],
+      "fraud_scenario_weights": [0.10, 0.15, 0.35, 0.15, 0.15, 0.10]
+    },
+    "Kotak": {
+      "share": 0.08,
+      "amount_mu": 8.5,
+      "amount_sigma": 1.2,
+      "type_weights": [0.30, 0.05, 0.02, 0.38, 0.10, 0.15],
+      "tx_lambda": 7,
+      "peak_hour_mu": 14.0,
+      "peak_hour_sigma": 3.5,
+      "segment_weights": [0.30, 0.30, 0.08, 0.32],
+      "fraud_scenario_weights": [0.10, 0.25, 0.25, 0.15, 0.15, 0.10]
+    }
+  },
+  "initial_exposure_assumptions": {
+    "status": "SUPERSEDED_BY_DEC_006_bank_exposure_matrix_v1",
+    "designated_emerging_pattern_candidate": "fan_in",
+    "source_bank": "HDFC",
+    "recipient_banks_zero_initial_exposure": ["ICICI", "Axis", "Kotak"],
+    "secondary_validation_bank": "SBI",
+    "notes": "In dataset_v1 all 6 patterns are generated across banks and periods so Stage 2-3 baselines and validation can inspect every pattern. Stage 4 enforces zero labelled exposure at recipient banks by masking pre-emergence labels for the designated emerging pattern."
+  }
+}

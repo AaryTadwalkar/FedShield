@@ -1,0 +1,156 @@
+{
+  "index_sha256": "cdaa2affd0411c67cf0424000b5ca1492047ba5ba5101e5d25cac232d177ab62",
+  "fixtures": {
+    "batch_scores": 20,
+    "online_scores": 20,
+    "threshold_boundaries": 15
+  },
+  "development": {
+    "Axis": {
+      "rows": 4023,
+      "threshold": 0.7362709641456604,
+      "score_words_exact": 4023,
+      "archived_metrics_exact": true,
+      "early_may_calibration_exact": true,
+      "model_alerts_exact": 4023
+    },
+    "HDFC": {
+      "rows": 13824,
+      "threshold": 0.7441266179084778,
+      "score_words_exact": 13824,
+      "archived_metrics_exact": true,
+      "early_may_calibration_exact": true,
+      "model_alerts_exact": 13824
+    },
+    "ICICI": {
+      "rows": 8358,
+      "threshold": 0.7590333819389343,
+      "score_words_exact": 8358,
+      "archived_metrics_exact": true,
+      "early_may_calibration_exact": true,
+      "model_alerts_exact": 8358
+    },
+    "Kotak": {
+      "rows": 2373,
+      "threshold": 0.7610292434692383,
+      "score_words_exact": 2373,
+      "archived_metrics_exact": true,
+      "early_may_calibration_exact": true,
+      "model_alerts_exact": 2373
+    },
+    "SBI": {
+      "rows": 13024,
+      "threshold": 0.7864221930503845,
+      "score_words_exact": 13024,
+      "archived_metrics_exact": true,
+      "early_may_calibration_exact": true,
+      "model_alerts_exact": 13024
+    }
+  },
+  "cpu_benchmark": {
+    "torch": "2.5.1+cpu",
+    "threads": 1,
+    "time_unit": "milliseconds",
+    "method": "perf_counter_ns, sequential, warm caches, desktop CPU; no network or application policy",
+    "checkpoint_loading": {
+      "median_ms": 1.0171000000000001,
+      "p95_ms": 2.156604999999998,
+      "warmup_calls": 5,
+      "measured_calls": 30
+    },
+    "verified_bundle_loading": {
+      "median_ms": 10.3749,
+      "p95_ms": 22.034534999999995,
+      "warmup_calls": 5,
+      "measured_calls": 30
+    },
+    "raw_feature_extraction_with_validation_3_history_rows": {
+      "median_ms": 6.96375,
+      "p95_ms": 11.423984999999998,
+      "warmup_calls": 10,
+      "measured_calls": 100
+    },
+    "batch_sizes": {
+      "1": {
+        "preprocessing": {
+          "median_ms": 0.7268,
+          "p95_ms": 1.5384649999999997,
+          "warmup_calls": 10,
+          "measured_calls": 100
+        },
+        "model_scoring_and_sigmoid": {
+          "median_ms": 0.0401,
+          "p95_ms": 0.052064999999999986,
+          "warmup_calls": 10,
+          "measured_calls": 100
+        },
+        "threshold_vector_comparison": {
+          "median_ms": 0.0006,
+          "p95_ms": 0.0007,
+          "warmup_calls": 10,
+          "measured_calls": 100
+        }
+      },
+      "32": {
+        "preprocessing": {
+          "median_ms": 0.66555,
+          "p95_ms": 0.7481749999999999,
+          "warmup_calls": 10,
+          "measured_calls": 100
+        },
+        "model_scoring_and_sigmoid": {
+          "median_ms": 0.0412,
+          "p95_ms": 0.044125,
+          "warmup_calls": 10,
+          "measured_calls": 100
+        },
+        "threshold_vector_comparison": {
+          "median_ms": 0.0005,
+          "p95_ms": 0.0006,
+          "warmup_calls": 10,
+          "measured_calls": 100
+        }
+      },
+      "256": {
+        "preprocessing": {
+          "median_ms": 0.7242999999999999,
+          "p95_ms": 1.0525149999999999,
+          "warmup_calls": 10,
+          "measured_calls": 100
+        },
+        "model_scoring_and_sigmoid": {
+          "median_ms": 0.07250000000000001,
+          "p95_ms": 0.105205,
+          "warmup_calls": 10,
+          "measured_calls": 100
+        },
+        "threshold_vector_comparison": {
+          "median_ms": 0.0006,
+          "p95_ms": 0.0006,
+          "warmup_calls": 10,
+          "measured_calls": 100
+        }
+      },
+      "1024": {
+        "preprocessing": {
+          "median_ms": 0.7661,
+          "p95_ms": 1.0702949999999996,
+          "warmup_calls": 10,
+          "measured_calls": 100
+        },
+        "model_scoring_and_sigmoid": {
+          "median_ms": 0.14024999999999999,
+          "p95_ms": 0.15769499999999997,
+          "warmup_calls": 10,
+          "measured_calls": 100
+        },
+        "threshold_vector_comparison": {
+          "median_ms": 0.0007,
+          "p95_ms": 0.0008,
+          "warmup_calls": 10,
+          "measured_calls": 100
+        }
+      }
+    }
+  }
+}

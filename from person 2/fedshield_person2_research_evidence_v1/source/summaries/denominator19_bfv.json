@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "local_schedule_slot": 1,
+  "represented_round": "R8",
+  "weights": {
+    "Axis": 1,
+    "HDFC": 8,
+    "ICICI": 1,
+    "Kotak": 1,
+    "SBI": 8
+  },
+  "denominator": 19,
+  "bitwise_words": 4289,
+  "exact_may_scores": true,
+  "authorized_release": true,
+  "replay_rejected": true,
+  "remaining_noise_bits": 141,
+  "upload_bytes": 19460582,
+  "seconds": 2.1637757000280544
+}

@@ -1,0 +1,31 @@
+{
+  "rows": {
+    "Axis": {
+      "train": 12203,
+      "early": 1950,
+      "late": 2059
+    },
+    "HDFC": {
+      "train": 42436,
+      "early": 6713,
+      "late": 7248
+    },
+    "ICICI": {
+      "train": 25860,
+      "early": 4182,
+      "late": 4291
+    },
+    "Kotak": {
+      "train": 7432,
+      "early": 1189,
+      "late": 1278
+    },
+    "SBI": {
+      "train": 39709,
+      "early": 6133,
+      "late": 6748
+    }
+  },
+  "may_campaign_overlap": 0,
+  "bank_rounds_verified": 360
+}

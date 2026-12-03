@@ -1,0 +1,38 @@
+{
+  "checkout_files": {
+    "stage5c_evaluate.py": "515ffb3103e1ecc5f6cf08d7b63852351e8874adf4cdb3cbcc4f728ffd2d027d",
+    "stage5a_evaluate.py": "e9eb988a9a9b3442c388840c2f8e21019cf0f4b4fd168859a83b4a534268b4c0",
+    "stage5a_handoff.py": "5558758f72345341afcee57595d67c6508753cdc4c516f30f034715583fa4925",
+    "stage5b_multisource.py": "45cedaa16dd47fb29a1652ca6b0d64e40d17bee9e0efa3d0e32f2f83a980a378",
+    "stage2_flower.py": "3163343530da8bb9d4f16006161dd1a2e57859d45452056e7bbc577a2533a579",
+    "canonical_aggregation_v1.py": "c8d20a478368eab0a0229d97ea03d6d002b35d3f5f4a2c66a3097a1ef4b32b6d",
+    "secure_bfv_v1.py": "ab718ea5995ac9cee7924c9dc58681982ed98ff931ba815cd0975a57b9363913",
+    "prototype_bfv_v1.py": "b97b2343ef1705024c3c9bdfafa66b38793b1c32358d4775817f1adf45aa485f",
+    "configs/model_contract_v1.json": "dcb1cb1f09df184592bc4f7b8a470f21d17dc73440d85beff1726719077e65e3",
+    "configs/feature_contract_v1.json": "1a40eb40cdbbcca22d898065f30b18a90f7898248d0e7d73012d00870d294698",
+    "configs/stage5_final_config.json": "853165baa7db5033cf47736c08645e72f22b72bfaa47410bf7b101f98ca36286",
+    "requirements-person2-win311.lock": "4ba12c262d307db604ac68a2b8a011dc34c0aca5d3b32938e4b70df766d919ce",
+    "src/fraud_ml/models/mlp.py": "16daa164f227514654682f82e9c7e085fd1133a68341216f826596c81e4b994e",
+    "src/fraud_ml/data/preprocessing.py": "58b4357f0279c893e3a397d5cbc42b2a7c2fe13233c42e8e4e1d7562660d0472",
+    "src/fraud_ml/data/torch_loaders.py": "b5656d42f2469e33156e96be3522db4a0a1d19328edcffe862f02d57a7f19115",
+    "src/fraud_ml/experiments/fl_helpers.py": "64615349a0008603d8b2b52e08a11c3cae089d7616bc5545741979b352d00b8a",
+    "src/fraud_ml/evaluation/metrics.py": "c57d9e8af13816d1b85f715c4facd5ceacdab520974433aa70afe8e668f8e33f",
+    "src/fraud_ml/evaluation/emerging_metrics.py": "a06df4d85fb1384368a8a1ec6fb8ac6fa80d55936678e6baa34e46d6e9eeac14",
+    "src/fraud_ml/features/feature_engineering.py": "0135934ee0d8b9f91050e80cef34bff497a47679225867ab13d0648125e31ca1",
+    "docs/person2_stage5c_final_evaluation_v1.md": "52ca5166d5dcc655da5f65faa6591fb2acab8e24064deb624595229a336b15da",
+    "docs/person2_bfv_signed_limb_v1.md": "e1bb4c26ac0620a0d38f9afe2527b71b2a182d02aaeb6d7a060449c2c5798ce0",
+    "docs/person2_canonical_aggregation_v1.md": "d2b86db7b118b4a371fbb24c1db4a962d9cc150796e3c0ba1769eba89a45e0c2"
+  },
+  "bundle_files": {
+    "v1_verified_frozen/handoff_p2/initial_mlp_v1.pt": "eafa333df133f97155905de4828ca4e405cb1d94b595a7a6a7a2876af462d0c9",
+    "SHA256_ARTIFACT_INDEX.json": "15b921252905761257d653fe05f145b0a5b01890a0858f61b8f2af9ee8a3f5ef",
+    "sealed_final_evaluation/eval_pop_seed_999_SEALED/sealed_evaluation_lock.json": "35cd622a4a60b8711969f61b0520915542dd73320c3090476e687d90bc74f154"
+  },
+  "development_evidence": {
+    "data/versions/stage5a_handoff.json": "85183de8c77bc03cd5e440273dd2ee6e694ed1274ad781768c7684022882cd39",
+    "data/versions/person2_stage5a/101_emerging_ato_axis_allbanks_v2_42.json": "3964a79fd7de37966cd8ff1cd9e3b3478b575a4516cda75caeea2ef68037e98f",
+    "data/versions/stage5b_v1_consolidated.json": "637f56fcc7e84e7744dd4bef1d44ebb1e9f4334acf17286d08f9d7ceeaa7bcad"
+  },
+  "torch": "2.5.1+cpu",
+  "tenseal": "0.3.16"
+}

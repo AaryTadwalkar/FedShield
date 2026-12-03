@@ -1,0 +1,49 @@
+# System Patterns — FedShield (Person 1)
+
+## Stage 1–4 Summary
+- `dataset_v1` -> `dataset_v2` (`33` causal features, `bank_id` excluded via `DEC-005`, `test` locked behind `include_test=True`) -> `MODEL_CONTRACT_v1` (`FedShieldMLP 33->64->32->1`, `4,289` params, `buffers == []`, `max_fpr=0.02` val calibration via `DEC-008`) -> `emerging_ato_v1` 8-round delayed-review protocol (`DEC-009`).
+
+## Stage 5 Tuning, Threshold Freezing & Diagnostics Patterns (`DEC-010`, `DEC-012`, COMPLETE)
+See `memory-bank/diagrams/stage5_tuning_and_evaluation.md` and `docs/stage5_evaluation_report.md`.
+
+### Phase 5.1 -> 5.2 Anti-Leakage Boundary (`run_stage5_tuning.py`, `fl_helpers.py` -> `run_stage5_evaluation.py`)
+- `run_stage5_tuning.py` sweeps FL mitigations (`sample`/`equal`/`source_boost`, `FedProx mu`), MLP settings, and classical hyperparameters strictly with `include_test=False` on `Val_May`, enforced via AST unit check across `run_stage5_tuning.py` and `fl_helpers.py`.
+- `run_stage5_evaluation.py` consumes frozen `configs/stage5_final_config.json`, calibrates every bank/round/arm operating threshold strictly on `Val_May` (`select_threshold_for_max_fpr(..., max_fpr=0.02)` with `drop_intermediate=False` and finite unreachable threshold), and applies that exact frozen threshold once out-of-sample on `Test_Jun`.
+
+### Federated Kernel & CKKS Hook (`fl_helpers.py`, `run_stage5_evaluation.py`, `--ckks-json`)
+- Shared `fl_helpers.py` (`resolve_repo_path`, `rel_repo_path`, `sha256_file`, `fit_federated_r1_preprocessor`, `load_round_datasets`, `prepare_scaled_scopes`, `train_dataset_epochs_prox`, `compute_round_weights`, `run_fedprox_fl_rounds`) eliminates duplicate Stage 5/6 FL code while preserving backward-compatible re-exports in `run_stage5_tuning.py`.
+- Post-audit Tier-1 validation winner `source_boost8x_fedprox` (`source_boost=8.0`, `fedprox_mu=0.01`, `epochs=3`) remains 100% scalar-linear CKKS compatible (`sum_i w_i * Enc(theta_i)`), paired with documented Proposal §05 confirmation-timing privacy trade-offs vs unboosted `sample_fedprox_mu05`.
+- `run_stage5_evaluation.py --ckks-json <path>` validates CKKS JSON schema upfront (supporting `"threshold"`/`"val_threshold"` and multi-seed `"per_seed"`/`"pr_curve"`) or emits `PENDING_PERSON2_CKKS`.
+
+### Pure-Python Vector Visualization & Diagnostics (`src/fraud_ml/evaluation/stage5_plots.py`)
+- Generates 5 dark-slate XML-validated SVGs (`docs/plots/stage5_*.svg`) with amber hard-negative FP bars, untruncated legend/flag labels, `(seed=42)` PR clarity, dynamic `R4 Reference` markers, 7-group ablations, and leave-`Kotak`-out dominance audits.
+
+## Stage 6 Export, CKKS Hot-Swap & Reproducibility Patterns (`DEC-011`, `DEC-012`, COMPLETE)
+See `memory-bank/diagrams/stage6_deployment_handoff.md` and `docs/stage6_integration_validation.md`.
+
+- **Co-Versioned CPU Production Package (`models_export/fraud_model_v1/`):** `export_stage6_package.py` packages `model.pt` (selected Stage 5 global weights, currently `source_boost8x_fedprox` `seed=42`), federated `R1` `CausalPreprocessor` (`preprocessor.json`), dynamic `model_config.json`, `threshold_config.json` (`Val_May <= 2%` FPR), `feature_contract.json`, `label_mapping.json`, and `version_metadata.json`.
+- **Hardened Serving & Hot-Swap (`--ckks-ckpt`):** `FedShieldInferenceService` enforces float32 scaling overflow checks, uniform bool/complex rejection, duplicate-column checks, and contract alignment (`0` `flwr`/`tenseal` runtime deps); `--ckks-ckpt` normalizes whitespace/empty paths and sanitizes Check 6 `<TEMP>` logs.
+- **Reproducibility & Checksum Manifest (`configs/artifact_manifest_v1.json`):** Indexes all `.gitignore`-tracked configs/docs/results/SVGs alongside ignored data/model artifacts with live SHA-256 digests and `--refresh-manifest-only` CLI regeneration.
+
+## Research Validation & Known-Pattern Diagnostic Patterns (`DEC-013`, COMPLETE)
+See `memory-bank/diagrams/research_validation_architecture.md`, `docs/DIAGNOSTIC_KNOWN_PATTERN_PERFORMANCE.md`, and `docs/RESEARCH_VALIDATION_UPGRADE_REPORT.md`.
+
+- **Frozen `v1` Non-Breaking Contract Isolation:** Canonical `configs/*_v1.json`, `data/versions/dataset_v1/`, `data/versions/dataset_v2/`, `models_export/handoff_p2/`, and `models_export/fraud_model_v1/` stay bit-identical (`37/37` manifest SHA-256 checksums enforced by `verify_v1_contracts_untouched`) so Person 2's encrypted `FedShieldMLP (33->64->32->1)` runs remain unaffected.
+- **Disjoint Multi-Population Quarantine (`build_research_suite.py`):** Prefixed identities (`population_tag`), `independent_fraud_senders=true`, zero-overlap auditing across `account_id`/`transaction_id`/`campaign_id` (`audit_cross_population_independence`), and physical directory segregation (`development_populations/` vs `sealed_final_evaluation/eval_pop_seed_999_SEALED/`) paired with fail-closed `_assert_not_sealed_population` (`PermissionError`) and SHA-256 lock verification (`sealed_evaluation_lock.json`, `151` files, `model_evaluations_run=0`).
+- **Configurable Multi-Source, Co-Tag & 5-Bank Local Feeds (`splits.py`, `emerging.py`, `review_simulator.py`):** Accepts plural `source_banks` (`normalize_source_banks`), arbitrary `target_pattern` (`rapid_burst` with pipe-delimited `fan_out|rapid_burst` co-tag isolation), and `confirmations_mode="all_banks"` (`scorer_scope="bank_local"`, sanitized per-bank JSON feeds under `feeds/{bank}_confirmations_seed_{s}.json`).
+- **Strictly `Val_May` Feature-vs-Capacity Diagnosis (`investigate_known_pattern_limits.py`):** Confirms `FEATURE_OBSERVABILITY_AND_BAYES_OVERLAP_DOMINATE_CAPACITY` (`include_test=False` enforced by `PermissionError`); candidate causal `v2` depositor-credit + log/MAD behavioral signals (`47` dims) resolve `possible_mule_network` without cross-bank raw pooling (`Option 2`: coordinated future bump after `v1` encryption).
+
+## BFV Multi-Scheme Interfaces & Quarantined `v2_47` Candidate Architecture (`DEC-014`, COMPLETE)
+- **Additive Multi-Scheme HE Hooks (`BFV` Primary + Legacy `CKKS` Preserved):** `run_stage5_evaluation.py` (`_infer_he_scheme`, `_build_he_hook`, `--bfv-json`, `--he-json`, `--he-scheme`), `stage5_plots.py` (`FEDERATED (BFV)` badge), and `export_stage6_package.py` (`_resolve_he_export_inputs`, `--bfv-ckpt`, `--he-ckpt`, `--he-scheme`) cleanly support Person 2's final `BFV` artifacts without altering historical CKKS files or legacy `--ckks-*` APIs.
+- **Separately Versioned `v2_47` Quarantine (`feature_engineering_v2.py`, `CausalPreprocessor`, `build_v2_47_dev_bundle.py`, `export_v2_47_handoff.py`):** Preserved untouched in `deliverables/v2_47_candidate_dev/` (`2.0.0-candidate`) for comparison provenance.
+
+## Causal & Observability-Fixed `v2_47_rev2` Pattern (`DEC-015`, COMPLETE)
+- **Strict Settlement-Time Contract (`feature_engineering_v2_rev2.py`, `2.1.0-candidate`):** `build_bank_depositor_inflow_ledger_rev2()` requires explicit posting availability timestamps (`available_at`/`posted_at`/`settled_at`) and confirmed status (`SETTLED`/`POSTED`/`CLEARED`/`COMPLETED`/`AVAILABLE`), strictly disallowing initiation-time fallback (`initiation_timestamp_fallback_allowed = false`) and separating `CONFIRMED_EMPTY` from `UNAVAILABLE_MISSING_SETTLEMENT_SCHEMA`. On simulator CSVs lacking settlement fields (`DEV101`/`DEV102`), Group 2b holds unconfirmed cold-start defaults (`0.0`, `0.0`, `0.0`, `0.0`, `log1p(30*86400)`) while preserving the `47`-feature / `5,185`-parameter schema (`FedShieldMLP`, `0` buffers).
+- **Nanosecond Precision & Symmetric Non-ID Ordering:** Both `engineer_features_v2_47_rev2` and `engineer_single_transaction_v2_47_rev2` enforce strict `event_ns < decision_ns` in UTC nanosecond integer arithmetic (`_normalize_utc_naive` + `as_unit("ns")`) without ever consulting `transaction_id`, scoring equal-timestamp ties simultaneously before symmetric post-timestamp commits (`mean` for `prev_amt`, `max` for `last_inflow_amt`) for bit-exact batch/online parity.
+- **Self-Contained `deliverables_v2/` Release Pattern (`build_v2_47_rev2_handoff.py`):** Separately packages regenerated `DEV101`/`DEV102` Parquets, federated R1 scalers (`scale=1.0` for constant cold-start columns), parity fixtures, observability audit, specs, `v1_verified_frozen/`, configs, reports, and code/tests while excluding `eval_pop_seed_999_SEALED` and leaving `deliverables/` untouched.
+
+## Person 3 Local CPU Multi-Bank Application Patterns (`DEC-016`, COMPLETE)
+See `memory-bank/diagrams/stage7_8_cpu_application_architecture.md` and `docs/PERSON3_SYSTEM_REPORT.md`.
+
+- **Profile-Isolated Serving & Composite WAL Indexing (`config.py`, `shared/db_models.py`, `db/database.py`):** `ProfileSpec` binds `federated_demo_dev101` (`fedshield_v1_dev101_axis_r8_demo_v1` + `DEV101 late_may` -> `db/fedshield_dev101.db`) separately from `person1_research_v1` (`fraud_model_v1` + `dataset_v2 Test_Jun` -> `db/fedshield_research_v1.db`). `Transaction` separates `origin_bank_id` vs. `ledger_bank_id` vs. `entry_role` and defines composite indexes (`ix_tx_sender_history`, `ix_tx_receiver_history`, `ix_tx_ledger_window`, `ix_tx_status_expires`, `ix_tx_role_ts`) paired with periodic WAL checkpoint truncation.
+- **Bank-Silo Auth, Minimization & Non-Conflated Ablations (`auth.py`, `graph_engine.py`, `alerts.py`, `live_eval.py`):** All API endpoints derive bank identity strictly from API keys/Bearer tokens; `CrossBankAlertMessage` forbids `trigger_transaction_id` (`extra="forbid"`), quantizes values into discrete INR floor bins, and verifies HMAC-SHA256 + 300s TTL + `UNIQUE(alert_id, target_bank)`. `M1`–`M3` execute under `PrivacyScope.BANK_LOCAL` whereas opt-in `M4` runs exclusively on isolated temporary DBs permanently tagged `NON_PRIVATE_CENTRALIZED_SIMULATION`. `EvaluationAccountingSummary` enforces dual `unique_scoring_coverage` and `operational_processing_coverage`.

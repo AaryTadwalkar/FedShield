@@ -1,0 +1,21 @@
+{
+  "model_version": "fedshield_v1_dev101_axis_r8_demo_v1",
+  "feature_schema_version": "1.0.0",
+  "model_contract_version": "1.0.0",
+  "architecture": {
+    "architecture": "FedShieldMLP",
+    "model_version": "1.0.0",
+    "feature_contract_version": "1.0.0",
+    "input_dim": 33,
+    "hidden_dims": [
+      64,
+      32
+    ],
+    "dropout": 0.15,
+    "output_dim": 1,
+    "activation": "ReLU",
+    "normalization": null,
+    "n_parameters": 4289
+  },
+  "device": "cpu"
+}

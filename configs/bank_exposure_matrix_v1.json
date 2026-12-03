@@ -1,0 +1,393 @@
+{
+  "matrix_version": "1.0.0",
+  "emerging_protocol": {
+    "target_pattern": "possible_account_takeover",
+    "source_bank": "Axis",
+    "recipient_banks_zero_initial_exposure": [
+      "HDFC",
+      "ICICI",
+      "Kotak",
+      "SBI"
+    ],
+    "pre_emergence_phase": "T0_JanFeb",
+    "emergence_confirmation_phase": "T1_MarApr",
+    "validation_phase": "Val_May",
+    "held_out_test_phase": "Test_Jun",
+    "rationale": "possible_account_takeover is 100% computable from private bank-local causal history and provides 7-28 independent held-out test cases across every recipient bank."
+  },
+  "bank_exposure_policy": {
+    "Axis": {
+      "role": "source_bank",
+      "t0_jan_feb_allowed_patterns": [
+        "abnormal_spending",
+        "rapid_burst",
+        "fan_out",
+        "fan_in",
+        "possible_mule_network"
+      ],
+      "t1_mar_apr_allowed_patterns": [
+        "abnormal_spending",
+        "rapid_burst",
+        "possible_account_takeover",
+        "fan_out",
+        "fan_in",
+        "possible_mule_network"
+      ],
+      "t1_emerging_confirmed_count": 47,
+      "val_may_emerging_eval_count": 21,
+      "test_jun_emerging_eval_count": 26
+    },
+    "HDFC": {
+      "role": "recipient_bank",
+      "t0_jan_feb_allowed_patterns": [
+        "abnormal_spending",
+        "rapid_burst",
+        "fan_out",
+        "fan_in",
+        "possible_mule_network"
+      ],
+      "t1_mar_apr_allowed_patterns": [
+        "abnormal_spending",
+        "rapid_burst",
+        "fan_out",
+        "fan_in",
+        "possible_mule_network"
+      ],
+      "t1_emerging_confirmed_count": 0,
+      "val_may_emerging_eval_count": 10,
+      "test_jun_emerging_eval_count": 7
+    },
+    "ICICI": {
+      "role": "recipient_bank",
+      "t0_jan_feb_allowed_patterns": [
+        "abnormal_spending",
+        "rapid_burst",
+        "fan_out",
+        "fan_in",
+        "possible_mule_network"
+      ],
+      "t1_mar_apr_allowed_patterns": [
+        "abnormal_spending",
+        "rapid_burst",
+        "fan_out",
+        "fan_in",
+        "possible_mule_network"
+      ],
+      "t1_emerging_confirmed_count": 0,
+      "val_may_emerging_eval_count": 19,
+      "test_jun_emerging_eval_count": 11
+    },
+    "Kotak": {
+      "role": "recipient_bank",
+      "t0_jan_feb_allowed_patterns": [
+        "abnormal_spending",
+        "rapid_burst",
+        "fan_out",
+        "fan_in",
+        "possible_mule_network"
+      ],
+      "t1_mar_apr_allowed_patterns": [
+        "abnormal_spending",
+        "rapid_burst",
+        "fan_out",
+        "fan_in",
+        "possible_mule_network"
+      ],
+      "t1_emerging_confirmed_count": 0,
+      "val_may_emerging_eval_count": 17,
+      "test_jun_emerging_eval_count": 28
+    },
+    "SBI": {
+      "role": "recipient_bank",
+      "t0_jan_feb_allowed_patterns": [
+        "abnormal_spending",
+        "rapid_burst",
+        "fan_out",
+        "fan_in",
+        "possible_mule_network"
+      ],
+      "t1_mar_apr_allowed_patterns": [
+        "abnormal_spending",
+        "rapid_burst",
+        "fan_out",
+        "fan_in",
+        "possible_mule_network"
+      ],
+      "t1_emerging_confirmed_count": 0,
+      "val_may_emerging_eval_count": 8,
+      "test_jun_emerging_eval_count": 14
+    }
+  },
+  "measured_counts": {
+    "Axis": {
+      "T0_JanFeb": {
+        "total_tx": 2811,
+        "genuine_tx": 2743,
+        "fraud_tx": 68,
+        "patterns": {
+          "abnormal_spending": 17,
+          "rapid_burst": 17,
+          "possible_account_takeover": 20,
+          "fan_out": 3,
+          "fan_in": 8,
+          "possible_mule_network": 3
+        }
+      },
+      "T1_MarApr": {
+        "total_tx": 3365,
+        "genuine_tx": 3283,
+        "fraud_tx": 82,
+        "patterns": {
+          "abnormal_spending": 10,
+          "rapid_burst": 9,
+          "possible_account_takeover": 47,
+          "fan_out": 7,
+          "fan_in": 7,
+          "possible_mule_network": 2
+        }
+      },
+      "Val_May": {
+        "total_tx": 1979,
+        "genuine_tx": 1938,
+        "fraud_tx": 41,
+        "patterns": {
+          "abnormal_spending": 12,
+          "rapid_burst": 4,
+          "possible_account_takeover": 21,
+          "fan_out": 0,
+          "fan_in": 3,
+          "possible_mule_network": 1
+        }
+      },
+      "Test_Jun": {
+        "total_tx": 1894,
+        "genuine_tx": 1842,
+        "fraud_tx": 52,
+        "patterns": {
+          "abnormal_spending": 9,
+          "rapid_burst": 5,
+          "possible_account_takeover": 26,
+          "fan_out": 4,
+          "fan_in": 8,
+          "possible_mule_network": 0
+        }
+      }
+    },
+    "HDFC": {
+      "T0_JanFeb": {
+        "total_tx": 9778,
+        "genuine_tx": 9664,
+        "fraud_tx": 114,
+        "patterns": {
+          "abnormal_spending": 22,
+          "rapid_burst": 48,
+          "possible_account_takeover": 28,
+          "fan_out": 4,
+          "fan_in": 9,
+          "possible_mule_network": 3
+        }
+      },
+      "T1_MarApr": {
+        "total_tx": 11633,
+        "genuine_tx": 11539,
+        "fraud_tx": 94,
+        "patterns": {
+          "abnormal_spending": 9,
+          "rapid_burst": 49,
+          "possible_account_takeover": 13,
+          "fan_out": 11,
+          "fan_in": 9,
+          "possible_mule_network": 3
+        }
+      },
+      "Val_May": {
+        "total_tx": 6786,
+        "genuine_tx": 6740,
+        "fraud_tx": 46,
+        "patterns": {
+          "abnormal_spending": 9,
+          "rapid_burst": 17,
+          "possible_account_takeover": 10,
+          "fan_out": 4,
+          "fan_in": 3,
+          "possible_mule_network": 3
+        }
+      },
+      "Test_Jun": {
+        "total_tx": 6643,
+        "genuine_tx": 6585,
+        "fraud_tx": 58,
+        "patterns": {
+          "abnormal_spending": 18,
+          "rapid_burst": 24,
+          "possible_account_takeover": 7,
+          "fan_out": 0,
+          "fan_in": 8,
+          "possible_mule_network": 1
+        }
+      }
+    },
+    "ICICI": {
+      "T0_JanFeb": {
+        "total_tx": 5964,
+        "genuine_tx": 5884,
+        "fraud_tx": 80,
+        "patterns": {
+          "abnormal_spending": 17,
+          "rapid_burst": 18,
+          "possible_account_takeover": 21,
+          "fan_out": 13,
+          "fan_in": 8,
+          "possible_mule_network": 3
+        }
+      },
+      "T1_MarApr": {
+        "total_tx": 6913,
+        "genuine_tx": 6828,
+        "fraud_tx": 85,
+        "patterns": {
+          "abnormal_spending": 19,
+          "rapid_burst": 26,
+          "possible_account_takeover": 22,
+          "fan_out": 8,
+          "fan_in": 7,
+          "possible_mule_network": 3
+        }
+      },
+      "Val_May": {
+        "total_tx": 4217,
+        "genuine_tx": 4152,
+        "fraud_tx": 65,
+        "patterns": {
+          "abnormal_spending": 14,
+          "rapid_burst": 27,
+          "possible_account_takeover": 19,
+          "fan_out": 0,
+          "fan_in": 3,
+          "possible_mule_network": 2
+        }
+      },
+      "Test_Jun": {
+        "total_tx": 4028,
+        "genuine_tx": 3973,
+        "fraud_tx": 55,
+        "patterns": {
+          "abnormal_spending": 16,
+          "rapid_burst": 14,
+          "possible_account_takeover": 11,
+          "fan_out": 7,
+          "fan_in": 6,
+          "possible_mule_network": 1
+        }
+      }
+    },
+    "Kotak": {
+      "T0_JanFeb": {
+        "total_tx": 1681,
+        "genuine_tx": 1622,
+        "fraud_tx": 59,
+        "patterns": {
+          "abnormal_spending": 18,
+          "rapid_burst": 7,
+          "possible_account_takeover": 23,
+          "fan_out": 0,
+          "fan_in": 9,
+          "possible_mule_network": 2
+        }
+      },
+      "T1_MarApr": {
+        "total_tx": 1915,
+        "genuine_tx": 1805,
+        "fraud_tx": 110,
+        "patterns": {
+          "abnormal_spending": 7,
+          "rapid_burst": 47,
+          "possible_account_takeover": 39,
+          "fan_out": 4,
+          "fan_in": 9,
+          "possible_mule_network": 4
+        }
+      },
+      "Val_May": {
+        "total_tx": 1171,
+        "genuine_tx": 1119,
+        "fraud_tx": 52,
+        "patterns": {
+          "abnormal_spending": 10,
+          "rapid_burst": 13,
+          "possible_account_takeover": 17,
+          "fan_out": 8,
+          "fan_in": 2,
+          "possible_mule_network": 2
+        }
+      },
+      "Test_Jun": {
+        "total_tx": 1232,
+        "genuine_tx": 1165,
+        "fraud_tx": 67,
+        "patterns": {
+          "abnormal_spending": 6,
+          "rapid_burst": 21,
+          "possible_account_takeover": 28,
+          "fan_out": 4,
+          "fan_in": 7,
+          "possible_mule_network": 1
+        }
+      }
+    },
+    "SBI": {
+      "T0_JanFeb": {
+        "total_tx": 9148,
+        "genuine_tx": 9078,
+        "fraud_tx": 70,
+        "patterns": {
+          "abnormal_spending": 24,
+          "rapid_burst": 18,
+          "possible_account_takeover": 6,
+          "fan_out": 10,
+          "fan_in": 8,
+          "possible_mule_network": 4
+        }
+      },
+      "T1_MarApr": {
+        "total_tx": 10916,
+        "genuine_tx": 10844,
+        "fraud_tx": 72,
+        "patterns": {
+          "abnormal_spending": 43,
+          "rapid_burst": 7,
+          "possible_account_takeover": 11,
+          "fan_out": 0,
+          "fan_in": 8,
+          "possible_mule_network": 3
+        }
+      },
+      "Val_May": {
+        "total_tx": 6530,
+        "genuine_tx": 6477,
+        "fraud_tx": 53,
+        "patterns": {
+          "abnormal_spending": 28,
+          "rapid_burst": 6,
+          "possible_account_takeover": 8,
+          "fan_out": 4,
+          "fan_in": 3,
+          "possible_mule_network": 4
+        }
+      },
+      "Test_Jun": {
+        "total_tx": 6320,
+        "genuine_tx": 6263,
+        "fraud_tx": 57,
+        "patterns": {
+          "abnormal_spending": 29,
+          "rapid_burst": 7,
+          "possible_account_takeover": 14,
+          "fan_out": 0,
+          "fan_in": 7,
+          "possible_mule_network": 0
+        }
+      }
+    }
+  }
+}

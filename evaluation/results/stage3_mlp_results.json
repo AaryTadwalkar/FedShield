@@ -1,0 +1,928 @@
+{
+  "experiment": "stage3_mlp",
+  "dataset_version": "dataset_v2",
+  "feature_contract_version": "1.0.0",
+  "n_features": 33,
+  "seed": 42,
+  "test_split_touched": false,
+  "training_hyperparameters": {
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "loss": "BCEWithLogitsLoss",
+    "max_pos_weight": 50.0,
+    "batch_size": 256,
+    "epochs": 15,
+    "dropout": 0.15,
+    "max_fpr_target": 0.02
+  },
+  "candidate_comparison": {
+    "candidates": [
+      {
+        "hidden_dims": [
+          64,
+          32
+        ],
+        "n_parameters": 4289,
+        "best_epoch": 12,
+        "best_val_ap": 0.45708829684571556,
+        "final_val_ap": 0.453606,
+        "val_roc_auc": 0.9443535571700217,
+        "target_max_fpr": 0.02,
+        "val_recall_at_target_fpr": 0.5369649805447471,
+        "val_recall_at_2pct_fpr": 0.5369649805447471,
+        "val_threshold": 0.6387622952461243,
+        "fit_time_sec": 21.915,
+        "epoch_history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.815041,
+            "val_ap": 0.384243,
+            "val_roc_auc": 0.921572
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.608506,
+            "val_ap": 0.410653,
+            "val_roc_auc": 0.935927
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.557762,
+            "val_ap": 0.395181,
+            "val_roc_auc": 0.936464
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.536273,
+            "val_ap": 0.422121,
+            "val_roc_auc": 0.935645
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.523407,
+            "val_ap": 0.426622,
+            "val_roc_auc": 0.938252
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.500773,
+            "val_ap": 0.412693,
+            "val_roc_auc": 0.938326
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.503512,
+            "val_ap": 0.417723,
+            "val_roc_auc": 0.938718
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.490243,
+            "val_ap": 0.449253,
+            "val_roc_auc": 0.943952
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.487198,
+            "val_ap": 0.436726,
+            "val_roc_auc": 0.939591
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.487304,
+            "val_ap": 0.43574,
+            "val_roc_auc": 0.942572
+          },
+          {
+            "epoch": 11,
+            "train_loss": 0.481156,
+            "val_ap": 0.429473,
+            "val_roc_auc": 0.941223
+          },
+          {
+            "epoch": 12,
+            "train_loss": 0.470744,
+            "val_ap": 0.457088,
+            "val_roc_auc": 0.944354
+          },
+          {
+            "epoch": 13,
+            "train_loss": 0.469309,
+            "val_ap": 0.439814,
+            "val_roc_auc": 0.941807
+          },
+          {
+            "epoch": 14,
+            "train_loss": 0.468634,
+            "val_ap": 0.408718,
+            "val_roc_auc": 0.939618
+          },
+          {
+            "epoch": 15,
+            "train_loss": 0.465725,
+            "val_ap": 0.453606,
+            "val_roc_auc": 0.943015
+          }
+        ]
+      },
+      {
+        "hidden_dims": [
+          32,
+          16
+        ],
+        "n_parameters": 1633,
+        "best_epoch": 10,
+        "best_val_ap": 0.4328818894374588,
+        "final_val_ap": 0.383207,
+        "val_roc_auc": 0.9393423960687932,
+        "target_max_fpr": 0.02,
+        "val_recall_at_target_fpr": 0.5330739299610895,
+        "val_recall_at_2pct_fpr": 0.5330739299610895,
+        "val_threshold": 0.6625848412513733,
+        "fit_time_sec": 10.935,
+        "epoch_history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.860009,
+            "val_ap": 0.292503,
+            "val_roc_auc": 0.899408
+          },
+          {
+            "epoch": 2,
+            "train_loss": 0.647497,
+            "val_ap": 0.396673,
+            "val_roc_auc": 0.936879
+          },
+          {
+            "epoch": 3,
+            "train_loss": 0.584727,
+            "val_ap": 0.401382,
+            "val_roc_auc": 0.936378
+          },
+          {
+            "epoch": 4,
+            "train_loss": 0.551478,
+            "val_ap": 0.401537,
+            "val_roc_auc": 0.936645
+          },
+          {
+            "epoch": 5,
+            "train_loss": 0.546922,
+            "val_ap": 0.414603,
+            "val_roc_auc": 0.937075
+          },
+          {
+            "epoch": 6,
+            "train_loss": 0.523153,
+            "val_ap": 0.40223,
+            "val_roc_auc": 0.936318
+          },
+          {
+            "epoch": 7,
+            "train_loss": 0.518875,
+            "val_ap": 0.406333,
+            "val_roc_auc": 0.937452
+          },
+          {
+            "epoch": 8,
+            "train_loss": 0.51026,
+            "val_ap": 0.432392,
+            "val_roc_auc": 0.942823
+          },
+          {
+            "epoch": 9,
+            "train_loss": 0.505738,
+            "val_ap": 0.427884,
+            "val_roc_auc": 0.938953
+          },
+          {
+            "epoch": 10,
+            "train_loss": 0.503149,
+            "val_ap": 0.432882,
+            "val_roc_auc": 0.939342
+          },
+          {
+            "epoch": 11,
+            "train_loss": 0.49277,
+            "val_ap": 0.427799,
+            "val_roc_auc": 0.939023
+          },
+          {
+            "epoch": 12,
+            "train_loss": 0.494045,
+            "val_ap": 0.432273,
+            "val_roc_auc": 0.940179
+          },
+          {
+            "epoch": 13,
+            "train_loss": 0.489643,
+            "val_ap": 0.419046,
+            "val_roc_auc": 0.939254
+          },
+          {
+            "epoch": 14,
+            "train_loss": 0.486282,
+            "val_ap": 0.420033,
+            "val_roc_auc": 0.938512
+          },
+          {
+            "epoch": 15,
+            "train_loss": 0.484396,
+            "val_ap": 0.383207,
+            "val_roc_auc": 0.937875
+          }
+        ]
+      }
+    ],
+    "selected_architecture": {
+      "hidden_dims": [
+        64,
+        32
+      ],
+      "n_parameters": 4289,
+      "selection_criterion": "centralized_val_average_precision",
+      "selected_val_ap": 0.45708829684571556
+    }
+  },
+  "local_bank_models": {
+    "SBI": {
+      "bank_id": "SBI",
+      "training_scope": "BANK-LOCAL SILO ONLY",
+      "n_train": 20064,
+      "n_train_pos": 142,
+      "n_val": 6530,
+      "n_val_pos": 53,
+      "pos_weight": 50.0,
+      "best_epoch": 5,
+      "fit_time_sec": 3.126,
+      "threshold_selection": {
+        "threshold": 0.49106648564338684,
+        "val_recall": 0.41509433962264153,
+        "val_fpr": 0.016056816427358345,
+        "val_precision": 0.1746031746031746,
+        "target_max_fpr": 0.02
+      },
+      "val_metrics": {
+        "n_samples": 6530,
+        "n_positives": 53,
+        "prevalence": 0.008116385911179172,
+        "average_precision": 0.28507737126964106,
+        "roc_auc": 0.8886276840256233,
+        "threshold": 0.49106648564338684,
+        "precision": 0.1746031746031746,
+        "recall": 0.41509433962264153,
+        "f1": 0.24581005586592178,
+        "fpr": 0.016056816427358345,
+        "tp": 22,
+        "fp": 104,
+        "fn": 31,
+        "tn": 6373,
+        "recall_at_fpr": {
+          "0.01": {
+            "recall": 0.33962264150943394,
+            "actual_fpr": 0.008645978076269878,
+            "threshold": 0.6278356909751892
+          },
+          "0.02": {
+            "recall": 0.41509433962264153,
+            "actual_fpr": 0.016056816427358345,
+            "threshold": 0.49106648564338684
+          },
+          "0.05": {
+            "recall": 0.49056603773584906,
+            "actual_fpr": 0.04353867531264474,
+            "threshold": 0.3676774501800537
+          }
+        }
+      },
+      "val_per_pattern_recall": {
+        "abnormal_spending": {
+          "count": 28,
+          "detected": 10,
+          "recall": 0.35714285714285715,
+          "mean_prob": 0.4385749420949391
+        },
+        "fan_in": {
+          "count": 3,
+          "detected": 0,
+          "recall": 0.0,
+          "mean_prob": 0.20320785293976465
+        },
+        "fan_out": {
+          "count": 4,
+          "detected": 4,
+          "recall": 1.0,
+          "mean_prob": 0.8305628448724747
+        },
+        "possible_account_takeover": {
+          "count": 8,
+          "detected": 2,
+          "recall": 0.25,
+          "mean_prob": 0.36615493055433035
+        },
+        "possible_mule_network": {
+          "count": 4,
+          "detected": 0,
+          "recall": 0.0,
+          "mean_prob": 0.19223225489258766
+        },
+        "rapid_burst": {
+          "count": 6,
+          "detected": 6,
+          "recall": 1.0,
+          "mean_prob": 0.8878840953111649
+        }
+      },
+      "checkpoint_path": "models_export/stage3_checkpoints/local_SBI_mlp.pt",
+      "preprocessor_path": "models_export/stage3_checkpoints/local_SBI_preprocessor.json"
+    },
+    "HDFC": {
+      "bank_id": "HDFC",
+      "training_scope": "BANK-LOCAL SILO ONLY",
+      "n_train": 21411,
+      "n_train_pos": 208,
+      "n_val": 6786,
+      "n_val_pos": 46,
+      "pos_weight": 50.0,
+      "best_epoch": 15,
+      "fit_time_sec": 3.113,
+      "threshold_selection": {
+        "threshold": 0.8154354095458984,
+        "val_recall": 0.5434782608695652,
+        "val_fpr": 0.004747774480712166,
+        "val_precision": 0.43859649122807015,
+        "target_max_fpr": 0.02
+      },
+      "val_metrics": {
+        "n_samples": 6786,
+        "n_positives": 46,
+        "prevalence": 0.006778661951075744,
+        "average_precision": 0.4653956302198371,
+        "roc_auc": 0.953905947619662,
+        "threshold": 0.8154354095458984,
+        "precision": 0.43859649122807015,
+        "recall": 0.5434782608695652,
+        "f1": 0.4854368932038835,
+        "fpr": 0.004747774480712166,
+        "tp": 25,
+        "fp": 32,
+        "fn": 21,
+        "tn": 6708,
+        "recall_at_fpr": {
+          "0.01": {
+            "recall": 0.5434782608695652,
+            "actual_fpr": 0.004747774480712166,
+            "threshold": 0.8154354095458984
+          },
+          "0.02": {
+            "recall": 0.5434782608695652,
+            "actual_fpr": 0.004747774480712166,
+            "threshold": 0.8154354095458984
+          },
+          "0.05": {
+            "recall": 0.6739130434782609,
+            "actual_fpr": 0.047922848664688426,
+            "threshold": 0.45852187275886536
+          }
+        }
+      },
+      "val_per_pattern_recall": {
+        "abnormal_spending": {
+          "count": 9,
+          "detected": 3,
+          "recall": 0.3333333333333333,
+          "mean_prob": 0.5678120425177945
+        },
+        "fan_in": {
+          "count": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333,
+          "mean_prob": 0.5006059408187866
+        },
+        "fan_out": {
+          "count": 4,
+          "detected": 3,
+          "recall": 0.75,
+          "mean_prob": 0.7902510762214661
+        },
+        "possible_account_takeover": {
+          "count": 10,
+          "detected": 4,
+          "recall": 0.4,
+          "mean_prob": 0.5086131550371646
+        },
+        "possible_mule_network": {
+          "count": 3,
+          "detected": 0,
+          "recall": 0.0,
+          "mean_prob": 0.4460693299770355
+        },
+        "rapid_burst": {
+          "count": 17,
+          "detected": 14,
+          "recall": 0.8235294117647058,
+          "mean_prob": 0.8680472036494928
+        }
+      },
+      "checkpoint_path": "models_export/stage3_checkpoints/local_HDFC_mlp.pt",
+      "preprocessor_path": "models_export/stage3_checkpoints/local_HDFC_preprocessor.json"
+    },
+    "ICICI": {
+      "bank_id": "ICICI",
+      "training_scope": "BANK-LOCAL SILO ONLY",
+      "n_train": 12877,
+      "n_train_pos": 165,
+      "n_val": 4217,
+      "n_val_pos": 65,
+      "pos_weight": 50.0,
+      "best_epoch": 14,
+      "fit_time_sec": 1.949,
+      "threshold_selection": {
+        "threshold": 0.7422996163368225,
+        "val_recall": 0.5692307692307692,
+        "val_fpr": 0.016859344894026976,
+        "val_precision": 0.34579439252336447,
+        "target_max_fpr": 0.02
+      },
+      "val_metrics": {
+        "n_samples": 4217,
+        "n_positives": 65,
+        "prevalence": 0.015413801280531183,
+        "average_precision": 0.518664870352742,
+        "roc_auc": 0.9136875648436343,
+        "threshold": 0.7422996163368225,
+        "precision": 0.34579439252336447,
+        "recall": 0.5692307692307692,
+        "f1": 0.43023255813953487,
+        "fpr": 0.016859344894026976,
+        "tp": 37,
+        "fp": 70,
+        "fn": 28,
+        "tn": 4082,
+        "recall_at_fpr": {
+          "0.01": {
+            "recall": 0.49230769230769234,
+            "actual_fpr": 0.004576107899807322,
+            "threshold": 0.8901042938232422
+          },
+          "0.02": {
+            "recall": 0.5692307692307692,
+            "actual_fpr": 0.016859344894026976,
+            "threshold": 0.7422996163368225
+          },
+          "0.05": {
+            "recall": 0.6307692307692307,
+            "actual_fpr": 0.0476878612716763,
+            "threshold": 0.6191827654838562
+          }
+        }
+      },
+      "val_per_pattern_recall": {
+        "abnormal_spending": {
+          "count": 14,
+          "detected": 5,
+          "recall": 0.35714285714285715,
+          "mean_prob": 0.5091896972600937
+        },
+        "fan_in": {
+          "count": 3,
+          "detected": 0,
+          "recall": 0.0,
+          "mean_prob": 0.47313212354977924
+        },
+        "possible_account_takeover": {
+          "count": 19,
+          "detected": 9,
+          "recall": 0.47368421052631576,
+          "mean_prob": 0.632802319768081
+        },
+        "possible_mule_network": {
+          "count": 2,
+          "detected": 1,
+          "recall": 0.5,
+          "mean_prob": 0.5247770994901657
+        },
+        "rapid_burst": {
+          "count": 27,
+          "detected": 22,
+          "recall": 0.8148148148148148,
+          "mean_prob": 0.8594427510268159
+        }
+      },
+      "checkpoint_path": "models_export/stage3_checkpoints/local_ICICI_mlp.pt",
+      "preprocessor_path": "models_export/stage3_checkpoints/local_ICICI_preprocessor.json"
+    },
+    "Axis": {
+      "bank_id": "Axis",
+      "training_scope": "BANK-LOCAL SILO ONLY",
+      "n_train": 6176,
+      "n_train_pos": 150,
+      "n_val": 1979,
+      "n_val_pos": 41,
+      "pos_weight": 40.1733,
+      "best_epoch": 12,
+      "fit_time_sec": 0.966,
+      "threshold_selection": {
+        "threshold": 0.7416586875915527,
+        "val_recall": 0.3170731707317073,
+        "val_fpr": 0.018575851393188854,
+        "val_precision": 0.2653061224489796,
+        "target_max_fpr": 0.02
+      },
+      "val_metrics": {
+        "n_samples": 1979,
+        "n_positives": 41,
+        "prevalence": 0.020717534108135423,
+        "average_precision": 0.3401441428854645,
+        "roc_auc": 0.8694152885801302,
+        "threshold": 0.7416586875915527,
+        "precision": 0.2653061224489796,
+        "recall": 0.3170731707317073,
+        "f1": 0.28888888888888886,
+        "fpr": 0.018575851393188854,
+        "tp": 13,
+        "fp": 36,
+        "fn": 28,
+        "tn": 1902,
+        "recall_at_fpr": {
+          "0.01": {
+            "recall": 0.2926829268292683,
+            "actual_fpr": 0.00980392156862745,
+            "threshold": 0.890526294708252
+          },
+          "0.02": {
+            "recall": 0.3170731707317073,
+            "actual_fpr": 0.018575851393188854,
+            "threshold": 0.7416586875915527
+          },
+          "0.05": {
+            "recall": 0.4878048780487805,
+            "actual_fpr": 0.047987616099071206,
+            "threshold": 0.6285988688468933
+          }
+        }
+      },
+      "val_per_pattern_recall": {
+        "abnormal_spending": {
+          "count": 12,
+          "detected": 5,
+          "recall": 0.4166666666666667,
+          "mean_prob": 0.6544473464600742
+        },
+        "fan_in": {
+          "count": 3,
+          "detected": 0,
+          "recall": 0.0,
+          "mean_prob": 0.4440530836582184
+        },
+        "possible_account_takeover": {
+          "count": 21,
+          "detected": 5,
+          "recall": 0.23809523809523808,
+          "mean_prob": 0.5791914157924198
+        },
+        "possible_mule_network": {
+          "count": 1,
+          "detected": 0,
+          "recall": 0.0,
+          "mean_prob": 0.7161391973495483
+        },
+        "rapid_burst": {
+          "count": 4,
+          "detected": 3,
+          "recall": 0.75,
+          "mean_prob": 0.9081600159406662
+        }
+      },
+      "checkpoint_path": "models_export/stage3_checkpoints/local_Axis_mlp.pt",
+      "preprocessor_path": "models_export/stage3_checkpoints/local_Axis_preprocessor.json"
+    },
+    "Kotak": {
+      "bank_id": "Kotak",
+      "training_scope": "BANK-LOCAL SILO ONLY",
+      "n_train": 3596,
+      "n_train_pos": 169,
+      "n_val": 1171,
+      "n_val_pos": 52,
+      "pos_weight": 20.2781,
+      "best_epoch": 15,
+      "fit_time_sec": 0.637,
+      "threshold_selection": {
+        "threshold": 0.7037928104400635,
+        "val_recall": 0.5,
+        "val_fpr": 0.010723860589812333,
+        "val_precision": 0.6842105263157895,
+        "target_max_fpr": 0.02
+      },
+      "val_metrics": {
+        "n_samples": 1171,
+        "n_positives": 52,
+        "prevalence": 0.0444064901793339,
+        "average_precision": 0.5950853871096089,
+        "roc_auc": 0.9276998693888774,
+        "threshold": 0.7037928104400635,
+        "precision": 0.6842105263157895,
+        "recall": 0.5,
+        "f1": 0.5777777777777777,
+        "fpr": 0.010723860589812333,
+        "tp": 26,
+        "fp": 12,
+        "fn": 26,
+        "tn": 1107,
+        "recall_at_fpr": {
+          "0.01": {
+            "recall": 0.46153846153846156,
+            "actual_fpr": 0.0035746201966041107,
+            "threshold": 0.9009631276130676
+          },
+          "0.02": {
+            "recall": 0.5,
+            "actual_fpr": 0.010723860589812333,
+            "threshold": 0.7037928104400635
+          },
+          "0.05": {
+            "recall": 0.6346153846153846,
+            "actual_fpr": 0.04647006255585344,
+            "threshold": 0.5603771209716797
+          }
+        }
+      },
+      "val_per_pattern_recall": {
+        "abnormal_spending": {
+          "count": 10,
+          "detected": 3,
+          "recall": 0.3,
+          "mean_prob": 0.564407679438591
+        },
+        "fan_in": {
+          "count": 2,
+          "detected": 0,
+          "recall": 0.0,
+          "mean_prob": 0.41852201521396637
+        },
+        "fan_out": {
+          "count": 8,
+          "detected": 6,
+          "recall": 0.75,
+          "mean_prob": 0.7943937890231609
+        },
+        "possible_account_takeover": {
+          "count": 17,
+          "detected": 7,
+          "recall": 0.4117647058823529,
+          "mean_prob": 0.5879213862559375
+        },
+        "possible_mule_network": {
+          "count": 2,
+          "detected": 0,
+          "recall": 0.0,
+          "mean_prob": 0.5535441935062408
+        },
+        "rapid_burst": {
+          "count": 13,
+          "detected": 10,
+          "recall": 0.7692307692307693,
+          "mean_prob": 0.8361146770990812
+        }
+      },
+      "checkpoint_path": "models_export/stage3_checkpoints/local_Kotak_mlp.pt",
+      "preprocessor_path": "models_export/stage3_checkpoints/local_Kotak_preprocessor.json"
+    }
+  },
+  "local_bank_summary": {
+    "max_fpr_budget": 0.02,
+    "mean_ap": 0.4408734803674587,
+    "std_ap": 0.11388852041347727,
+    "min_ap": 0.28507737126964106,
+    "worst_bank_ap": "SBI",
+    "max_ap": 0.5950853871096089,
+    "best_bank_ap": "Kotak",
+    "mean_roc_auc": 0.9106672708915855,
+    "std_roc_auc": 0.02951706010485716,
+    "mean_recall_at_target_fpr": 0.46897530809093657,
+    "std_recall_at_target_fpr": 0.09224076871593268,
+    "min_recall_at_target_fpr": 0.3170731707317073,
+    "worst_bank_recall_at_target_fpr": "Axis",
+    "max_recall_at_target_fpr": 0.5692307692307692,
+    "best_bank_recall_at_target_fpr": "ICICI",
+    "mean_recall_at_2pct_fpr": 0.46897530809093657,
+    "std_recall_at_2pct_fpr": 0.09224076871593268,
+    "min_recall_at_2pct_fpr": 0.3170731707317073,
+    "worst_bank_recall_at_2pct_fpr": "Axis",
+    "max_recall_at_2pct_fpr": 0.5692307692307692,
+    "best_bank_recall_at_2pct_fpr": "ICICI",
+    "mean_f1": 0.4056292347752013
+  },
+  "centralized_reference": {
+    "training_scope": "NON-PRIVATE POOLED REFERENCE",
+    "warning": "Non-private pooled upper-bound reference only; never privacy-preserving.",
+    "n_train": 64124,
+    "n_train_pos": 834,
+    "n_val": 20683,
+    "n_val_pos": 257,
+    "pos_weight": 50.0,
+    "best_epoch": 12,
+    "fit_time_sec": 21.915,
+    "threshold_selection": {
+      "threshold": 0.6387622952461243,
+      "val_recall": 0.5369649805447471,
+      "val_fpr": 0.01777146773719769,
+      "val_precision": 0.2754491017964072,
+      "target_max_fpr": 0.02
+    },
+    "val_metrics": {
+      "n_samples": 20683,
+      "n_positives": 257,
+      "prevalence": 0.012425663588454285,
+      "average_precision": 0.45708829684571556,
+      "roc_auc": 0.9443535571700217,
+      "threshold": 0.6387622952461243,
+      "precision": 0.2754491017964072,
+      "recall": 0.5369649805447471,
+      "f1": 0.3641160949868074,
+      "fpr": 0.01777146773719769,
+      "tp": 138,
+      "fp": 363,
+      "fn": 119,
+      "tn": 20063,
+      "recall_at_fpr": {
+        "0.01": {
+          "recall": 0.5058365758754864,
+          "actual_fpr": 0.007784196612160971,
+          "threshold": 0.7224043011665344
+        },
+        "0.02": {
+          "recall": 0.5369649805447471,
+          "actual_fpr": 0.01777146773719769,
+          "threshold": 0.6387622952461243
+        },
+        "0.05": {
+          "recall": 0.6303501945525292,
+          "actual_fpr": 0.04934886908841672,
+          "threshold": 0.5401221513748169
+        }
+      }
+    },
+    "val_per_pattern_recall": {
+      "abnormal_spending": {
+        "count": 73,
+        "detected": 27,
+        "recall": 0.3698630136986301,
+        "mean_prob": 0.6074238204786375
+      },
+      "fan_in": {
+        "count": 14,
+        "detected": 12,
+        "recall": 0.8571428571428571,
+        "mean_prob": 0.913225708263261
+      },
+      "fan_out": {
+        "count": 16,
+        "detected": 12,
+        "recall": 0.75,
+        "mean_prob": 0.82035599835217
+      },
+      "possible_account_takeover": {
+        "count": 75,
+        "detected": 32,
+        "recall": 0.4266666666666667,
+        "mean_prob": 0.6031684357424577
+      },
+      "possible_mule_network": {
+        "count": 12,
+        "detected": 0,
+        "recall": 0.0,
+        "mean_prob": 0.3738769156237443
+      },
+      "rapid_burst": {
+        "count": 67,
+        "detected": 55,
+        "recall": 0.8208955223880597,
+        "mean_prob": 0.8552006417468413
+      }
+    },
+    "checkpoint_path": "models_export/stage3_checkpoints/centralized_mlp.pt",
+    "preprocessor_path": "models_export/stage3_checkpoints/centralized_preprocessor.json"
+  },
+  "handoff_artifacts": {
+    "handoff_p2": {
+      "initial_weights_path": "models_export/handoff_p2/initial_mlp_v1.pt",
+      "mlp_config_path": "models_export/handoff_p2/mlp_config_v1.json",
+      "test_batch_path": "models_export/handoff_p2/test_batch_v1.pt",
+      "checkpoint_roundtrip_max_diff": 0.0,
+      "vector_roundtrip_max_diff": 0.0,
+      "test_batch_shape": [
+        32,
+        33
+      ],
+      "test_batch_logits_shape": [
+        32,
+        1
+      ],
+      "test_batch_initial_loss": 0.728924
+    },
+    "provisional_mlp_v1": {
+      "package_dir": "models_export/provisional_mlp_v1",
+      "model_path": "models_export/provisional_mlp_v1/model.pt",
+      "preprocessor_path": "models_export/provisional_mlp_v1/preprocessor.json",
+      "model_config_path": "models_export/provisional_mlp_v1/model_config.json",
+      "threshold_config_path": "models_export/provisional_mlp_v1/threshold_config.json",
+      "provisional": true
+    }
+  },
+  "cpu_inference_verification": {
+    "n_samples_scored": 20,
+    "model_version": "provisional_mlp_v1",
+    "provisional": true,
+    "threshold": 0.6387622952461243,
+    "n_flagged_fraud_from_features": 3,
+    "sample_feature_predictions_preview": [
+      {
+        "transaction_id": "TXN_00000075_4d828f41",
+        "example_category": "genuine_daytime",
+        "fraud_probability": 0.14077138900756836,
+        "decision": "GENUINE",
+        "threshold": 0.6387622952461243,
+        "model_version": "provisional_mlp_v1",
+        "provisional": true
+      },
+      {
+        "transaction_id": "TXN_00000077_8cb9cef4",
+        "example_category": "genuine_daytime",
+        "fraud_probability": 0.21254704892635345,
+        "decision": "GENUINE",
+        "threshold": 0.6387622952461243,
+        "model_version": "provisional_mlp_v1",
+        "provisional": true
+      },
+      {
+        "transaction_id": "TXN_00000102_5d314cee",
+        "example_category": "genuine_daytime",
+        "fraud_probability": 0.15152885019779205,
+        "decision": "GENUINE",
+        "threshold": 0.6387622952461243,
+        "model_version": "provisional_mlp_v1",
+        "provisional": true
+      }
+    ],
+    "sample_fraud_feature_predictions_preview": [
+      {
+        "transaction_id": "TXN_00000936_19ee6f90",
+        "example_category": "pattern:abnormal_spending",
+        "fraud_probability": 0.2957197427749634,
+        "decision": "GENUINE",
+        "threshold": 0.6387622952461243,
+        "model_version": "provisional_mlp_v1",
+        "provisional": true
+      },
+      {
+        "transaction_id": "TXN_00001090_0790a29a",
+        "example_category": "pattern:abnormal_spending",
+        "fraud_probability": 0.5406670570373535,
+        "decision": "GENUINE",
+        "threshold": 0.6387622952461243,
+        "model_version": "provisional_mlp_v1",
+        "provisional": true
+      },
+      {
+        "transaction_id": "TXN_00003074_83351000",
+        "example_category": "pattern:rapid_burst",
+        "fraud_probability": 0.5272400975227356,
+        "decision": "GENUINE",
+        "threshold": 0.6387622952461243,
+        "model_version": "provisional_mlp_v1",
+        "provisional": true
+      },
+      {
+        "transaction_id": "TXN_00003075_40697725",
+        "example_category": "pattern:rapid_burst",
+        "fraud_probability": 0.9696895480155945,
+        "decision": "FRAUD",
+        "threshold": 0.6387622952461243,
+        "model_version": "provisional_mlp_v1",
+        "provisional": true
+      }
+    ],
+    "sample_cold_start_tx_predictions_preview": [
+      {
+        "transaction_id": "TXN_00000075_4d828f41",
+        "example_category": "genuine_daytime",
+        "fraud_probability": 0.14077138900756836,
+        "decision": "GENUINE",
+        "threshold": 0.6387622952461243,
+        "model_version": "provisional_mlp_v1",
+        "provisional": true
+      },
+      {
+        "transaction_id": "TXN_00000077_8cb9cef4",
+        "example_category": "genuine_daytime",
+        "fraud_probability": 0.21254704892635345,
+        "decision": "GENUINE",
+        "threshold": 0.6387622952461243,
+        "model_version": "provisional_mlp_v1",
+        "provisional": true
+      }
+    ]
+  }
+}

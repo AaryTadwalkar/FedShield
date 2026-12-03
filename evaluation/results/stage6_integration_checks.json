@@ -1,0 +1,295 @@
+{
+  "stage": "Stage 6 Phase 6.1 & 6.2",
+  "model_version": "fraud_model_v1",
+  "provisional": false,
+  "package_dir": "models_export/fraud_model_v1",
+  "ckks_integration_status": "PENDING_PERSON2_CKKS",
+  "overall_status": "PASS",
+  "n_checks_total": 6,
+  "n_checks_passed": 6,
+  "checks": {
+    "1_feature_ordering_parity": {
+      "status": "PASS",
+      "n_features": 33,
+      "service_matches_FEATURE_COLUMNS": true,
+      "package_contract_matches_config": true,
+      "reordered_df_and_dict_max_abs_diff": 0.0,
+      "tolerance": 1e-06
+    },
+    "2_scaling_and_missing_value_parity": {
+      "status": "PASS",
+      "preprocessor_n_samples": 29284,
+      "mean_max_abs_diff": 0.0,
+      "scale_max_abs_diff": 0.0,
+      "val_transform_max_abs_diff": 0.0,
+      "binary_columns_unscaled_diff": 0.0,
+      "cold_start_defaults_verified": true,
+      "raw_tx_vs_feature_vector_max_abs_diff": 0.0,
+      "tolerance": 1e-06
+    },
+    "3_score_shape_and_output_contract": {
+      "status": "PASS",
+      "single_input_formats_verified": [
+        "predict_from_features_1d_ndarray",
+        "predict_from_features_dict",
+        "predict_from_features_2d_single",
+        "predict_from_features_df_single",
+        "predict_from_features_tensor_single",
+        "predict_from_features_list"
+      ],
+      "batch_input_formats_verified": [
+        "predict_from_features_2d_batch",
+        "predict_from_features_df_batch",
+        "predict_batch_single_1d",
+        "predict_batch_dict",
+        "predict_batch_multi_df"
+      ],
+      "expected_response_keys": [
+        "decision",
+        "fraud_probability",
+        "model_version",
+        "provisional",
+        "threshold"
+      ],
+      "model_version": "fraud_model_v1",
+      "provisional": false,
+      "all_outputs_finite_and_valid": true
+    },
+    "4_threshold_and_pattern_label_consistency": {
+      "status": "PASS",
+      "service_threshold": 0.63409423828125,
+      "threshold_config_matches": true,
+      "format_boundary_flip": {
+        "below_thr_decision": "GENUINE",
+        "at_thr_decision": "FRAUD",
+        "above_thr_decision": "FRAUD"
+      },
+      "live_vector_boundary_flip": {
+        "below_prob": 0.6340941786766052,
+        "below_decision": "GENUINE",
+        "above_prob": 0.63409423828125,
+        "above_decision": "FRAUD"
+      },
+      "label_mapping_aligned_with_config": true,
+      "feature_contract_aligned_with_config": true
+    },
+    "5_cpu_only_reference_numerical_parity": {
+      "status": "PASS",
+      "all_params_on_cpu": true,
+      "model_in_eval_mode": true,
+      "zero_state_buffers": true,
+      "n_parameters": 4289,
+      "flwr_in_sys_modules": false,
+      "tenseal_in_sys_modules": false,
+      "regression_direct_cpu_vs_service_max_diff": 0.0,
+      "val_may_direct_cpu_vs_service_max_diff": 0.0,
+      "regression_fixture_vs_service_max_diff": 0.0,
+      "stage5_test_jun_service_reproduction": {
+        "status": "PASS",
+        "exact_match_within_tol": true,
+        "tolerance": 1e-06,
+        "max_abs_diff": 0.0,
+        "abs_diffs": {
+          "pooled_val_threshold": 0.0,
+          "pooled_ap": 0.0,
+          "pooled_roc_auc": 0.0,
+          "pooled_fpr": 0.0,
+          "pooled_precision": 0.0,
+          "pooled_recall": 0.0,
+          "pooled_f1": 0.0,
+          "pooled_emerging_recall": 0.0,
+          "source_emerging_recall": 0.0,
+          "mean_recipient_emerging_recall": 0.0,
+          "worst_recipient_emerging_recall": 0.0
+        },
+        "measured": {
+          "pooled_val_threshold": 0.63409423828125,
+          "pooled_ap": 0.28031447052201974,
+          "pooled_roc_auc": 0.9104727996409259,
+          "pooled_fpr": 0.022493443615089773,
+          "pooled_precision": 0.21616871704745166,
+          "pooled_recall": 0.42560553633217996,
+          "pooled_f1": 0.2867132867132867,
+          "pooled_emerging_recall": 0.27906976744186046,
+          "source_emerging_recall": 0.3076923076923077,
+          "mean_recipient_emerging_recall": 0.16558441558441558,
+          "worst_recipient_emerging_recall": 0.09090909090909091,
+          "per_bank_summary": {
+            "Axis": {
+              "val_threshold": 0.6805099844932556,
+              "ap": 0.2649230555516151,
+              "roc_auc": 0.8955357888582645,
+              "fpr": 0.021715526601520086,
+              "f1": 0.32727272727272727,
+              "emerging_recall": 0.3076923076923077,
+              "known_macro_recall": 0.4708333333333333
+            },
+            "HDFC": {
+              "val_threshold": 0.6872514486312866,
+              "ap": 0.3458989585693882,
+              "roc_auc": 0.9232843714816851,
+              "fpr": 0.013971146545178436,
+              "f1": 0.3146067415730337,
+              "emerging_recall": 0.14285714285714285,
+              "known_macro_recall": 0.3090277777777778
+            },
+            "ICICI": {
+              "val_threshold": 0.6115671396255493,
+              "ap": 0.37528345098605714,
+              "roc_auc": 0.9240555568267624,
+              "fpr": 0.01912912157060156,
+              "f1": 0.3096774193548387,
+              "emerging_recall": 0.09090909090909091,
+              "known_macro_recall": 0.3875
+            },
+            "Kotak": {
+              "val_threshold": 0.6860571503639221,
+              "ap": 0.47547466675748495,
+              "roc_auc": 0.900762283005573,
+              "fpr": 0.030042918454935622,
+              "f1": 0.4307692307692308,
+              "emerging_recall": 0.21428571428571427,
+              "known_macro_recall": 0.37857142857142856
+            },
+            "SBI": {
+              "val_threshold": 0.6686838269233704,
+              "ap": 0.15240239696967547,
+              "roc_auc": 0.8821090727777451,
+              "fpr": 0.02410985150886157,
+              "f1": 0.1592920353982301,
+              "emerging_recall": 0.21428571428571427,
+              "known_macro_recall": 0.3891625615763547
+            }
+          }
+        },
+        "stage5_seed42_reference": {
+          "pooled_val_threshold": 0.63409423828125,
+          "pooled_ap": 0.28031447052201974,
+          "pooled_roc_auc": 0.9104727996409259,
+          "pooled_fpr": 0.022493443615089773,
+          "pooled_precision": 0.21616871704745166,
+          "pooled_recall": 0.42560553633217996,
+          "pooled_f1": 0.2867132867132867,
+          "pooled_emerging_recall": 0.27906976744186046,
+          "source_emerging_recall": 0.3076923076923077,
+          "mean_recipient_emerging_recall": 0.16558441558441558,
+          "worst_recipient_emerging_recall": 0.09090909090909091
+        }
+      }
+    },
+    "6_graceful_failure_invalid_inputs": {
+      "status": "PASS",
+      "n_cases": 9,
+      "n_passed": 9,
+      "cases": [
+        {
+          "case": "missing_feature_column",
+          "status": "PASS",
+          "expected_exception": "ValueError",
+          "actual_exception": "ValueError",
+          "message": "Missing feature columns: ['amount']"
+        },
+        {
+          "case": "wrong_1d_vector_length",
+          "status": "PASS",
+          "expected_exception": "ValueError",
+          "actual_exception": "ValueError",
+          "message": "Expected 33 features, got shape (10,)."
+        },
+        {
+          "case": "nan_value",
+          "status": "PASS",
+          "expected_exception": "ValueError",
+          "actual_exception": "ValueError",
+          "message": "Feature matrix contains NaN or Inf values."
+        },
+        {
+          "case": "inf_value",
+          "status": "PASS",
+          "expected_exception": "ValueError",
+          "actual_exception": "ValueError",
+          "message": "Feature array contains NaN or Inf values."
+        },
+        {
+          "case": "non_numeric_feature_string",
+          "status": "PASS",
+          "expected_exception": "ValueError",
+          "actual_exception": "ValueError",
+          "message": "Feature 'amount' must be a finite real numeric scalar, got str."
+        },
+        {
+          "case": "bool_feature",
+          "status": "PASS",
+          "expected_exception": "ValueError",
+          "actual_exception": "ValueError",
+          "message": "Feature 'amount' must be a finite real numeric scalar, got bool."
+        },
+        {
+          "case": "missing_required_raw_tx_field",
+          "status": "PASS",
+          "expected_exception": "ValueError",
+          "actual_exception": "ValueError",
+          "message": "Missing required transaction fields: ['amount']"
+        },
+        {
+          "case": "empty_batch",
+          "status": "PASS",
+          "expected_exception": "ValueError",
+          "actual_exception": "ValueError",
+          "message": "Input feature DataFrame cannot be empty."
+        },
+        {
+          "case": "missing_package_artifact",
+          "status": "PASS",
+          "expected_exception": "FileNotFoundError",
+          "actual_exception": "FileNotFoundError",
+          "message": "Missing inference artifact: <TEMP>\\fedshield_missing_pkg_check\\model.pt"
+        }
+      ]
+    }
+  },
+  "regression_fixture_summary": [
+    {
+      "case_id": "reg_01_genuine_p2p_established",
+      "bank_id": "SBI",
+      "amount": 1850.0,
+      "fraud_probability": 0.0680946558713913,
+      "decision": "GENUINE"
+    },
+    {
+      "case_id": "reg_02_genuine_retail_routine",
+      "bank_id": "HDFC",
+      "amount": 3420.5,
+      "fraud_probability": 0.06330382823944092,
+      "decision": "GENUINE"
+    },
+    {
+      "case_id": "reg_03_genuine_salary_corporate",
+      "bank_id": "ICICI",
+      "amount": 48000.0,
+      "fraud_probability": 0.0754082128405571,
+      "decision": "GENUINE"
+    },
+    {
+      "case_id": "reg_04_high_risk_velocity_burst",
+      "bank_id": "Kotak",
+      "amount": 85000.0,
+      "fraud_probability": 0.9892633557319641,
+      "decision": "FRAUD"
+    },
+    {
+      "case_id": "reg_05_high_risk_ato_offpeak_probe_drain",
+      "bank_id": "Axis",
+      "amount": 94500.0,
+      "fraud_probability": 0.869052529335022,
+      "decision": "FRAUD"
+    },
+    {
+      "case_id": "reg_06_high_risk_rapid_fanout_new_beneficiaries",
+      "bank_id": "HDFC",
+      "amount": 78500.0,
+      "fraud_probability": 0.9867276549339294,
+      "decision": "FRAUD"
+    }
+  ]
+}

@@ -1,0 +1,1016 @@
+{
+  "manifest_version": "1.0.0",
+  "generated_at_utc": "2026-12-03T04:15:05Z",
+  "dataset_version": "dataset_v2",
+  "dataset_v1_schema": "v1.0.0",
+  "feature_contract_version": "1.0.0",
+  "model_contract_version": "1.0.0",
+  "label_version": "1.0.0",
+  "emerging_protocol_version": "emerging_ato_v1",
+  "model_version": "fraud_model_v1",
+  "he_scheme": "CKKS",
+  "he_integration_status": "PENDING_PERSON2_CKKS",
+  "ckks_integration_status": "PENDING_PERSON2_CKKS",
+  "export_dir": "models_export/fraud_model_v1",
+  "self_excluded_path": "configs/artifact_manifest_v1.json",
+  "n_artifacts": 99,
+  "storage_summary": {
+    "total_files": 99,
+    "total_bytes": 57316452,
+    "git_tracked_files": 69,
+    "git_tracked_bytes": 7124520,
+    "git_ignored_files": 30,
+    "git_ignored_bytes": 50191932,
+    "gitignore_source": ".gitignore",
+    "tracked_roots": [
+      "src/",
+      "data/generators/",
+      "data/schemas/",
+      "configs/",
+      "docs/",
+      "evaluation/results/",
+      "tests/",
+      "PERSON1_README.md"
+    ],
+    "ignored_large_roots": [
+      "data/raw/*.csv",
+      "data/versions/",
+      "models_export/",
+      "*.pt",
+      "*.joblib",
+      "*.pkl"
+    ],
+    "by_storage_tier": {
+      "git_tracked": {
+        "n_files": 69,
+        "total_bytes": 7124520,
+        "git_tracked": true
+      },
+      "git_ignored_reproducible_data": {
+        "n_files": 16,
+        "total_bytes": 50091700,
+        "git_tracked": false
+      },
+      "git_ignored_model_export": {
+        "n_files": 14,
+        "total_bytes": 100232,
+        "git_tracked": false
+      }
+    },
+    "by_category": {
+      "documentation": {
+        "n_files": 20,
+        "total_bytes": 292985,
+        "git_tracked": true
+      },
+      "config": {
+        "n_files": 15,
+        "total_bytes": 76337,
+        "git_tracked": true
+      },
+      "schema": {
+        "n_files": 1,
+        "total_bytes": 7651,
+        "git_tracked": true
+      },
+      "dataset_manifest": {
+        "n_files": 4,
+        "total_bytes": 20644,
+        "git_tracked": false
+      },
+      "p3_data_handoff": {
+        "n_files": 5,
+        "total_bytes": 222713,
+        "git_tracked": false
+      },
+      "scenario_manifest": {
+        "n_files": 7,
+        "total_bytes": 49848343,
+        "git_tracked": false
+      },
+      "handoff_doc": {
+        "n_files": 6,
+        "total_bytes": 45920,
+        "git_tracked": true
+      },
+      "plot_svg": {
+        "n_files": 11,
+        "total_bytes": 137292,
+        "git_tracked": true
+      },
+      "evaluation_result": {
+        "n_files": 16,
+        "total_bytes": 6564335,
+        "git_tracked": true
+      },
+      "production_model_package": {
+        "n_files": 7,
+        "total_bytes": 39945,
+        "git_tracked": false
+      },
+      "p2_model_handoff": {
+        "n_files": 3,
+        "total_bytes": 35097,
+        "git_tracked": false
+      },
+      "provisional_model_package": {
+        "n_files": 4,
+        "total_bytes": 25190,
+        "git_tracked": false
+      }
+    }
+  },
+  "artifacts": [
+    {
+      "path": "PERSON1_README.md",
+      "category": "documentation",
+      "version": "fraud_model_v1",
+      "size_bytes": 42247,
+      "sha256": "a6d6e187cc3755f657f3a54683c16ba831b3fa666e863255dd1c23f78f2dd0d8",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "configs/bank_exposure_matrix_v1.json",
+      "category": "config",
+      "version": "1.0.0",
+      "size_bytes": 10344,
+      "sha256": "6a93d2eec26ccbd13515ba7e066fe37e1e806773db58d1d14fd0db5e35574d35",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "configs/dataset_research_v1.json",
+      "category": "config",
+      "version": "1.0.0",
+      "size_bytes": 4674,
+      "sha256": "187ad5f74f07dfefc720b7f59d5a5ec8f28263335793b6f8e039a8146abdbd53",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "configs/dataset_v1.json",
+      "category": "config",
+      "version": "1.0.0",
+      "size_bytes": 4643,
+      "sha256": "e390c29da81f86634ac66dbae6dcf35b03c3d9223474cdfd62ea075d05d2f03f",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "configs/emerging_ato_axis_allbanks_v2.json",
+      "category": "config",
+      "version": "1.0.0",
+      "size_bytes": 5563,
+      "sha256": "c6038b0efbd5203e37a3e66e7fa43de29c6125480e9003daf722e910b8b570b4",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "configs/emerging_ato_sbi_hdfc_allbanks_v2.json",
+      "category": "config",
+      "version": "1.0.0",
+      "size_bytes": 5559,
+      "sha256": "0ae96940a28934e3887fc96c37b2db1c5ef0526c311f1c8c3747fe1ae29d7469",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "configs/emerging_rapid_burst_hdfc_allbanks_v2.json",
+      "category": "config",
+      "version": "1.0.0",
+      "size_bytes": 5563,
+      "sha256": "a33b5c76ffb3e3b3681f00ba883c288b9b920bb91a41b17ef387bb7789a5f57b",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "configs/emerging_scenario_v1.json",
+      "category": "config",
+      "version": "1.0.0",
+      "size_bytes": 5260,
+      "sha256": "9285568509bb2c2f385adbb309a607dd6c095418e3c5bb45504917c59f253de0",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "configs/feature_contract_v1.json",
+      "category": "config",
+      "version": "1.0.0",
+      "size_bytes": 2466,
+      "sha256": "1a40eb40cdbbcca22d898065f30b18a90f7898248d0e7d73012d00870d294698",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "configs/feature_contract_v2_47.json",
+      "category": "config",
+      "version": "2.0.0-candidate",
+      "size_bytes": 5018,
+      "sha256": "e10da42368578a1a4a15ea7f141a28c604adfb78797f9e2a7b7842255407ea37",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "configs/feature_contract_v2_47_rev2.json",
+      "category": "config",
+      "version": "2.1.0-candidate",
+      "size_bytes": 7686,
+      "sha256": "74a24f369e9cc0dcea8744ef5bca17907d48c821aa570624ff50d0c2c4d3dccd",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "configs/label_mapping_v1.json",
+      "category": "config",
+      "version": "1.0.0",
+      "size_bytes": 2103,
+      "sha256": "504a85df9ceb0b46985d5b92081c48356d5f04a992fdf15a5f9037662345e39e",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "configs/model_contract_v1.json",
+      "category": "config",
+      "version": "1.0.0",
+      "size_bytes": 3078,
+      "sha256": "dcb1cb1f09df184592bc4f7b8a470f21d17dc73440d85beff1726719077e65e3",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "configs/model_contract_v2_47.json",
+      "category": "config",
+      "version": "2.0.0-candidate",
+      "size_bytes": 3007,
+      "sha256": "fef40f871c5793383fb3c3b21dc285bb514d38ab37db139502cdcaa5ab3626d6",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "configs/model_contract_v2_47_rev2.json",
+      "category": "config",
+      "version": "2.1.0-candidate",
+      "size_bytes": 3185,
+      "sha256": "dba9ac55acd317b3d39db54c4fe50b4b6a9a3c458ec289589c48507a90c14164",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "configs/stage5_final_config.json",
+      "category": "config",
+      "version": "1.0.0",
+      "size_bytes": 8188,
+      "sha256": "853165baa7db5033cf47736c08645e72f22b72bfaa47410bf7b101f98ca36286",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "data/schemas/transaction_schema_v1.json",
+      "category": "schema",
+      "version": "1.0.0",
+      "size_bytes": 7651,
+      "sha256": "78d138dfbf5ee18de64bf61a5686ed59f103ddf68e0cce3e712a503219daba3a",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "data/versions/dataset_v1/manifest.json",
+      "category": "dataset_manifest",
+      "version": "dataset_v1",
+      "size_bytes": 965,
+      "sha256": "cebb33c6d08fb6bd0a55a6755d8f2d3f4f8a26a1990f21ab92ed6d6335df379e",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_reproducible_data"
+    },
+    {
+      "path": "data/versions/dataset_v2/handoffs/sample_features_p3.csv",
+      "category": "p3_data_handoff",
+      "version": "dataset_v2",
+      "size_bytes": 5971,
+      "sha256": "ee49f65b3a4c3681074d672e4ca19ddafe96a1aac0a5a3f699a12dca57d76299",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_reproducible_data"
+    },
+    {
+      "path": "data/versions/dataset_v2/handoffs/sample_features_p3.json",
+      "category": "p3_data_handoff",
+      "version": "dataset_v2",
+      "size_bytes": 45160,
+      "sha256": "0a30de9555e6be472a60c1b74708df3940cc5cd3306933c5883491ab8da5ad8d",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_reproducible_data"
+    },
+    {
+      "path": "data/versions/dataset_v2/handoffs/stage4_replay_p3.csv",
+      "category": "p3_data_handoff",
+      "version": "dataset_v2",
+      "size_bytes": 17936,
+      "sha256": "035bb72e9a8a7e2ad30ed33cf20875630d88f30c7e8ba9f4ddeeb761b45be153",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_reproducible_data"
+    },
+    {
+      "path": "data/versions/dataset_v2/handoffs/stage4_replay_p3.json",
+      "category": "p3_data_handoff",
+      "version": "dataset_v2",
+      "size_bytes": 123845,
+      "sha256": "b60c00ed838ef207afeff67544451528af292ef6cb301b82529ce6a7b4db73ce",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_reproducible_data"
+    },
+    {
+      "path": "data/versions/dataset_v2/handoffs/stage6_regression_p3.json",
+      "category": "p3_data_handoff",
+      "version": "dataset_v2:1.0.0",
+      "size_bytes": 29801,
+      "sha256": "ab0d599516c773fb3fc8db3c4f0214d5586d8dc32f2bbb103782996a7472d634",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_reproducible_data"
+    },
+    {
+      "path": "data/versions/dataset_v2/manifest.json",
+      "category": "dataset_manifest",
+      "version": "dataset_v2",
+      "size_bytes": 6493,
+      "sha256": "b16b41effea5785888f18c8626ce367bfd802873dfd90e51d5eaa96e3cc5a98f",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_reproducible_data"
+    },
+    {
+      "path": "data/versions/dataset_v2/manifests/bank_exposure_matrix_v1.json",
+      "category": "dataset_manifest",
+      "version": "dataset_v2",
+      "size_bytes": 10344,
+      "sha256": "6a93d2eec26ccbd13515ba7e066fe37e1e806773db58d1d14fd0db5e35574d35",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_reproducible_data"
+    },
+    {
+      "path": "data/versions/dataset_v2/manifests/split_manifest_v1.json",
+      "category": "dataset_manifest",
+      "version": "dataset_v2",
+      "size_bytes": 2842,
+      "sha256": "e1a075585919e8748dbc343b4b590291c06decc4c3df02cd1f632ea422427277",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_reproducible_data"
+    },
+    {
+      "path": "data/versions/dataset_v2/scenarios/emerging_ato_v1/independence_audit.json",
+      "category": "scenario_manifest",
+      "version": "emerging_ato_v1:1.0.0",
+      "size_bytes": 12885,
+      "sha256": "ba8e02107b1631f7749516217a39fb329bba5bd662cb70dfbc50256230d3c2c3",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_reproducible_data"
+    },
+    {
+      "path": "data/versions/dataset_v2/scenarios/emerging_ato_v1/round_manifests.json",
+      "category": "scenario_manifest",
+      "version": "emerging_ato_v1:1.0.0",
+      "size_bytes": 12449887,
+      "sha256": "0b325112687a29fadf1d726ae1c57c4a881e502f121b2e9c9ebb61dc55b9d57d",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_reproducible_data"
+    },
+    {
+      "path": "data/versions/dataset_v2/scenarios/emerging_ato_v1/round_manifests_seed_42.json",
+      "category": "scenario_manifest",
+      "version": "emerging_ato_v1:1.0.0",
+      "size_bytes": 12449887,
+      "sha256": "0b325112687a29fadf1d726ae1c57c4a881e502f121b2e9c9ebb61dc55b9d57d",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_reproducible_data"
+    },
+    {
+      "path": "data/versions/dataset_v2/scenarios/emerging_ato_v1/round_manifests_seed_43.json",
+      "category": "scenario_manifest",
+      "version": "emerging_ato_v1:1.0.0",
+      "size_bytes": 12449887,
+      "sha256": "15376f656dd7884b9a4cdf87a21b570d2dfff48b72328db6583af2b69dee157d",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_reproducible_data"
+    },
+    {
+      "path": "data/versions/dataset_v2/scenarios/emerging_ato_v1/round_manifests_seed_44.json",
+      "category": "scenario_manifest",
+      "version": "emerging_ato_v1:1.0.0",
+      "size_bytes": 12449924,
+      "sha256": "d6970213a77c6ccb41798f16a428da400e14d50693bccf3da60151abfa9b4f68",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_reproducible_data"
+    },
+    {
+      "path": "data/versions/dataset_v2/scenarios/emerging_ato_v1/round_schedule.json",
+      "category": "scenario_manifest",
+      "version": "emerging_ato_v1:1.0.0",
+      "size_bytes": 30360,
+      "sha256": "de543e89c47a76edd42554d85b297eb5062587a6b6846c3c233da20fb94e2e46",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_reproducible_data"
+    },
+    {
+      "path": "data/versions/dataset_v2/scenarios/emerging_ato_v1/scenario_config.json",
+      "category": "scenario_manifest",
+      "version": "emerging_ato_v1:1.0.0",
+      "size_bytes": 5513,
+      "sha256": "c49e49d2356f6f84949570f3fda0dfc28bbc6952f74f574b898d8896ae41a28d",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_reproducible_data"
+    },
+    {
+      "path": "docs/DIAGNOSTIC_KNOWN_PATTERN_PERFORMANCE.md",
+      "category": "documentation",
+      "version": "1.0.0",
+      "size_bytes": 17572,
+      "sha256": "41c81287d5201d1dfdfc4141e208fe9ca59786359b2bf9978b8e36dbbeb29a20",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/MODEL_CONTRACT_v1.md",
+      "category": "documentation",
+      "version": "1.0.0",
+      "size_bytes": 8354,
+      "sha256": "a8d14be21c6265ce351baec7620483b637e8977bf37b4c239ca2d23dfeac0bca",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/PAPER_PERSON1_SECTIONS.md",
+      "category": "documentation",
+      "version": "1.0.0",
+      "size_bytes": 71494,
+      "sha256": "96127b40a9c3573cbd286f1c9191e8550db9369e840cbef58b99c0c052f47ac2",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/PERSON3_SYSTEM_REPORT.md",
+      "category": "documentation",
+      "version": "1.0.0",
+      "size_bytes": 11233,
+      "sha256": "54e9eeff85c27ab552fc8c61100243b5d4871a6f7fa09237ae0b9f392f8e03e3",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/RESEARCH_VALIDATION_UPGRADE_REPORT.md",
+      "category": "documentation",
+      "version": "1.0.0",
+      "size_bytes": 6011,
+      "sha256": "159fcfec3ed60e3d35207216b815cd78abf035f149466ebdbda9be4656b36a4d",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/RUNBOOK_PERSON3.md",
+      "category": "documentation",
+      "version": "1.0.0",
+      "size_bytes": 4300,
+      "sha256": "0473a532794b595630194f9d418bd3a3ca2f865fb2f217c52603cc67ee9913b4",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/SETTLEMENT_LIMITATION_AND_V2_REV2_REPORT.md",
+      "category": "documentation",
+      "version": "1.0.0",
+      "size_bytes": 10443,
+      "sha256": "c9538ee1e1153d5d99cff629bdce7ce68efd1f801f7ef2e3fc29cad0341fa0ac",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/V2_47_DEV_COMPARISON_REPORT.md",
+      "category": "documentation",
+      "version": "1.0.0",
+      "size_bytes": 2767,
+      "sha256": "c8462d94246a35785db89d5be669ab1a9aa4045625e185d260c5123b8315d70b",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/data_dictionary.md",
+      "category": "documentation",
+      "version": "1.0.0",
+      "size_bytes": 6220,
+      "sha256": "ba4fe9a77044c00392c0ecfb0d3c8bc00390aa57d46a810a2aa687a6571f5bec",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/dataset_profiling_report.md",
+      "category": "documentation",
+      "version": "1.0.0",
+      "size_bytes": 2689,
+      "sha256": "1e62271df915cadba8055d6d82a92eed174c9bec32618551aa5bb8c96ff89c25",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/dataset_specification.md",
+      "category": "documentation",
+      "version": "1.0.0",
+      "size_bytes": 14201,
+      "sha256": "1a30b12568c984a8306cc79f5191266007fde40f2cc2382ebe2ade2afe2d700f",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/dataset_validation_report.md",
+      "category": "documentation",
+      "version": "1.0.0",
+      "size_bytes": 3054,
+      "sha256": "afd973c98026e38e7b6fa2906063c02518c4dd7c572936f26b410b67e0f3a80c",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/emerging_fraud_protocol.md",
+      "category": "documentation",
+      "version": "1.0.0",
+      "size_bytes": 26763,
+      "sha256": "fba3f3ec1905036b9562f7ea849fb44c1005b9da51ad1c30929f1f08de999510",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/feature_contract_v1.md",
+      "category": "documentation",
+      "version": "1.0.0",
+      "size_bytes": 6585,
+      "sha256": "464587046167c5e93ec2a49e6f10d24104d2dc4f81c864d0ecf36126e3fd3aec",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/handoffs/stage1_handoff_p2_p3.md",
+      "category": "handoff_doc",
+      "version": "1.0.0",
+      "size_bytes": 6429,
+      "sha256": "8512a48b59d0733d5422e6087e85f19260bf087e356ec587ac550113d454a38b",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/handoffs/stage2_handoff_p2_p3.md",
+      "category": "handoff_doc",
+      "version": "1.0.0",
+      "size_bytes": 9014,
+      "sha256": "63479ac51b7c791f167c5649694a1adf8283f516744c28dcbda0665aacaeb3d8",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/handoffs/stage3_handoff_p2_p3.md",
+      "category": "handoff_doc",
+      "version": "1.0.0",
+      "size_bytes": 5834,
+      "sha256": "49acd7ee616fd1e44194bd3c8272e67c13f53ce06fabb288227b099ff3449feb",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/handoffs/stage4_handoff_p2_p3.md",
+      "category": "handoff_doc",
+      "version": "1.0.0",
+      "size_bytes": 9110,
+      "sha256": "9c20a1ef119e11e159bb41d755184769c600087619f954259eb4d21632065da8",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/handoffs/stage5_handoff_p2_p3.md",
+      "category": "handoff_doc",
+      "version": "1.0.0",
+      "size_bytes": 7327,
+      "sha256": "62947f15b7c3f829e2adfd75d2ecde4deb193e3a00f26ed8655ba3dc8251f6a3",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/handoffs/stage6_final_handoff_p2_p3.md",
+      "category": "handoff_doc",
+      "version": "fraud_model_v1",
+      "size_bytes": 8206,
+      "sha256": "7edbd30a9b03034be7ad56dd1a7280d0d97e73b68d62d0531780f875eda52773",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/label_definitions.md",
+      "category": "documentation",
+      "version": "1.0.0",
+      "size_bytes": 7276,
+      "sha256": "3eba81491689e92dbd18328b65fcd272b09ceb73c6e9b1c7db2475ee68f65cd6",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/plots/bank_amount_distributions.svg",
+      "category": "plot_svg",
+      "version": "1.0.0",
+      "size_bytes": 4292,
+      "sha256": "dbe76cd66349edc64e4e22df9a86448e81e25145e98a56ea32ec3b4edfd1dde1",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/plots/bank_rail_mix.svg",
+      "category": "plot_svg",
+      "version": "1.0.0",
+      "size_bytes": 7838,
+      "sha256": "00ac6e8c2272f5f916f98e2e653f2fb37b7c9a92a648b5c9d7d98990ebcd22b2",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/plots/bank_volume_and_fraud.svg",
+      "category": "plot_svg",
+      "version": "1.0.0",
+      "size_bytes": 2142,
+      "sha256": "5059b0ed8986ec44fc7a056b7a2fb505f7901095d76a810bffbcc284c35b27c0",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/plots/fraud_pattern_breakdown.svg",
+      "category": "plot_svg",
+      "version": "1.0.0",
+      "size_bytes": 2389,
+      "sha256": "3e4b01d85e6f7f8eea2963313a1a3ea0e54b91d79bf14e44ad57fe6321b337dc",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/plots/overlap_distributions.svg",
+      "category": "plot_svg",
+      "version": "1.0.0",
+      "size_bytes": 9283,
+      "sha256": "0f396439c5d6d0db636ef942e6930eee64d21f4ec50c1b7b6a432bfcc292005c",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/plots/stage5_ablation_and_errors.svg",
+      "category": "plot_svg",
+      "version": "1.0.0",
+      "size_bytes": 13063,
+      "sha256": "49af527df913f2b081e4056d7fa1f99366facae3b92feb9830c29fbff4e547bb",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/plots/stage5_model_comparison.svg",
+      "category": "plot_svg",
+      "version": "1.0.0",
+      "size_bytes": 18022,
+      "sha256": "b632a8d55c317985ab464f0599c268b66b221bf21256531875755376473618eb",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/plots/stage5_per_bank_heatmap.svg",
+      "category": "plot_svg",
+      "version": "1.0.0",
+      "size_bytes": 31008,
+      "sha256": "7be462981ef213047c8bbe1c62071258bd8411ce259b27e3b12feda2747ae132",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/plots/stage5_pr_curves.svg",
+      "category": "plot_svg",
+      "version": "1.0.0",
+      "size_bytes": 33330,
+      "sha256": "c433ce3f57d5499a3add19c99c8744bb9c7b5060f468bf9b513796b6cc3eba81",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/plots/stage5_round_adaptation.svg",
+      "category": "plot_svg",
+      "version": "1.0.0",
+      "size_bytes": 13891,
+      "sha256": "b6ab85b65bc000920c9d5a35654a97b228d14481ed23fd669cdd736f59308a54",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/plots/temporal_drift.svg",
+      "category": "plot_svg",
+      "version": "1.0.0",
+      "size_bytes": 2034,
+      "sha256": "c6e17c2460ec76be932832f1e52d50cdf0fce758f4569267ec8454efdb2bfef3",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/stage3_baseline_report.md",
+      "category": "documentation",
+      "version": "1.0.0",
+      "size_bytes": 4931,
+      "sha256": "c1e072435cb658fb393fed1b2bf2959f6663ceefbbdd738e87f4a20228a0414e",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/stage5_ablation_error_analysis.md",
+      "category": "documentation",
+      "version": "1.0.0",
+      "size_bytes": 15541,
+      "sha256": "a94caf28bad2f01247523503bd16630b58a3b5a56f1bf62298f62c20d373c1fa",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/stage5_evaluation_report.md",
+      "category": "documentation",
+      "version": "1.0.0",
+      "size_bytes": 23346,
+      "sha256": "7e14a4bc67017ed0fa5c2c4a4563eb09bcb199fd9dc4e20f68cc660552dc0787",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "docs/stage6_integration_validation.md",
+      "category": "documentation",
+      "version": "fraud_model_v1",
+      "size_bytes": 7958,
+      "sha256": "23711e3ed1c782c945f1a61f44aa6aa61ab5a32f4cffc789287be0bc1e7f5dc3",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "evaluation/results/diagnostic_known_pattern_analysis.json",
+      "category": "evaluation_result",
+      "version": "stage_result_v1",
+      "size_bytes": 1532139,
+      "sha256": "4ef111e4b3bc9559014bd1a257c4fd59fd4e8c49233e25cb2cb14f97a38b5295",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "evaluation/results/person3_live_eval_federated_demo_dev101.json",
+      "category": "evaluation_result",
+      "version": "fedshield_v1_dev101_axis_r8_demo_v1",
+      "size_bytes": 25662,
+      "sha256": "680e6b9979b9072b4f0eece01b97d1de732d72a0b0e9890999a9a39ebbf0e07c",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "evaluation/results/person3_live_eval_person1_research_v1.json",
+      "category": "evaluation_result",
+      "version": "fraud_model_v1",
+      "size_bytes": 25605,
+      "sha256": "f7a31d29854dd6e11b162d298625af588c39e387c83c0e145d33c8231aa486b8",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "evaluation/results/person3_replay_federated_demo_dev101.json",
+      "category": "evaluation_result",
+      "version": "fedshield_v1_dev101_axis_r8_demo_v1",
+      "size_bytes": 15199,
+      "sha256": "c085997267d29e117e4fa978631c1dd98d20f937cc8a53567889cf114e326ce5",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "evaluation/results/person3_replay_person1_research_v1.json",
+      "category": "evaluation_result",
+      "version": "fraud_model_v1",
+      "size_bytes": 15473,
+      "sha256": "d8ca2de05d4b361cb6531bfb851601851976d2672818f9684e3bdac55435e1af",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "evaluation/results/research_validation_benchmark.json",
+      "category": "evaluation_result",
+      "version": "stage_result_v1",
+      "size_bytes": 70013,
+      "sha256": "3a6f8c4f66d00d4998c6d0282fc0e5837dc345dc70301c7e4fa6db739502cf3f",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "evaluation/results/stage3_baselines.json",
+      "category": "evaluation_result",
+      "version": "1.0.0",
+      "size_bytes": 85567,
+      "sha256": "b521055e1141d3e768a2d641c5607ee6987d1ccbd3889216244d0a5cf2ebb876",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "evaluation/results/stage3_mlp_results.json",
+      "category": "evaluation_result",
+      "version": "1.0.0",
+      "size_bytes": 28246,
+      "sha256": "c1bf63fdd6652180f5eb8f29deed6ef96ecbfc05a2ed200865ba20a6213c06be",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "evaluation/results/stage4_protocol_val_results.json",
+      "category": "evaluation_result",
+      "version": "stage_result_v1",
+      "size_bytes": 1229498,
+      "sha256": "20d2f53693c2f8e8dd9e614f30b5aa3515121529756a1989c20d8ead09c15156",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "evaluation/results/stage4_review_timeline_v1.json",
+      "category": "evaluation_result",
+      "version": "stage_result_v1",
+      "size_bytes": 496719,
+      "sha256": "82b263d54ad75e8195a9346a09cb384f97224e4c63b3cd75690d98fdcb167358",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "evaluation/results/stage5_ablations_error_analysis.json",
+      "category": "evaluation_result",
+      "version": "Stage 5 Phase 5.4",
+      "size_bytes": 57514,
+      "sha256": "dea288ae87c53f9300a2f43b273bf5a45290e2c95655f9bc8ebbba52c5c978a1",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "evaluation/results/stage5_test_results.json",
+      "category": "evaluation_result",
+      "version": "stage5_test_jun",
+      "size_bytes": 2814505,
+      "sha256": "f3b709080205f54bb306a29a2091f98a363394c8a3145139b0d47a3aa9f98ed5",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "evaluation/results/stage5_tuning_log.json",
+      "category": "evaluation_result",
+      "version": "Stage 5 Phase 5.1",
+      "size_bytes": 118580,
+      "sha256": "52dfd9dce88916fd01a34cefcb6f49797bf16254a4d6cd312fbf4dbc89f7a39c",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "evaluation/results/stage6_integration_checks.json",
+      "category": "evaluation_result",
+      "version": "fraud_model_v1",
+      "size_bytes": 10501,
+      "sha256": "d9050121e771c015e63e3290f0c440cf0964b030a85167dbffeaea4756ab83ea",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "evaluation/results/v2_47_dev_comparison.json",
+      "category": "evaluation_result",
+      "version": "2.0.0-candidate",
+      "size_bytes": 35061,
+      "sha256": "0b547a8404eef4536c3ff03fa39eb57df1f2d6709f4d04eb22ab907ca23d3166",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "evaluation/results/v2_47_rev2_observability_audit.json",
+      "category": "evaluation_result",
+      "version": "stage_result_v1",
+      "size_bytes": 4053,
+      "sha256": "09ee9aa88db9b0734b82f7649ca05299a87c94e09a647dfea601ce750122a828",
+      "git_tracked": true,
+      "storage_tier": "git_tracked"
+    },
+    {
+      "path": "models_export/fraud_model_v1/feature_contract.json",
+      "category": "production_model_package",
+      "version": "fraud_model_v1",
+      "size_bytes": 5231,
+      "sha256": "36402ff7cf977a888173ce8cbbf97fba6d5dfd077eddff35eeaf077a87c37df3",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_model_export"
+    },
+    {
+      "path": "models_export/fraud_model_v1/label_mapping.json",
+      "category": "production_model_package",
+      "version": "fraud_model_v1",
+      "size_bytes": 3179,
+      "sha256": "39a385e0a6530ab074058662f36a879f10fa8db8ebb693193bb392797a0cbbee",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_model_export"
+    },
+    {
+      "path": "models_export/fraud_model_v1/model.pt",
+      "category": "production_model_package",
+      "version": "fraud_model_v1",
+      "size_bytes": 20477,
+      "sha256": "e47d534316c3909fb937f8f0f47425e19195fffd3549497a987676c6b378a182",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_model_export"
+    },
+    {
+      "path": "models_export/fraud_model_v1/model_config.json",
+      "category": "production_model_package",
+      "version": "fraud_model_v1",
+      "size_bytes": 2045,
+      "sha256": "15f2218dce15ff2d9afcba5fd56803d8dea59307fd889482402cea2f2a1724fc",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_model_export"
+    },
+    {
+      "path": "models_export/fraud_model_v1/preprocessor.json",
+      "category": "production_model_package",
+      "version": "fraud_model_v1",
+      "size_bytes": 3015,
+      "sha256": "a54b1331e100dba455bc0362c8ccf1cf6049ce6f69229d1764ceb1d09171247b",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_model_export"
+    },
+    {
+      "path": "models_export/fraud_model_v1/threshold_config.json",
+      "category": "production_model_package",
+      "version": "fraud_model_v1",
+      "size_bytes": 3182,
+      "sha256": "4ac13253dca16bef59b014a664dab5e3671f7e27fd163a63bdc23efecaf99028",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_model_export"
+    },
+    {
+      "path": "models_export/fraud_model_v1/version_metadata.json",
+      "category": "production_model_package",
+      "version": "fraud_model_v1",
+      "size_bytes": 2816,
+      "sha256": "ae95400c4830a876bb40ae50d362a9f192f775b536f8a12e78ac84274582b684",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_model_export"
+    },
+    {
+      "path": "models_export/handoff_p2/initial_mlp_v1.pt",
+      "category": "p2_model_handoff",
+      "version": "handoff_p2_v1",
+      "size_bytes": 20649,
+      "sha256": "eafa333df133f97155905de4828ca4e405cb1d94b595a7a6a7a2876af462d0c9",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_model_export"
+    },
+    {
+      "path": "models_export/handoff_p2/mlp_config_v1.json",
+      "category": "p2_model_handoff",
+      "version": "handoff_p2_v1",
+      "size_bytes": 7195,
+      "sha256": "5b9f6ea9d381f7dc6c58750d597215b95d4cbba89ddf4fe9e203e9f641b51ecb",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_model_export"
+    },
+    {
+      "path": "models_export/handoff_p2/test_batch_v1.pt",
+      "category": "p2_model_handoff",
+      "version": "handoff_p2_v1",
+      "size_bytes": 7253,
+      "sha256": "83079e2ba6b6da856e1f40bd2ab6a312d09108f8e2b89b43d2aed71143083000",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_model_export"
+    },
+    {
+      "path": "models_export/provisional_mlp_v1/model.pt",
+      "category": "provisional_model_package",
+      "version": "provisional_mlp_v1",
+      "size_bytes": 20349,
+      "sha256": "5317a121d4486f0c49ee5fd9550a8535576f6f2c7e4dbcdedc4ecc3c837f30ed",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_model_export"
+    },
+    {
+      "path": "models_export/provisional_mlp_v1/model_config.json",
+      "category": "provisional_model_package",
+      "version": "provisional_mlp_v1",
+      "size_bytes": 1413,
+      "sha256": "bce5107ec290006126ffb29f3766698720921de2e74975d800ddaade4ed697fb",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_model_export"
+    },
+    {
+      "path": "models_export/provisional_mlp_v1/preprocessor.json",
+      "category": "provisional_model_package",
+      "version": "provisional_mlp_v1",
+      "size_bytes": 3014,
+      "sha256": "986d247bf552d9b935b67d9552cc846425771b03faa928ed1505132a1e24e687",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_model_export"
+    },
+    {
+      "path": "models_export/provisional_mlp_v1/threshold_config.json",
+      "category": "provisional_model_package",
+      "version": "provisional_mlp_v1",
+      "size_bytes": 414,
+      "sha256": "c4823a27070c973e6907c669ac710266f95cd93494f750b93c3fe69d9215c60e",
+      "git_tracked": false,
+      "storage_tier": "git_ignored_model_export"
+    }
+  ]
+}

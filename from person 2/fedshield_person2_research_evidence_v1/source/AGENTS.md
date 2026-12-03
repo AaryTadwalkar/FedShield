@@ -1,0 +1,3 @@
+# Person 2 working agreements
+
+Use the isolated venv and the approved PERSON2_IMPLEMENTATION_PLAN.md. Person 1 owns the shared feature/model contracts. Keep original artifacts in ignored paths. Never commit weights, generated transactions, manifests containing transaction IDs, or keys. Verify handoff bytes against publisher-supplied expected hashes before safe weights-only loading. Record whether those hashes were independently authenticated. Use CPU and January–May inputs for development. Keep June quarantined. Separate synthetic checks from reproduced results. Record verified progress in PROGRESS_LOG.md and decisions in DECISION_LOG.md. Stage 2 requires approval.
