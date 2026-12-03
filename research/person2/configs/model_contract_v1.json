@@ -1,0 +1,96 @@
+{
+  "model_contract_version": "1.0.0",
+  "dataset_version": "dataset_v2",
+  "feature_contract_version": "1.0.0",
+  "n_features": 33,
+  "feature_columns": [
+    "amount",
+    "log_amount",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "sender_prior_tx_count",
+    "amount_zscore_vs_sender_history",
+    "amount_ratio_vs_sender_mean",
+    "seconds_since_prev_sender_txn",
+    "log_seconds_since_prev_sender_txn",
+    "sender_txn_count_1h",
+    "sender_txn_count_24h",
+    "sender_amount_sum_1h",
+    "sender_amount_sum_24h",
+    "sender_distinct_receivers_1h",
+    "sender_distinct_receivers_24h",
+    "receiver_fan_in_count_1h",
+    "receiver_fan_in_count_24h",
+    "receiver_amount_sum_1h",
+    "is_new_beneficiary",
+    "tx_type_UPI",
+    "tx_type_NEFT",
+    "tx_type_RTGS",
+    "tx_type_IMPS",
+    "tx_type_credit_card",
+    "tx_type_debit_card",
+    "mcat_p2p_transfer",
+    "mcat_retail_merchant",
+    "mcat_utilities_bills",
+    "mcat_ecommerce",
+    "mcat_travel_dining",
+    "mcat_corporate_settlement"
+  ],
+  "architecture": {
+    "class_name": "FedShieldMLP",
+    "module": "src.fraud_ml.models.mlp",
+    "input_dim": 33,
+    "hidden_dims": [64, 32],
+    "activation": "ReLU",
+    "dropout": 0.15,
+    "normalization": null,
+    "output_dim": 1,
+    "output_type": "raw_logits",
+    "inference_activation": "sigmoid",
+    "n_parameters": 4289,
+    "n_buffers": 0
+  },
+  "tensor_shapes": {
+    "input": ["B", 33],
+    "target": ["B", 1],
+    "logits": ["B", 1],
+    "probabilities": ["B", 1],
+    "dtype": "float32"
+  },
+  "state_dict_schema": [
+    {"key": "net.0.weight", "shape": [64, 33], "dtype": "torch.float32", "numel": 2112},
+    {"key": "net.0.bias", "shape": [64], "dtype": "torch.float32", "numel": 64},
+    {"key": "net.3.weight", "shape": [32, 64], "dtype": "torch.float32", "numel": 2048},
+    {"key": "net.3.bias", "shape": [32], "dtype": "torch.float32", "numel": 32},
+    {"key": "net.6.weight", "shape": [1, 32], "dtype": "torch.float32", "numel": 32},
+    {"key": "net.6.bias", "shape": [1], "dtype": "torch.float32", "numel": 1}
+  ],
+  "training_contract": {
+    "loss": "BCEWithLogitsLoss",
+    "pos_weight_formula": "min(50.0, n_neg_train / max(n_pos_train, 1))",
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 256,
+    "seed": 42
+  },
+  "ckks_notes": {
+    "flat_vector_length": 4289,
+    "slots_poly_8192": 4096,
+    "slots_poly_16384": 8192,
+    "packing_guidance": "Fits in 1 ciphertext at poly_modulus_degree=16384, or 2 chunked / layer-wise ciphertexts at poly_modulus_degree=8192."
+  },
+  "threshold_policy": {
+    "selection_split": "val",
+    "criterion": "select_threshold_for_max_fpr(y_val, y_prob_val, max_fpr=0.02)",
+    "provisional_centralized_val_threshold": 0.6387622952461243
+  },
+  "artifacts": {
+    "initial_checkpoint": "models_export/handoff_p2/initial_mlp_v1.pt",
+    "p2_config": "models_export/handoff_p2/mlp_config_v1.json",
+    "p2_test_batch": "models_export/handoff_p2/test_batch_v1.pt",
+    "provisional_p3_dir": "models_export/provisional_mlp_v1"
+  }
+}

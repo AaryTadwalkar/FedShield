@@ -1,0 +1,244 @@
+{
+  "config_version": "1.0.0",
+  "stage": "Stage 5 Phase 5.1",
+  "scenario_id": "emerging_ato_v1",
+  "dataset_version": "dataset_v2",
+  "feature_contract_version": "1.0.0",
+  "model_contract_version": "1.0.0",
+  "target_pattern": "possible_account_takeover",
+  "source_bank": "Axis",
+  "recipient_banks": [
+    "HDFC",
+    "ICICI",
+    "Kotak",
+    "SBI"
+  ],
+  "all_banks": [
+    "Axis",
+    "HDFC",
+    "ICICI",
+    "Kotak",
+    "SBI"
+  ],
+  "known_patterns": [
+    "abnormal_spending",
+    "rapid_burst",
+    "fan_out",
+    "fan_in",
+    "possible_mule_network"
+  ],
+  "selection_split": "val",
+  "tuning_seed": 42,
+  "test_split_touched": false,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "max_fpr": 0.02,
+  "v2_dir": "data/versions/dataset_v2",
+  "scenario_dir": "data/versions/dataset_v2/scenarios/emerging_ato_v1",
+  "initial_checkpoint": "models_export/handoff_p2/initial_mlp_v1.pt",
+  "architecture": {
+    "class_name": "FedShieldMLP",
+    "input_dim": 33,
+    "hidden_dims": [
+      64,
+      32
+    ],
+    "dropout": 0.15,
+    "n_parameters": 4289,
+    "n_buffers": 0
+  },
+  "fl_selection_criterion": {
+    "selection_split": "val",
+    "forgetting_baseline_round": "R4",
+    "known_macro_retention_min_delta": -0.05,
+    "max_mean_recipient_fpr": 0.02,
+    "composite_score_formula": "0.45 * mean_recipient_emerging_recall_r8 + 0.25 * worst_recipient_emerging_recall_r8 + 0.15 * mean_recipient_known_macro_recall_r8 + 0.15 * mean_recipient_ap_r8"
+  },
+  "fedavg_baseline": {
+    "trial_name": "baseline_fedavg",
+    "weighting_mode": "sample",
+    "source_boost_factor": 1.0,
+    "fedprox_mu": 0.0,
+    "lr": 0.001,
+    "local_epochs": 2,
+    "max_pos_weight": 50.0,
+    "batch_size": 256,
+    "weight_decay": 0.0001,
+    "val_composite_score": 0.120989,
+    "val_r8_summary": {
+      "source_emerging_recall": 0.0,
+      "source_emerging_ap": 0.024244,
+      "mean_recipient_emerging_recall": 0.013158,
+      "worst_recipient_emerging_recall": 0.0,
+      "worst_recipient_bank": "HDFC",
+      "mean_recipient_emerging_ap": 0.011144,
+      "mean_recipient_emerging_recall_at_2pct_fpr": 0.013158,
+      "mean_recipient_transfer_gain": -0.016254,
+      "mean_recipient_transfer_gain_vs_r4": -0.016254,
+      "mean_recipient_transfer_gain_vs_r3": -0.001548,
+      "mean_recipient_known_macro_recall": 0.384195,
+      "mean_recipient_known_retention_delta_vs_r4": 0.019583,
+      "worst_recipient_known_retention_delta_vs_r4": -0.042857,
+      "mean_recipient_ap": 0.382928,
+      "mean_recipient_fpr": 0.011158,
+      "axis_aggregation_weight": 0.096262
+    }
+  },
+  "best_unboosted_fl": {
+    "trial_name": "sample_fedprox_mu05",
+    "weighting_mode": "sample",
+    "source_boost_factor": 1.0,
+    "fedprox_mu": 0.05,
+    "lr": 0.001,
+    "local_epochs": 4,
+    "max_pos_weight": 50.0,
+    "batch_size": 256,
+    "weight_decay": 0.0001,
+    "selection_gate_mode": "strict_per_bank_and_fpr_pass",
+    "val_composite_score": 0.140433,
+    "forgetting_banks_vs_r4": [],
+    "val_r8_summary": {
+      "source_emerging_recall": 0.047619,
+      "source_emerging_ap": 0.030126,
+      "mean_recipient_emerging_recall": 0.059114,
+      "worst_recipient_emerging_recall": 0.0,
+      "worst_recipient_bank": "HDFC",
+      "mean_recipient_emerging_ap": 0.01604,
+      "mean_recipient_emerging_recall_at_2pct_fpr": 0.059114,
+      "mean_recipient_transfer_gain": -0.001548,
+      "mean_recipient_transfer_gain_vs_r4": -0.001548,
+      "mean_recipient_transfer_gain_vs_r3": 0.00029,
+      "mean_recipient_known_macro_recall": 0.35979,
+      "mean_recipient_known_retention_delta_vs_r4": 0.000529,
+      "worst_recipient_known_retention_delta_vs_r4": -0.007143,
+      "mean_recipient_ap": 0.39909,
+      "mean_recipient_fpr": 0.011543,
+      "axis_aggregation_weight": 0.096262
+    }
+  },
+  "fedavg_tuned": {
+    "trial_name": "source_boost8x_fedprox",
+    "weighting_mode": "source_boost",
+    "source_boost_factor": 8.0,
+    "fedprox_mu": 0.01,
+    "lr": 0.001,
+    "local_epochs": 3,
+    "max_pos_weight": 50.0,
+    "batch_size": 256,
+    "weight_decay": 0.0001,
+    "selection_gate_mode": "strict_per_bank_and_fpr_pass",
+    "val_composite_score": 0.404887,
+    "forgetting_banks_vs_r4": [],
+    "ckks_compatibility_note": "100% scalar-linear CKKS-compatible weighted sum sum_i w_i * Enc(theta_i); post-confirmation source boost requires protected scalar weighting / privacy consideration per Proposal Section 05 because boost timing reflects source-bank confirmation.",
+    "val_r8_summary": {
+      "source_emerging_recall": 0.238095,
+      "source_emerging_ap": 0.076045,
+      "mean_recipient_emerging_recall": 0.436591,
+      "worst_recipient_emerging_recall": 0.352941,
+      "worst_recipient_bank": "Kotak",
+      "mean_recipient_emerging_ap": 0.063344,
+      "mean_recipient_emerging_recall_at_2pct_fpr": 0.436591,
+      "mean_recipient_transfer_gain": 0.421885,
+      "mean_recipient_transfer_gain_vs_r4": 0.421885,
+      "mean_recipient_transfer_gain_vs_r3": 0.421885,
+      "mean_recipient_known_macro_recall": 0.369605,
+      "mean_recipient_known_retention_delta_vs_r4": 0.003208,
+      "worst_recipient_known_retention_delta_vs_r4": -0.014286,
+      "mean_recipient_ap": 0.431633,
+      "mean_recipient_fpr": 0.013651,
+      "axis_aggregation_weight": 0.666667
+    }
+  },
+  "mlp_reference": {
+    "trial_name": "mlp_ep15_lr2e3_pw50",
+    "epochs": 15,
+    "lr": 0.002,
+    "max_pos_weight": 50.0,
+    "batch_size": 256,
+    "weight_decay": 0.0001,
+    "selection_criterion": "0.50 * pooled_val_ap + 0.50 * pooled_val_emerging_recall (fpr <= 0.02)",
+    "val_selection_score": 0.352103,
+    "centralized_r8_confirmed_val": {
+      "pooled_ap": 0.384206,
+      "pooled_roc_auc": 0.926785,
+      "pooled_recall": 0.463035,
+      "pooled_fpr": 0.019387,
+      "pooled_emerging_recall": 0.32,
+      "pooled_emerging_ap": 0.038288,
+      "pooled_known_macro_recall": 0.43683,
+      "mean_recipient_emerging_recall": 0.288661,
+      "worst_recipient_emerging_recall": 0.210526,
+      "mean_recipient_ap": 0.427244,
+      "mean_recipient_known_macro_recall": 0.410749
+    },
+    "axis_r8_local_val": {
+      "overall_ap": 0.255668,
+      "emerging_recall": 0.190476,
+      "emerging_ap": 0.120197,
+      "known_macro_recall": 0.270833,
+      "fpr": 0.004128
+    }
+  },
+  "baselines": {
+    "logistic_regression": {
+      "trial_name": "lr_c0_1",
+      "C": 0.1,
+      "class_weight": "balanced",
+      "max_iter": 1000,
+      "val_metrics": {
+        "average_precision": 0.401444,
+        "roc_auc": 0.935849,
+        "recall_at_op": 0.521401,
+        "precision_at_op": 0.25,
+        "f1_at_op": 0.337957,
+        "fpr": 0.019681,
+        "threshold": 0.781802,
+        "emerging_recall": 0.386667,
+        "emerging_ap": 0.057106,
+        "known_macro_recall": 0.566846
+      }
+    },
+    "random_forest": {
+      "trial_name": "rf_d12_n200",
+      "n_estimators": 200,
+      "max_depth": 12,
+      "class_weight": "balanced",
+      "n_jobs": -1,
+      "val_metrics": {
+        "average_precision": 0.452192,
+        "roc_auc": 0.939121,
+        "recall_at_op": 0.521401,
+        "precision_at_op": 0.248148,
+        "f1_at_op": 0.336261,
+        "fpr": 0.019877,
+        "threshold": 0.524013,
+        "emerging_recall": 0.44,
+        "emerging_ap": 0.180439,
+        "known_macro_recall": 0.484098
+      }
+    },
+    "xgboost": {
+      "trial_name": "xgb_d4_lr005",
+      "n_estimators": 200,
+      "max_depth": 4,
+      "learning_rate": 0.05,
+      "eval_metric": "aucpr",
+      "scale_pos_weight_policy": "n_neg_train / n_pos_train (train-only per scope)",
+      "val_metrics": {
+        "average_precision": 0.474922,
+        "roc_auc": 0.941697,
+        "recall_at_op": 0.529183,
+        "precision_at_op": 0.256604,
+        "f1_at_op": 0.345616,
+        "fpr": 0.019289,
+        "threshold": 0.66867,
+        "emerging_recall": 0.426667,
+        "emerging_ap": 0.134514,
+        "known_macro_recall": 0.519218
+      }
+    }
+  }
+}
