@@ -51,7 +51,7 @@
 ### 2. Person 2 HE Exactness Proof & Multi-Population Research Findings
 
 - **CKKS ReLU Divergence (`person2_ckks_reconstruction.md`):** Approximate TenSEAL CKKS introduced binary64 `1-ULP` boundary shifts across `2,451` coordinates even at `2^24` gain, triggering an `SBI` ReLU switch at `R2` (`13 -> ... -> 13,376` gate disagreements by `R8`).
-- **Exact Signed-Limb BFV (`bfv-signed-limb-v1`):** Achieved **100% bitwise parity** (`35` trials, `280` rounds, **`1,200,920` bitwise word comparisons** across Campaigns `4C` `DEV101`, `4D` `DEV102`, `5C` `EVAL999`, `>= 140` noise bits), strictly under *trusted noncolluding in-process roles* (source/count/boost triggers remain observable; `compatible_with_june_cli: false`).
+- **Exact Signed-Limb BFV (`bfv-signed-limb-v1`):** Achieved **100% bitwise parity** (`35` trials, `280` rounds, **`1,200,920` bitwise word comparisons** across Stage `4C` (seed 42) and Stage `4D` (seeds 43 and 44) on the shared historical May population, and Stage `5C` on `EVAL999`, `>= 140` noise bits), strictly under *trusted noncolluding in-process roles* (source/count/boost triggers remain observable; `compatible_with_june_cli: false`).
 - **Held-Out `EVAL999` Negative Results Preserved Honestly:** `8x` boosted `FedProx` improved recipient emerging recall in all `9` scenario groups on `DEV101`/`DEV102`/`EVAL999`, yet on held-out `EVAL999` single-source **`Axis` ATO** yielded `6.46%` mean recipient recall (`0` detections on `seed=42`) and `possible_mule_network` recipient recall was `0`.
 
 ### 3. Person 3 Live API Streaming & `M1`–`M4` Ablation Results ([`docs/PERSON3_SYSTEM_REPORT.md`](docs/PERSON3_SYSTEM_REPORT.md))
@@ -83,6 +83,17 @@
 - **Replay & Constructed Scenarios:** `federated_demo_dev101` scored **`40/40`** timeline events and triggered Scenario A `CROSS_BANK_FAN_OUT` (`3` alerts, resolved) + Scenario B 3-hop `MULE_CHAIN_HOP` targeting `DEV101_KOTAK_000730`; `person1_research_v1` scored **`41/41`** timeline events + Scenario A & B targeting `KOTAK_000111`.
 
 ---
+
+## Person 2 research source and verified releases
+
+The frozen canonical aggregation, BFV signed-limb implementation and final evaluation runner are in [Person 2 research source](research/person2/README.md). DEV101 and DEV102 were separate development populations. The archived EVAL999 results evaluate the frozen learning procedure on a new synthetic population. The CPU demonstration serves a fixed DEV101 checkpoint.
+
+| Original ZIP filename | SHA-256 |
+|---|---|
+| `fedshield_v1_dev101_axis_r8_demo_v1.zip` | `2ffdd42f7dc7384c6058c83c1378a67dbd57b5b4c668b00830dac0a2b1a6692f` |
+| `fedshield_person2_research_evidence_v1.zip` | `e14407c280af84b00ce75774674a846baf322c608f73e5bb999a1d85a17466aa` |
+
+Git preserves the exact bytes of the checked-in release files. To check both manifests from a fresh checkout, run `python -m pytest tests/unit/test_p3_release_integrity.py`. Start the default profile as shown below and check `GET /health` for `model_ready: true` and `db_ready: true`. Account seeding, the Person 1 profile, and historical evaluation commands have separate handoff prerequisites.
 
 ## Complete Commands to Run the System
 

@@ -21,7 +21,7 @@ torch
 # ── Federated learning — FedAvg client/server (Stage 4–5, Person 2) ──────────
 flwr>=1.34
 
-# ── Homomorphic encryption — CKKS aggregation (Stage 5+, Person 2) ───────────
+# ── Homomorphic encryption — research runtime (historical CKKS and final BFV, Person 2) ───────────
 tenseal
 
 # ── Testing ───────────────────────────────────────────────────────────────────

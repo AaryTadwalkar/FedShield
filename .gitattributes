@@ -1,0 +1,6 @@
+# Preserve the original bytes referenced by the release manifests.
+"from person 2/fedshield_v1_dev101_axis_r8_demo_v1/**" -text
+"from person 2/fedshield_person2_research_evidence_v1/**" -text
+
+# The final evaluation specification pins the original checkout bytes.
+research/person2/** -text
